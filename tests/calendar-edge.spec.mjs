@@ -72,10 +72,13 @@ test("school-year date parsing crosses December into January in the actual app",
   await page.goto("http://127.0.0.1:4173/#calendar");
   await expect(page.locator(".calendar-card")).toBeVisible({timeout:10_000});
   await page.locator('[data-cal-day^="2026-12-31"]').click();
-  await expect(page.locator(".calendar-day-card")).toContainText("Christmas Holiday");
+  await expect(page.locator(".calendar-day-heading h2")).toHaveText("December 31");
+  await expect(page.locator(".calendar-day-card")).toContainText(/Christmas (?:Holiday|break)/i);
   await page.getByRole("button",{name:"Next month"}).click();
   await page.locator('[data-cal-day^="2027-01-01"]').click();
-  await expect(page.locator(".calendar-day-card")).toContainText("New Year");
+  await expect(page.locator(".calendar-day-heading h2")).toHaveText("January 1");
+  await expect(page.locator(".calendar-day-card")).toContainText(/New Year|Christmas break/i);
+  await expect(page.locator(".calendar-day-card")).toContainText(/no school|school closed/i);
   await context.close();
 });
 

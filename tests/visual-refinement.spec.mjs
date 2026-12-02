@@ -1,6 +1,8 @@
+import {installHistoricalCalendarTests} from './helpers/historical-calendar-fixture.mjs';
 import {test,expect} from '@playwright/test';
 test.use({serviceWorkers:'block'});
 test('calendar reveals secondary school details without losing the date plan',async({page})=>{
+  await installHistoricalCalendarTests(page);
   await page.setViewportSize({width:393,height:852});
   await page.clock.setFixedTime(new Date('2026-10-08T12:00:00-04:00'));
   await page.goto('/#calendar');

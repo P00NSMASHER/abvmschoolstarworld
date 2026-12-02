@@ -130,7 +130,7 @@ test("retained original review questions stay date-bound, chapter-exact and free
   const envelope=structuredClone(source);
   const reviewVerifiedAt="2026-10-08T15:00:17.769Z";
   const reviewExpiresAt="2026-10-22T15:00:17.769Z";
-  const reviewSourceHash=source.pack.sourceHash;
+  const reviewSourceHash=envelope.pack.sourceHash;
   envelope.pack.recentReviewPipeline.questions=[{
     ...original,reviewVerifiedAt,reviewExpiresAt,reviewSourceHash,
   }];
@@ -172,7 +172,7 @@ test("retired review skills keep dated source windows without exposing teacher a
 });
 
 test("curriculum turnover cannot defeat the 30 percent runtime budget with retired full-evidence questions",()=>{
-  const envelope=structuredClone(source);
+  const envelope=structuredClone(historicalSource);
   const retiredSkills=envelope.pack.contentPipeline.skills.filter((_,index)=>index%3===0);
   const retiredIds=new Set(retiredSkills.map(skill=>skill.id));
   const retired=envelope.pack.contentPipeline.questions.filter(q=>retiredIds.has(q.skill));
@@ -180,7 +180,7 @@ test("curriculum turnover cannot defeat the 30 percent runtime budget with retir
   assert.ok(retired.length>0&&current.length>0,"both current and review questions are needed");
   const reviewVerifiedAt="2026-10-08T15:00:17.769Z";
   const reviewExpiresAt="2026-10-22T15:00:17.769Z";
-  const reviewSourceHash=source.pack.sourceHash;
+  const reviewSourceHash=envelope.pack.sourceHash;
   envelope.pack.contentPipeline.skills=envelope.pack.contentPipeline.skills.filter(skill=>!retiredIds.has(skill.id));
   envelope.pack.contentPipeline.questions=current;
   envelope.pack.recentReviewPipeline.skills=retiredSkills.map(skill=>({

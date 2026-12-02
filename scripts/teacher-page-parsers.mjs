@@ -23,6 +23,26 @@ export function assertExpectedTeacherPageUrl(actualUrl, expectedUrl) {
   return true;
 }
 
+// The exact official Home URL is checked separately. Accept the two observed
+// teacher/title formats, not a generic Home or Grade 2 heading.
+export function hasTeacherHomeHeading(lines) {
+  return lines.some(line => /Mrs\.\s*Benulis.*ABVM Grade 2/i.test(line) ||
+    /^Grade 2\s*[-–—]{1,2}\s*Mrs\.\s*Benulis$/i.test(line));
+}
+
+export function parseTeacherSpecials(lines) {
+  const start = lines.findIndex(line => /^Specials Schedule:?$/i.test(line));
+  if (start === -1) return [];
+  const weekdays = ['Monday','Tuesday','Wednesday','Thursday','Friday'];
+  const posted = lines.slice(start + 1).filter(line =>
+    /^(?:Monday|Tuesday|Wednesday|Thursday|Friday):\s*\S/i.test(line));
+  const days = posted.map(line => line.split(':',1)[0].toLowerCase());
+  if (new Set(days).size !== days.length ||
+      !weekdays.slice(0,4).every(day => days.includes(day.toLowerCase()))) return [];
+  return weekdays.map(day => posted.find(line => line.toLowerCase().startsWith(day.toLowerCase()+':')) ||
+    day + ': Not listed by teacher');
+}
+
 export function decodeHtml(value) {
   return String(value || '')
     .replace(/&#x([0-9a-f]+);/gi, (_, code) => String.fromCodePoint(Number.parseInt(code, 16)))

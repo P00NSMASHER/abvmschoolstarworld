@@ -1,7 +1,9 @@
+import {installHistoricalCalendarTests} from './helpers/historical-calendar-fixture.mjs';
 import {test,expect} from "@playwright/test";
 test.use({serviceWorkers:"block"});
 const TIME=new Date("2026-10-08T12:00:00-04:00");
 async function openStudy(page,width) {
+  await installHistoricalCalendarTests(page);
   await page.clock.setFixedTime(TIME);
   await page.setViewportSize({width,height:width===320?740:852});
   // Each scenario already opens a new Study route with its fixed school date.

@@ -1,3 +1,4 @@
+import {installHistoricalCalendarTests} from './helpers/historical-calendar-fixture.mjs';
 import { test, expect } from '@playwright/test';
 
 test.use({ serviceWorkers: 'block' });
@@ -25,6 +26,7 @@ async function expectDecodedRetinaImage(locator, label) {
 // Candidate screenshots are generated from the real, data-backed application
 // at the tested branch. The historical iPhone uploads remain the baseline.
 test('Today premium signature: mobile layout and retained source-backed actions', async ({ page }, info) => {
+  await installHistoricalCalendarTests(page);
   await page.clock.setFixedTime(new Date('2026-10-08T12:00:00-04:00'));
   await page.emulateMedia({ reducedMotion: 'reduce' });
 

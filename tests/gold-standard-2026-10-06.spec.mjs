@@ -1,8 +1,10 @@
+import {installHistoricalCalendarTests} from './helpers/historical-calendar-fixture.mjs';
 import {test,expect} from "@playwright/test";
 
 test.use({serviceWorkers:"block"});
 
 async function openCurrentWeek(page){
+  await installHistoricalCalendarTests(page);
   await page.clock.setFixedTime(new Date("2026-10-06T16:00:00Z"));
   await page.goto("/#week");
   await expect(page.locator(".week-screen")).toBeVisible({timeout:10000});
