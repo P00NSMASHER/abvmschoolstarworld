@@ -38,7 +38,7 @@ test("November 16 weekly planner has reviewed original-image lineage and privacy
 test("verified new school dates appear on the app calendar without inventing tests",()=>{
   for(const [day,label] of expected){
     assert.ok(envelope.pack.importantDates.some(item=>
-      dateKey(item.date)===day&&item.label===label&&item.sourceDocument===plannerId),
+      dateKey(item.date)===day&&item.label===label&&(item.sourceDocument===plannerId||item.sourceDocuments?.includes(plannerId))),
       `Missing source-backed calendar entry: ${day} ${label}`);
   }
   assert.ok(envelope.pack.importantDates.some(item=>dateKey(item.date)==="nov-25"&&/noon dismissal/i.test(item.label)));

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastIntegratedAt": "2026-11-15T23:09:03.109Z",
+  "lastIntegratedAt": "2026-12-01T05:15:00.000Z",
   "documents": [
     {
       "id": "weekly-reminders-2026-08-31",
@@ -791,6 +791,159 @@
         "piiReviewed": true,
         "reviewedBy": "manual-parent-photo-review",
         "reviewedAt": "2026-11-15T23:09:03.109Z"
+      }
+    },
+    {
+      "id": "dec-2026-school-calendar-parent-photo",
+      "label": "Assumption BVM December 2026 monthly calendar",
+      "receivedAt": "2026-12-01",
+      "facts": [
+        "Tuesday, Dec. 1: Raise Right physical card order.",
+        "Wednesday, Dec. 2: Mass.",
+        "Wednesday, Dec. 2: Christmas door decorating contest begins.",
+        "Wednesday, Dec. 2: Cash Prize Drawing.",
+        "Thursday, Dec. 3: NBVM Shadow Day (grades 7–8 only).",
+        "Sunday, Dec. 6: NBVM Open House.",
+        "Monday, Dec. 7: Raise Right physical card order.",
+        "Tuesday, Dec. 8: Faculty meeting — 3–4 PM.",
+        "Wednesday, Dec. 9: Communication folders.",
+        "Wednesday, Dec. 9: Candy cane sale begins.",
+        "Friday, Dec. 11: Christmas door decorating contest ends.",
+        "Monday, Dec. 14: Santa’s Workshop / Santa Secret Shop.",
+        "Monday, Dec. 14: Raise Right physical card order.",
+        "Monday, Dec. 14: Door decorating contest winners announced; pizza party winners announced by Dr. McBreen.",
+        "Tuesday, Dec. 15: Reconciliation.",
+        "Wednesday, Dec. 16: Mass.",
+        "Wednesday, Dec. 16: Candy cane orders due.",
+        "Thursday, Dec. 17: Christmas Play — 1 PM.",
+        "Tuesday, Dec. 22: Christmas celebration at school.",
+        "Wednesday, Dec. 23: 12:00 PM dismissal.",
+        "December 3: Christmas card making and HSA Google Classroom Meet; prior HSA flyer supplies time details.",
+        "December 7: Pajama Day with hot chocolate.",
+        "December 8: Mass for Feast of the Immaculate Conception; wear Christmas best.",
+        "December 9: Candy Cane Dress Down Day.",
+        "December 10: Ugly Sweater Dress Down Day.",
+        "December 11: Favorite Christmas Movie/Character Dress Down Day.",
+        "December 18: Christmas caroling.",
+        "Christmas break is December 24, 2026 through January 3, 2027, inclusive."
+      ],
+      "provenance": {
+        "factsHash": "bb3bed81fce86f1791c209fc70dea6770c75f5f4185e1a8a3707da5151898582",
+        "sourceContentHash": "828b72824de924e653998571d9ebd6f200e2e2355abad3af9c3c6c47d156bebb"
+      },
+      "review": {
+        "status": "reviewed",
+        "piiReviewed": true,
+        "reviewedBy": "source-backed-chat-photo-review",
+        "reviewedAt": "2026-12-01T05:15:00.000Z"
+      }
+    },
+    {
+      "id": "dec-2026-dress-down-parent-photo",
+      "label": "Christmas Dress Down Week flyer",
+      "receivedAt": "2026-12-01",
+      "facts": [
+        "Monday, Dec. 7: Pajama Dress Down Day — Christmas pajamas; hot chocolate (Aevidum Club).",
+        "Tuesday, Dec. 8: Christmas Best — Mass Day (Feast of the Immaculate Conception).",
+        "Wednesday, Dec. 9: Candy Cane Dress Down Day — wear red and white.",
+        "Thursday, Dec. 10: Ugly Sweater & Crazy Sock Dress Down Day.",
+        "Friday, Dec. 11: Favorite Christmas Movie/Character Dress Down Day — costume or themed apparel.",
+        "Friday, Dec. 11: Pretzel Day — grades K–4 (Student Council).",
+        "Friday, Dec. 11: Snack Shack Pizza Day — grades 5–8 only."
+      ],
+      "provenance": {
+        "factsHash": "db907f37e9371971c25de9ddecc673280e399716599fd10a47f7b4b7192d0755",
+        "sourceContentHash": "c2f5f62cc1329907c1551a655076218bc350d914807d8df1566282081fa8ab57"
+      },
+      "review": {
+        "status": "reviewed",
+        "piiReviewed": true,
+        "reviewedBy": "source-backed-chat-photo-review",
+        "reviewedAt": "2026-12-01T05:15:00.000Z"
+      }
+    },
+    {
+      "id": "dec-2026-giving-tree-parent-photo",
+      "label": "Christmas Giving Tree flyer",
+      "receivedAt": "2026-12-01",
+      "facts": [
+        "Tuesday, Dec. 15: Christmas Giving Tree donations due — unwrapped gift with assigned tag.",
+        "Giving Tree supports Bridge 127 in Pottsville, helping foster children and families in transition.",
+        "Purchase a gift for the age and gender on the tag sent home November 25. Attach the tag to the unwrapped gift. Children choose their own gift.",
+        "Suggested gifts include Legos, dolls, squishes, art sets, trucks and cars; no stated spending minimum or maximum."
+      ],
+      "provenance": {
+        "factsHash": "b63c3b158638d7489deb1bc853a38991e608351cc15bd20859d2e443cbf9e4d8",
+        "sourceContentHash": "d68bf5992b464201c6587c5f48cea163324ed7c6e2c3414f19a2acea73c9b520"
+      },
+      "review": {
+        "status": "reviewed",
+        "piiReviewed": true,
+        "reviewedBy": "source-backed-chat-photo-review",
+        "reviewedAt": "2026-12-01T05:15:00.000Z"
+      }
+    },
+    {
+      "id": "dec-2026-lunch-menu-parent-photo",
+      "label": "Assumption BVM December 2026 lunch menu",
+      "receivedAt": "2026-12-01",
+      "facts": [
+        "Saint Clair Area School District December 2026 menu for Assumption BVM School. Assorted milks available every day; menu subject to change.",
+        "17 dated meal entries and 6 no-school weekdays. Lunch is listed on Dec. 23, an early dismissal day.",
+        "2026-12-01: Hot ham & cheese, Pretzel roll, Tortilla chips, Steamed peas, Fruit",
+        "2026-12-02: Pasta / meatballs, WG roll, Cheese, Steamed carrots, Fruit",
+        "2026-12-03: Chicken patty on WG roll, Baby cake potatoes, Green beans, Fruit",
+        "2026-12-04: Cheesy breadsticks, Dipping sauce, Garden salad, Kidney beans, Fruit",
+        "2026-12-07: Breaded chicken wrap, Brown rice, Steamed corn, Fruit",
+        "2026-12-08: Taco Tuesday & chips, Cheese, Lettuce, Salsa, Green beans, Fruit",
+        "2026-12-09: Fish shapes, French fries, Steamed broccoli, Fruit",
+        "2026-12-10: Beef-a-roni, WG roll, Cheese, Steamed carrots, Fruit",
+        "2026-12-11: Baked pizza, Garden salad, Steamed peas, Fruit",
+        "2026-12-14: Breaded chicken, Buttered pasta, Baked beans, Fruit",
+        "2026-12-15: Meatball & gravy, Mashed potatoes, Garlic stick, Corn, Fruit",
+        "2026-12-16: French toast sticks, Hash brown, Sausage, Steamed carrots, Fruit",
+        "2026-12-17: Macaroni & cheese, Breaded chicken, Stewed tomatoes, Fruit",
+        "2026-12-18: Hamburger on WG roll, French fries, Steamed peas, Fruit",
+        "2026-12-21: Breaded chicken, Brown rice, Steamed broccoli, Fruit",
+        "2026-12-22: CH. quesadilla wedge, Garden salad, Salsa, Steamed corn, Fruit",
+        "2026-12-23: Baked pizza slice, Tortilla chips, Baked beans, Fruit",
+        "2026-12-24: No school",
+        "2026-12-25: No school",
+        "2026-12-28: No school",
+        "2026-12-29: No school",
+        "2026-12-30: No school",
+        "2026-12-31: No school"
+      ],
+      "provenance": {
+        "factsHash": "4a16c5576e8be70a1228e87f94ebdf5bac6160ae3483ffed866315ee73f83736",
+        "sourceContentHash": "72297446a2717dffece04201ddc58ecbb2458e3a9bbbac585398ebfaa603a499"
+      },
+      "review": {
+        "status": "reviewed",
+        "piiReviewed": true,
+        "reviewedBy": "source-backed-chat-photo-review",
+        "reviewedAt": "2026-12-01T05:15:00.000Z"
+      }
+    },
+    {
+      "id": "dec-2026-caroling-cocoa-parent-photo",
+      "label": "HSA Caroling & Cocoa route flyer",
+      "receivedAt": "2026-12-01",
+      "facts": [
+        "Friday, Dec. 18: A Melody & Message of Cheer / Caroling & Cocoa — nursing-home caroling 5:30–7:00 PM; meet Green Valley Rehab, then Providence Place, Edenbrook of Greenwood Hill, Yuengling Bicentennial Park.",
+        "The later flyer confirms the Dec. 18 route in this order: Green Valley Rehab, Providence Place, Edenbrook of Greenwood Hill, Yuengling Bicentennial Park, Pottsville.",
+        "Approximately ten minutes of carols at each nursing-home stop, then lights and hot chocolate at the park.",
+        "RSVP via school flyer; join the HSA Facebook group before Dec. 18 for same-day weather and route updates. No attendance or RSVP is assumed."
+      ],
+      "provenance": {
+        "factsHash": "a6f4a5a7a8b390ebc32f0a16c6da006d5b123e5d0ea72822d386cfba9711a4cd",
+        "sourceContentHash": "48c4af2bf88737365f33d6b1404c058863a4641889ff62acc72373ae36d587e2"
+      },
+      "review": {
+        "status": "reviewed",
+        "piiReviewed": true,
+        "reviewedBy": "source-backed-chat-photo-review",
+        "reviewedAt": "2026-12-01T05:15:00.000Z"
       }
     }
   ],
@@ -1612,38 +1765,8 @@
       "sourceDocument": "weekly-planner-2026-11-16-parent-photo"
     },
     {
-      "date": "Monday, Dec. 14",
-      "label": "Santa Secret Shop",
-      "kind": "school event",
-      "sourceDocument": "weekly-planner-2026-11-16-parent-photo"
-    },
-    {
-      "date": "Thursday, Dec. 17",
-      "label": "Christmas Play — 1 PM",
-      "kind": "school event",
-      "sourceDocument": "weekly-planner-2026-11-16-parent-photo"
-    },
-    {
       "date": "Thursday, Dec. 3",
       "label": "HSA meeting — 7 PM (virtual; link in school Classroom)",
-      "kind": "school event",
-      "sourceDocument": "hsa-newsletter-2026-11-parent-pdf"
-    },
-    {
-      "date": "Thursday, Dec. 3",
-      "label": "HSA Christmas card making — details to come",
-      "kind": "school event",
-      "sourceDocument": "hsa-newsletter-2026-11-parent-pdf"
-    },
-    {
-      "date": "Wednesday, Dec. 9",
-      "label": "HSA Christmas card making — details to come",
-      "kind": "school event",
-      "sourceDocument": "hsa-newsletter-2026-11-parent-pdf"
-    },
-    {
-      "date": "Friday, Dec. 18",
-      "label": "HSA Christmas caroling — details to come",
       "kind": "school event",
       "sourceDocument": "hsa-newsletter-2026-11-parent-pdf"
     },
@@ -1678,10 +1801,331 @@
       "sourceDocument": "hsa-melody-message-cheer-dec-2026"
     },
     {
-      "date": "Friday, Dec. 18",
-      "label": "A Melody & Message of Cheer — nursing-home caroling 5:30–7:00 PM; stops to be announced",
+      "date": "Tuesday, Dec. 1",
+      "label": "Raise Right physical card order",
       "kind": "school event",
-      "sourceDocument": "hsa-melody-message-cheer-dec-2026"
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 2",
+      "label": "Mass",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 2",
+      "label": "Christmas door decorating contest begins",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 2",
+      "label": "Cash Prize Drawing",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Thursday, Dec. 3",
+      "label": "NBVM Shadow Day (grades 7–8 only)",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Sunday, Dec. 6",
+      "label": "NBVM Open House",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Monday, Dec. 7",
+      "label": "Raise Right physical card order",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Tuesday, Dec. 8",
+      "label": "Faculty meeting — 3–4 PM",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 9",
+      "label": "Communication folders",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 9",
+      "label": "Candy cane sale begins",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Friday, Dec. 11",
+      "label": "Christmas door decorating contest ends",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Monday, Dec. 14",
+      "label": "Santa Secret Shop",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo",
+        "weekly-planner-2026-11-16-parent-photo"
+      ]
+    },
+    {
+      "date": "Monday, Dec. 14",
+      "label": "Raise Right physical card order",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Monday, Dec. 14",
+      "label": "Door decorating contest winners announced; pizza party winners announced by Dr. McBreen",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Tuesday, Dec. 15",
+      "label": "Reconciliation",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 16",
+      "label": "Mass",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 16",
+      "label": "Candy cane orders due",
+      "kind": "deadline",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Thursday, Dec. 17",
+      "label": "Christmas Play — 1 PM",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo",
+        "weekly-planner-2026-11-16-parent-photo"
+      ]
+    },
+    {
+      "date": "Tuesday, Dec. 22",
+      "label": "Christmas celebration at school",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 23",
+      "label": "12:00 PM dismissal",
+      "kind": "schedule change",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Thursday, Dec. 24",
+      "label": "No school — Christmas break",
+      "kind": "holiday",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Friday, Dec. 25",
+      "label": "No school — Christmas break",
+      "kind": "holiday",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Monday, Dec. 28",
+      "label": "No school — Christmas break",
+      "kind": "holiday",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Tuesday, Dec. 29",
+      "label": "No school — Christmas break",
+      "kind": "holiday",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 30",
+      "label": "No school — Christmas break",
+      "kind": "holiday",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Thursday, Dec. 31",
+      "label": "No school — Christmas break",
+      "kind": "holiday",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Friday, Jan. 1",
+      "label": "No school — Christmas break",
+      "kind": "holiday",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-school-calendar-parent-photo"
+      ]
+    },
+    {
+      "date": "Monday, Dec. 7",
+      "label": "Pajama Dress Down Day — Christmas pajamas; hot chocolate (Aevidum Club)",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-dress-down-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-dress-down-parent-photo"
+      ]
+    },
+    {
+      "date": "Tuesday, Dec. 8",
+      "label": "Christmas Best — Mass Day (Feast of the Immaculate Conception)",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-dress-down-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-dress-down-parent-photo"
+      ]
+    },
+    {
+      "date": "Wednesday, Dec. 9",
+      "label": "Candy Cane Dress Down Day — wear red and white",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-dress-down-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-dress-down-parent-photo"
+      ]
+    },
+    {
+      "date": "Thursday, Dec. 10",
+      "label": "Ugly Sweater & Crazy Sock Dress Down Day",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-dress-down-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-dress-down-parent-photo"
+      ]
+    },
+    {
+      "date": "Friday, Dec. 11",
+      "label": "Favorite Christmas Movie/Character Dress Down Day — costume or themed apparel",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-dress-down-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-dress-down-parent-photo"
+      ]
+    },
+    {
+      "date": "Friday, Dec. 11",
+      "label": "Pretzel Day — grades K–4 (Student Council)",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-dress-down-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-dress-down-parent-photo"
+      ]
+    },
+    {
+      "date": "Friday, Dec. 11",
+      "label": "Snack Shack Pizza Day — grades 5–8 only",
+      "kind": "school event",
+      "sourceDocument": "dec-2026-dress-down-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-dress-down-parent-photo"
+      ]
+    },
+    {
+      "date": "Tuesday, Dec. 15",
+      "label": "Christmas Giving Tree donations due — unwrapped gift with assigned tag",
+      "kind": "deadline",
+      "sourceDocument": "dec-2026-giving-tree-parent-photo",
+      "sourceDocuments": [
+        "dec-2026-giving-tree-parent-photo"
+      ]
+    },
+    {
+      "date": "Friday, Dec. 18",
+      "label": "A Melody & Message of Cheer / Caroling & Cocoa — nursing-home caroling 5:30–7:00 PM; meet Green Valley Rehab, then Providence Place, Edenbrook of Greenwood Hill, Yuengling Bicentennial Park",
+      "kind": "school event",
+      "sourceDocument": "hsa-melody-message-cheer-dec-2026",
+      "sourceDocuments": [
+        "dec-2026-caroling-cocoa-parent-photo",
+        "hsa-melody-message-cheer-dec-2026"
+      ]
     }
   ],
   "reminders": [
@@ -1819,6 +2263,31 @@
       "text": "Optional Christmas Card Club: fill out and return the school flyer form for Thursday, Dec. 3 and/or Wednesday, Dec. 9 (3:00–3:45 PM; pickup at 3:45 PM). No form-return deadline is printed.",
       "topic": "dec-2026-christmas-card-club-form",
       "sourceDocument": "hsa-melody-message-cheer-dec-2026"
+    },
+    {
+      "topic": "dec-2026-dismissal-break",
+      "text": "Wednesday, Dec. 23: 12:00 PM dismissal. Christmas break Dec. 24 through Jan. 3 inclusive; no school during break.",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo"
+    },
+    {
+      "topic": "dec-2026-candy-cane-sale",
+      "text": "Candy cane sale starts Wednesday, Dec. 9; orders due Wednesday, Dec. 16.",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo"
+    },
+    {
+      "topic": "dec-2026-dress-down-week",
+      "text": "Dec. 7–11 Christmas Dress Down Week: Mon Christmas pajamas; Tue Christmas best for Mass; Wed red and white; Thu ugly sweater and crazy socks; Fri Christmas movie character or themed apparel.",
+      "sourceDocument": "dec-2026-dress-down-parent-photo"
+    },
+    {
+      "topic": "dec-2026-pretzel-day",
+      "text": "Friday, Dec. 11: Pretzel Day for grades K–4. Snack Shack pizza sale is grades 5–8 only; regular cafeteria menu separately lists baked pizza.",
+      "sourceDocument": "dec-2026-dress-down-parent-photo"
+    },
+    {
+      "topic": "dec-2026-caroling-rsvp",
+      "text": "Optional Caroling & Cocoa on Dec. 18: RSVP via the flyer if attending and join the HSA group for weather/route updates. No RSVP deadline printed.",
+      "sourceDocument": "dec-2026-caroling-cocoa-parent-photo"
     }
   ],
   "parentNotices": [
@@ -1968,9 +2437,24 @@
       "sourceDocument": "hsa-newsletter-2026-11-parent-pdf"
     },
     {
-      "text": "HSA's A Melody & Message of Cheer is Friday, Dec. 18, 2026, from 5:30–7:00 PM. The event brings handmade cards and Christmas carols to local nursing homes. Stops and visit locations will be announced in a later flyer.",
+      "topic": "dec-2026-school-calendar",
+      "text": "December school calendar: Christmas Play Thursday, Dec. 17 at 1 PM; Christmas celebration Tuesday, Dec. 22; noon dismissal Wednesday, Dec. 23; Christmas break Dec. 24–Jan. 3.",
+      "sourceDocument": "dec-2026-school-calendar-parent-photo"
+    },
+    {
+      "topic": "dec-2026-giving-tree",
+      "text": "Giving Tree donations due Tuesday, Dec. 15: attach the assigned age/gender tag to the unwrapped gift; do not wrap it.",
+      "sourceDocument": "dec-2026-giving-tree-parent-photo"
+    },
+    {
+      "topic": "dec-2026-lunch-menu",
+      "text": "December school lunch menu is available; milk daily; menu subject to change. Lunch is listed on Dec. 23 despite noon dismissal.",
+      "sourceDocument": "dec-2026-lunch-menu-parent-photo"
+    },
+    {
       "topic": "dec-2026-melody-message-cheer",
-      "sourceDocument": "hsa-melody-message-cheer-dec-2026"
+      "text": "HSA Caroling & Cocoa is Friday, Dec. 18, 5:30–7:00 PM. The event brings Christmas carols to local nursing homes. The later flyer confirms the route: meet Green Valley Rehab at 5:30; then Providence Place, Edenbrook of Greenwood Hill, and Yuengling Bicentennial Park for lights and hot chocolate. RSVP via the school flyer; check the HSA group for weather/route updates.",
+      "sourceDocument": "dec-2026-caroling-cocoa-parent-photo"
     }
   ],
   "replacements": [

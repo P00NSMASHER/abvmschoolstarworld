@@ -640,6 +640,210 @@
           "items": []
         }
       ]
+    },
+    {
+      "id": "abvm-2026-12-parent-school-menu",
+      "sourceDocument": "dec-2026-lunch-menu-parent-photo",
+      "contentHash": "72297446a2717dffece04201ddc58ecbb2458e3a9bbbac585398ebfaa603a499",
+      "proofMode": "reviewed-notice",
+      "reviewedAt": "2026-12-01T05:15:00.000Z",
+      "reviewMethod": "17 meals and six no-school weekdays visually verified from parent-supplied ABVM December school menu; no official URL claimed.",
+      "coverageStart": "2026-12-01",
+      "coverageEnd": "2026-12-31",
+      "meals": [
+        {
+          "date": "2026-12-01",
+          "items": [
+            "Hot ham & cheese",
+            "Pretzel roll",
+            "Tortilla chips",
+            "Steamed peas",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "items": [
+            "Pasta / meatballs",
+            "WG roll",
+            "Cheese",
+            "Steamed carrots",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "items": [
+            "Chicken patty on WG roll",
+            "Baby cake potatoes",
+            "Green beans",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "items": [
+            "Cheesy breadsticks",
+            "Dipping sauce",
+            "Garden salad",
+            "Kidney beans",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "items": [
+            "Breaded chicken wrap",
+            "Brown rice",
+            "Steamed corn",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "items": [
+            "Taco Tuesday & chips",
+            "Cheese",
+            "Lettuce",
+            "Salsa",
+            "Green beans",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "items": [
+            "Fish shapes",
+            "French fries",
+            "Steamed broccoli",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "items": [
+            "Beef-a-roni",
+            "WG roll",
+            "Cheese",
+            "Steamed carrots",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "items": [
+            "Baked pizza",
+            "Garden salad",
+            "Steamed peas",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "items": [
+            "Breaded chicken",
+            "Buttered pasta",
+            "Baked beans",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "items": [
+            "Meatball & gravy",
+            "Mashed potatoes",
+            "Garlic stick",
+            "Corn",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "items": [
+            "French toast sticks",
+            "Hash brown",
+            "Sausage",
+            "Steamed carrots",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "items": [
+            "Macaroni & cheese",
+            "Breaded chicken",
+            "Stewed tomatoes",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "items": [
+            "Hamburger on WG roll",
+            "French fries",
+            "Steamed peas",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "items": [
+            "Breaded chicken",
+            "Brown rice",
+            "Steamed broccoli",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "items": [
+            "CH. quesadilla wedge",
+            "Garden salad",
+            "Salsa",
+            "Steamed corn",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "items": [
+            "Baked pizza slice",
+            "Tortilla chips",
+            "Baked beans",
+            "Fruit"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "status": "no-school",
+          "items": []
+        },
+        {
+          "date": "2026-12-25",
+          "status": "no-school",
+          "items": []
+        },
+        {
+          "date": "2026-12-28",
+          "status": "no-school",
+          "items": []
+        },
+        {
+          "date": "2026-12-29",
+          "status": "no-school",
+          "items": []
+        },
+        {
+          "date": "2026-12-30",
+          "status": "no-school",
+          "items": []
+        },
+        {
+          "date": "2026-12-31",
+          "status": "no-school",
+          "items": []
+        }
+      ]
     }
   ]
 }

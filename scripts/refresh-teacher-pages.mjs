@@ -6,6 +6,8 @@ import { fileURLToPath } from 'node:url';
 import {
   assertExpectedTeacherPageUrl,
   cleanTeacherText,
+  hasTeacherHomeHeading,
+  parseTeacherSpecials,
   pageLines,
   parseGoogleSitesSpellingList,
   parseHomework,
@@ -86,7 +88,7 @@ async function fetchPage(path, title) {
         if (spellingList.skill) lines.push(spellingList.skill);
       }
       const hasExpectedHeading = title === 'Home'
-        ? lines.some(line => /Mrs\.\s*Benulis.*ABVM Grade 2/i.test(line))
+        ? hasTeacherHomeHeading(lines)
         : lines.some(line => line.toLowerCase() === title.toLowerCase());
       if (!hasExpectedHeading) {
         throw new Error(`${title} did not contain its expected page heading.`);
@@ -119,8 +121,8 @@ function formatMonth(raw) {
 
 function parseDatedLines(lines) {
   const items = [];
-  const rangePattern = new RegExp(`^(${DAY_NAMES})\\s+([A-Za-z]+)\\.?\\s+(\\d{1,2})\\s*&\\s*(${DAY_NAMES})\\s+([A-Za-z]+)\\.?\\s+(\\d{1,2}):\\s*(.+)$`, 'i');
-  const singlePattern = new RegExp(`^(${DAY_NAMES})\\s+([A-Za-z]+)\\.?\\s+(\\d{1,2}):\\s*(.+)$`, 'i');
+  const rangePattern = new RegExp(`^(${DAY_NAMES})\\s+([A-Za-z]+)(?:\\.\\s*|\\s+)(\\d{1,2})\\s*&\\s*(${DAY_NAMES})\\s+([A-Za-z]+)(?:\\.\\s*|\\s+)(\\d{1,2}):\\s*(.+)$`, 'i');
+  const singlePattern = new RegExp(`^(${DAY_NAMES})\\s+([A-Za-z]+)(?:\\.\\s*|\\s+)(\\d{1,2}):\\s*(.+)$`, 'i');
   for (const line of lines) {
     let match = line.match(rangePattern);
     if (match) {
@@ -291,10 +293,7 @@ const pages = Object.fromEntries(fetched.map(page => [page.title, page]));
 
 const homeLines = pages.Home.lines;
 const homeEvents = parseDatedLines(homeLines).map(item => ({ ...item, source: 'teacher-home' }));
-const specialsStart = homeLines.findIndex(line => /^Specials Schedule:?$/i.test(line));
-const specials = specialsStart >= 0
-  ? homeLines.slice(specialsStart + 1).filter(line => new RegExp(`^(${DAY_NAMES}):`, 'i').test(line)).slice(0, 5)
-  : [];
+const specials = parseTeacherSpecials(homeLines);
 if (homeEvents.length < 8 || specials.length !== 5) {
   throw new Error('Teacher Home page did not contain a complete event and specials snapshot.');
 }

@@ -4,7 +4,9 @@
   "targetStyleId": "abvm-maroon-tray-v1",
   "months": [
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11",
+    "2026-12"
   ],
   "menus": [
     {
@@ -664,6 +666,604 @@
       "artwork": "assets/lunch-art/tray-2026-10-30-v1.webp",
       "styleId": "abvm-maroon-tray-v1",
       "status": "ready"
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Breaded chicken",
+        "Buttered pasta",
+        "Baked beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-02"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Breaded chicken; Buttered pasta; Baked beans. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Meatballs in gravy",
+        "Mashed potatoes",
+        "Garlic stick",
+        "Corn",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-03"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Meatballs in gravy; Mashed potatoes; Garlic stick; Corn. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "French toast sticks",
+        "Hash browns",
+        "Sausage link",
+        "Carrots",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-04"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: French toast sticks; Hash browns; Sausage link; Carrots. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Macaroni & cheese",
+        "Breaded chicken",
+        "Stewed tomatoes",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-05",
+        "2026-11-20"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Macaroni & cheese; Breaded chicken; Stewed tomatoes. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Hamburger with roll",
+        "French fries",
+        "Steamed peas",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-06"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Hamburger with roll; French fries; Steamed peas. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Breaded chicken",
+        "Brown rice",
+        "Steamed broccoli",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-09"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Breaded chicken; Brown rice; Steamed broccoli. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "CH. quesadilla wedge",
+        "Garden salad",
+        "Salsa",
+        "Steamed corn",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-10"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: CH. quesadilla wedge; Garden salad; Salsa; Steamed corn. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Breaded fish sandwich",
+        "Baby cake potatoes",
+        "Baked beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-11"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Baby cake potatoes means mini potato cakes / small flat shredded-potato pancakes, not whole baby potatoes; do not infer a brand. Replace ALL food in the style reference with ONLY: Breaded fish sandwich; Baby cake potatoes; Baked beans. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Baked cheese pizza",
+        "Tortilla chips",
+        "Mixed vegetables",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-12"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Baked cheese pizza; Tortilla chips; Mixed vegetables. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Cheesy breadsticks",
+        "Dipping sauce",
+        "Garden salad",
+        "Green beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-13"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Cheesy breadsticks; Garden salad; Green beans. No unlisted foods, toppings, herbs, garnishes or condiments. Dipping sauce variety not specified; sauce not pictured. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Dipping sauce variety not specified; sauce not pictured. Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Popcorn chicken",
+        "Mashed potatoes",
+        "WG roll",
+        "Corn",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-16"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Popcorn chicken; Mashed potatoes; WG roll; Corn. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Taco Tuesday & chips",
+        "Cheese",
+        "Brown rice",
+        "Salsa",
+        "Beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-17"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Tortilla chips; Cheese; Brown rice; Salsa; Beans. No unlisted foods, toppings, herbs, garnishes or condiments. Taco filling not specified; chips and named sides shown. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Taco filling not specified; chips and named sides shown. Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Buttered pierogies",
+        "WG roll",
+        "String cheese",
+        "Steamed carrots",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-18"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Buttered pierogies; WG roll; String cheese; Steamed carrots. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Beef cheesesteak",
+        "WG roll",
+        "French fries",
+        "Steamed broccoli",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-19"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Beef cheesesteak; WG roll; French fries; Steamed broccoli. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Breaded chicken",
+        "Scallop potatoes",
+        "WG roll",
+        "Green beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-23"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Breaded chicken; Scallop potatoes; WG roll; Green beans. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Meatballs in sauce",
+        "WG pasta",
+        "Steamed corn",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-24"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Meatballs in sauce; WG pasta; Steamed corn. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-11-parent-school-menu",
+      "items": [
+        "Baked cheese pizza",
+        "Garden salad",
+        "Steamed broccoli",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-11-25"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Baked cheese pizza; Garden salad; Steamed broccoli. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Hot ham & cheese",
+        "Pretzel roll",
+        "Tortilla chips",
+        "Steamed peas",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-01"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Hot ham & cheese; Pretzel roll; Tortilla chips; Steamed peas. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Pasta / meatballs",
+        "WG roll",
+        "Cheese",
+        "Steamed carrots",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-02"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Pasta / meatballs; WG roll; Cheese; Steamed carrots. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Chicken patty on WG roll",
+        "Baby cake potatoes",
+        "Green beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-03"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Baby cake potatoes means mini potato cakes / small flat shredded-potato pancakes, not whole baby potatoes; do not infer a brand. Replace ALL food in the style reference with ONLY: Chicken patty on WG roll; Baby cake potatoes; Green beans. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Cheesy breadsticks",
+        "Dipping sauce",
+        "Garden salad",
+        "Kidney beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-04"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Cheesy breadsticks; Garden salad; Kidney beans. No unlisted foods, toppings, herbs, garnishes or condiments. Dipping sauce variety not specified; sauce not pictured. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Dipping sauce variety not specified; sauce not pictured. Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Breaded chicken wrap",
+        "Brown rice",
+        "Steamed corn",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-07"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Breaded chicken wrap; Brown rice; Steamed corn. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Taco Tuesday & chips",
+        "Cheese",
+        "Lettuce",
+        "Salsa",
+        "Green beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-08"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Tortilla chips; Cheese; Lettuce; Salsa; Green beans. No unlisted foods, toppings, herbs, garnishes or condiments. Taco filling not specified; chips and named sides shown. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Taco filling not specified; chips and named sides shown. Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Fish shapes",
+        "French fries",
+        "Steamed broccoli",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-09"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Fish shapes; French fries; Steamed broccoli. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Beef-a-roni",
+        "WG roll",
+        "Cheese",
+        "Steamed carrots",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-10"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Beef-a-roni; WG roll; Cheese; Steamed carrots. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Baked pizza",
+        "Garden salad",
+        "Steamed peas",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-11"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Baked pizza; Garden salad; Steamed peas. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Breaded chicken",
+        "Buttered pasta",
+        "Baked beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-14"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Breaded chicken; Buttered pasta; Baked beans. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Meatball & gravy",
+        "Mashed potatoes",
+        "Garlic stick",
+        "Corn",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-15"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Meatball & gravy; Mashed potatoes; Garlic stick; Corn. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "French toast sticks",
+        "Hash brown",
+        "Sausage",
+        "Steamed carrots",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-16"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: French toast sticks; Hash brown; Sausage; Steamed carrots. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Macaroni & cheese",
+        "Breaded chicken",
+        "Stewed tomatoes",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-17"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Macaroni & cheese; Breaded chicken; Stewed tomatoes. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Hamburger on WG roll",
+        "French fries",
+        "Steamed peas",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-18"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Hamburger on WG roll; French fries; Steamed peas. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Breaded chicken",
+        "Brown rice",
+        "Steamed broccoli",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-21"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Breaded chicken; Brown rice; Steamed broccoli. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "CH. quesadilla wedge",
+        "Garden salad",
+        "Salsa",
+        "Steamed corn",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-22"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: CH. quesadilla wedge; Garden salad; Salsa; Steamed corn. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
+    },
+    {
+      "sourceId": "abvm-2026-12-parent-school-menu",
+      "items": [
+        "Baked pizza slice",
+        "Tortilla chips",
+        "Baked beans",
+        "Fruit"
+      ],
+      "dates": [
+        "2026-12-23"
+      ],
+      "artwork": null,
+      "styleId": null,
+      "status": "needs-art-review",
+      "prompt": "High-quality photorealistic food illustration, landscape 3:2. Entire burgundy/maroon molded cafeteria tray, rounded corners, thick raised rolled rim, subtle speckled plastic and shallow divided wells, on a cobalt-blue laminate table. Elevated three-quarter overhead view, soft neutral daylight, crisp natural food texture. Small plain clear unbranded side cups are permitted. No people, private reference pixels, room landmarks, text, logos, branded cartons or drinks. The white disposable bowl in the original references is not the requested tray. Illustrative appearance and portions, never an actual school-meal photograph. Replace ALL food in the style reference with ONLY: Baked pizza slice; Tortilla chips; Baked beans. No unlisted foods, toppings, herbs, garnishes or condiments. Fruit variety not specified; fruit not pictured. Keep ambiguous ingredients unpictured; never invent their identity. Inspect every output against this exact menu before approval, correcting any extra or missing named food. Use the approved generated reference asset for tray/camera consistency; never publish private reference photos.",
+      "omissionNote": "Fruit variety not specified; fruit not pictured."
     }
   ]
 }

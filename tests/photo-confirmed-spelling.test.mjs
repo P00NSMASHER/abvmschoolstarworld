@@ -86,7 +86,7 @@ test('October 9 spelling test gets all 15 homework words, without leaking into l
 });
 
 test('the deterministic Roblox curriculum export includes each word, current tier and dated test',()=>{
-  const historicalPack=read('study-pack.json');
+  const historicalPack=JSON.parse(fs.readFileSync(new URL('./fixtures/abvm-source-snapshot-2026-11-09.json',import.meta.url),'utf8'));
   historicalPack.pack.generatedAt='2026-10-08T16:00:00Z';
   const input={pack:historicalPack,archive:read('study-archive.json'),schoolwork:read('schoolwork.json'),fallbackQuestions:buildStarBank()};
   const out=buildStudyUniverse(input);
