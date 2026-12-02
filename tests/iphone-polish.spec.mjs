@@ -1,3 +1,4 @@
+import {installHistoricalCalendarTests} from './helpers/historical-calendar-fixture.mjs';
 import {openNoteSubject} from './helpers/study-notes.mjs';
 import {test,expect} from '@playwright/test';
 test.use({serviceWorkers:'block'});
@@ -99,6 +100,7 @@ test('Sunday Week opens the coming school week and can go back',async({page})=>{
 });
 
 test('calendar merges repeat notices without losing distinct events',async({page})=>{
+  await installHistoricalCalendarTests(page);
   await page.clock.setFixedTime(new Date('2026-10-04T12:00:00-04:00'));
   await page.goto('/#calendar');
   await page.locator('[data-cal-day="2026-10-09"]').click();

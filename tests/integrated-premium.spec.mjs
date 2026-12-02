@@ -1,3 +1,4 @@
+import {installHistoricalCalendarTests} from './helpers/historical-calendar-fixture.mjs';
 import { test, expect } from "@playwright/test";
 test.use({ serviceWorkers: "block" });
 const SCHOOL_DATE = new Date("2026-10-08T12:00:00-04:00");
@@ -19,6 +20,7 @@ async function assertBadgeArtworkDecoded(screen) {
 
 test("Premium Today, Calendar, Study, Test Prep and Progress form one coherent iPhone journey",async({page},info)=>{
   test.setTimeout(90_000);
+  await installHistoricalCalendarTests(page);
   await page.clock.setFixedTime(SCHOOL_DATE);
   await page.emulateMedia({reducedMotion:"reduce"});
   await page.setViewportSize({width:390,height:852});

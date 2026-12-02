@@ -1,5 +1,7 @@
+import {installHistoricalCalendarTests} from './helpers/historical-calendar-fixture.mjs';
 import {test,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+test.beforeEach(async({page})=>{await installHistoricalCalendarTests(page);});
 test.use({serviceWorkers:'block'});
 const fixed=new Date('2026-10-13T16:00:00Z');
 async function load(page) {
