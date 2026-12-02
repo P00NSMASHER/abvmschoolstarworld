@@ -1,7 +1,9 @@
+import {installHistoricalCalendarTests} from './helpers/historical-calendar-fixture.mjs';
 import {test,expect} from '@playwright/test';
 test.use({serviceWorkers:'block'});
 const FIXED_TIME=new Date('2026-10-08T12:00:00-04:00');
 async function openStudy(page,width=390) {
+  await installHistoricalCalendarTests(page);
   await page.clock.setFixedTime(FIXED_TIME);
   await page.setViewportSize({width,height:852});
   await page.goto('/#study',{waitUntil:'domcontentloaded'});
