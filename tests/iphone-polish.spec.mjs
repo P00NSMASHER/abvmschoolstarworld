@@ -1,3 +1,4 @@
+import {withOriginalFaithFixture} from './helpers/original-faith-fixture.mjs';
 import {installHistoricalCalendarTests} from './helpers/historical-calendar-fixture.mjs';
 import {openNoteSubject} from './helpers/study-notes.mjs';
 import {test,expect} from '@playwright/test';
@@ -292,6 +293,8 @@ test('visual integrity audit keeps every primary screen inside the app canvas',a
 
 
 test('saved-material loading keeps the five subjects playable and the grid stable',async({page})=>{
+  const pictured=withOriginalFaithFixture(await page.request.get('/data/study-pack.json').then(r=>r.json()));
+  await page.route('**/data/study-pack*.json*',route=>route.fulfill({json:pictured}));
   const [schoolwork,archive]=await Promise.all([
     page.request.get('/data/schoolwork.json').then(response=>response.json()),
     page.request.get('/data/study-archive.json').then(response=>response.json())
@@ -345,6 +348,7 @@ test('saved-material failure keeps weekly notes and all five subjects usable and
     page.request.get('/data/study-pack.json').then(response=>response.json()),
     page.request.get('/data/schoolwork.json').then(response=>response.json())
   ]);
+  withOriginalFaithFixture(data);
   const note='Compare the hundreds, then the tens and ones.';
   const math=data.pack.subjects.find(row=>row.subject==='Math');
   expect(math).toBeTruthy();
