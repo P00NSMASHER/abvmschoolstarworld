@@ -14,14 +14,14 @@
     "retriesPerSource": 3,
     "source": "https://sites.google.com/view/abvmgr2/home"
   },
-  "sourceLastSeenAt": "2026-12-03T19:35:24.061Z",
-  "sourceCapturedAt": "2026-12-03T16:42:12.860Z",
+  "sourceLastSeenAt": "2026-12-03T20:45:38.355Z",
+  "sourceCapturedAt": "2026-12-03T20:45:38.355Z",
   "freshnessHours": 0,
   "pack": {
     "schemaVersion": 2,
-    "sourceHash": "teacher-pages-fac8c58d798d54b2be38",
-    "sourceCapturedAt": "2026-12-03T16:42:12.860Z",
-    "generatedAt": "2026-12-03T19:35:24.061Z",
+    "sourceHash": "teacher-pages-80fe162bdcc752841c27",
+    "sourceCapturedAt": "2026-12-03T20:45:38.355Z",
+    "generatedAt": "2026-12-03T20:45:38.355Z",
     "weekLabel": "Week of November 30, 2026",
     "summary": "Current Grade 2 teacher-site material: Homework lists Spelling “Spelling Choice Board activity” and Math “Page 66”. Upcoming tests include Spelling (long i) / Handwriting on Friday, Dec. 4, Phonics (hard & soft c & g) on Wednesday, Dec. 9, Math chapter 4 on Wednesday, Dec. 9, and Grammar (possessive nouns) on Thursday, Dec. 10. 39 uploaded school notices are integrated with the teacher pages.",
     "subjects": [
@@ -2148,7 +2148,7 @@
       "Picture backgrounds: 1 Universe, 2 Pink Mist, 3 Fall Leaves, 4 Traditional, 5 School Spirit, 6 Patriotic, 7 Dinosaur, 8 Pastel, 9 Bookcase, 10 Blue Brush, 11 Laser. Backgrounds 1, 2, and 11 are marked NEW.",
       "Lego Club is Friday, Sept. 25 from 3–4 PM."
     ],
-    "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+    "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
     "uploadedNoticeHash": "uploaded-notices-5c65a0f8d4ec0122512c",
     "uploadedNoticeTopics": {
       "reminders": [
@@ -2219,8 +2219,8 @@
     "lunchMenuSource": {
       "status": "current-week",
       "retrievalState": "verified",
-      "checkedAt": "2026-12-03T19:35:24.061Z",
-      "lastAttemptAt": "2026-12-03T19:35:24.061Z",
+      "checkedAt": "2026-12-03T20:45:38.355Z",
+      "lastAttemptAt": "2026-12-03T20:45:38.355Z",
       "provider": "Saint Clair Area School District",
       "school": "Assumption BVM School",
       "feedUrl": "https://api-v2.appdeploy.ai/app/abvm-source-bridge-gkj08k/api/lunch-menu",
@@ -2237,7 +2237,7 @@
           "contentHash": "a5d25beb5cbd34522ce4645172ab4efce1d041aab7fcc33521f3433c5cd0b178",
           "proofMode": "reviewed-notice",
           "reviewedAt": "2026-11-03T15:00:00.000Z",
-          "checkedAt": "2026-12-03T19:35:24.061Z",
+          "checkedAt": "2026-12-03T20:45:38.355Z",
           "state": "reviewed-notice"
         },
         {
@@ -2246,7 +2246,7 @@
           "contentHash": "72297446a2717dffece04201ddc58ecbb2458e3a9bbbac585398ebfaa603a499",
           "proofMode": "reviewed-notice",
           "reviewedAt": "2026-12-01T05:15:00.000Z",
-          "checkedAt": "2026-12-03T19:35:24.061Z",
+          "checkedAt": "2026-12-03T20:45:38.355Z",
           "state": "reviewed-notice"
         }
       ],
@@ -3209,12 +3209,12 @@
         "sourceId": "abvm-2026-12-parent-school-menu"
       }
     ],
-    "lunchMenuHash": "a0968d1167ce084bc32c12316ac0d39bfef913fa91b4daa0139bd92b2359da20",
+    "lunchMenuHash": "a7453c639d8ee9930fca6e6059dd467f74c1c5f8addca69465b9743f15b3b491",
     "contentPipeline": {
       "schemaVersion": 2,
       "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-      "generatedAt": "2026-12-03T19:35:24.061Z",
-      "sourceHash": "teacher-pages-fac8c58d798d54b2be38",
+      "generatedAt": "2026-12-03T20:45:38.355Z",
+      "sourceHash": "teacher-pages-80fe162bdcc752841c27",
       "bankFingerprint": "9e373ed1",
       "lifecycleStage": "QA_PASSED",
       "safetyState": "SAFE_PARTIAL",
@@ -3264,8 +3264,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -3305,8 +3305,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -3343,8 +3343,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:54b9d8f116aa7ccdc91a07747aba04d016eb941be533a16207eca17dacb482fc",
             "matchedEvidence": [
               "Reading Comprehension: predictions; character traits; plot/sequence of events; text & picture clues"
@@ -3372,7 +3372,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:2cdea07e465da22b38a268deaded806c30cc17b7376deea0e26787c790e489a1",
             "matchedEvidence": [
               "Friday Dec. 11: Spelling (long o)/Handwriting"
@@ -3599,8 +3599,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -3680,8 +3680,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -3760,8 +3760,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:54b9d8f116aa7ccdc91a07747aba04d016eb941be533a16207eca17dacb482fc",
             "matchedEvidence": [
               "Reading Comprehension: predictions; character traits; plot/sequence of events; text & picture clues"
@@ -3841,7 +3841,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:2cdea07e465da22b38a268deaded806c30cc17b7376deea0e26787c790e489a1",
             "matchedEvidence": [
               "Friday Dec. 11: Spelling (long o)/Handwriting"
@@ -3921,8 +3921,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -4002,8 +4002,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -4083,8 +4083,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -4164,8 +4164,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -4245,8 +4245,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -4326,8 +4326,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
             "matchedEvidence": [
               "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
@@ -4406,8 +4406,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:54b9d8f116aa7ccdc91a07747aba04d016eb941be533a16207eca17dacb482fc",
             "matchedEvidence": [
               "Reading Comprehension: predictions; character traits; plot/sequence of events; text & picture clues"
@@ -4486,8 +4486,8 @@
             "quality": "page-exact",
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCaptureHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:54b9d8f116aa7ccdc91a07747aba04d016eb941be533a16207eca17dacb482fc",
             "matchedEvidence": [
               "Reading Comprehension: predictions; character traits; plot/sequence of events; text & picture clues"
@@ -4567,7 +4567,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:2cdea07e465da22b38a268deaded806c30cc17b7376deea0e26787c790e489a1",
             "matchedEvidence": [
               "Friday Dec. 11: Spelling (long o)/Handwriting"
@@ -4647,7 +4647,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:2cdea07e465da22b38a268deaded806c30cc17b7376deea0e26787c790e489a1",
             "matchedEvidence": [
               "Friday Dec. 11: Spelling (long o)/Handwriting"
@@ -4727,7 +4727,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:2cdea07e465da22b38a268deaded806c30cc17b7376deea0e26787c790e489a1",
             "matchedEvidence": [
               "Friday Dec. 11: Spelling (long o)/Handwriting"
@@ -4807,7 +4807,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:2cdea07e465da22b38a268deaded806c30cc17b7376deea0e26787c790e489a1",
             "matchedEvidence": [
               "Friday Dec. 11: Spelling (long o)/Handwriting"
@@ -4887,7 +4887,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:2cdea07e465da22b38a268deaded806c30cc17b7376deea0e26787c790e489a1",
             "matchedEvidence": [
               "Friday Dec. 11: Spelling (long o)/Handwriting"
@@ -4967,7 +4967,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:2cdea07e465da22b38a268deaded806c30cc17b7376deea0e26787c790e489a1",
             "matchedEvidence": [
               "Friday Dec. 11: Spelling (long o)/Handwriting"
@@ -5047,7 +5047,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
-            "sourceCheckedAt": "2026-12-03T19:35:24.061Z",
+            "sourceCheckedAt": "2026-12-03T20:45:38.355Z",
             "evidenceExcerptHash": "sha256:2cdea07e465da22b38a268deaded806c30cc17b7376deea0e26787c790e489a1",
             "matchedEvidence": [
               "Friday Dec. 11: Spelling (long o)/Handwriting"
@@ -5099,7 +5099,7 @@
     "recentReviewPipeline": {
       "schemaVersion": 1,
       "retentionDays": 14,
-      "generatedAt": "2026-12-03T19:35:24.061Z",
+      "generatedAt": "2026-12-03T20:45:38.355Z",
       "bankFingerprint": "8feb1bad284b5cdc27098703bec289f7ea6960dbb9f4a309b80fab1506fc7cf9",
       "skills": [
         {
@@ -5802,8 +5802,8 @@
     },
     "schoolChangeFeed": {
       "schemaVersion": 1,
-      "generatedAt": "2026-12-03T19:35:24.061Z",
-      "sourceHash": "teacher-pages-fac8c58d798d54b2be38",
+      "generatedAt": "2026-12-03T20:45:38.355Z",
+      "sourceHash": "teacher-pages-80fe162bdcc752841c27",
       "changed": false,
       "items": [
         {
@@ -5849,42 +5849,42 @@
       "dateProvided": false
     }
   },
-  "sourceLastCheckedAt": "2026-12-03T19:35:24.061Z",
+  "sourceLastCheckedAt": "2026-12-03T20:45:38.355Z",
   "sourcePages": [
     {
       "title": "Home",
       "url": "https://sites.google.com/view/abvmgr2/home",
-      "checkedAt": "2026-12-03T19:35:24.061Z",
+      "checkedAt": "2026-12-03T20:45:38.355Z",
       "contentHash": "45150afc00b332e4b0a362c507adaa95e53dabf79c667080e922d969d70c8230"
     },
     {
       "title": "Homework",
       "url": "https://sites.google.com/view/abvmgr2/homework",
-      "checkedAt": "2026-12-03T19:35:24.061Z",
+      "checkedAt": "2026-12-03T20:45:38.355Z",
       "contentHash": "61fa993909cd6674f873570197550adc29cec19027f29344d2a3af15ad9419ee"
     },
     {
       "title": "Reading Work",
       "url": "https://sites.google.com/view/abvmgr2/reading-work",
-      "checkedAt": "2026-12-03T19:35:24.061Z",
-      "contentHash": "300fdef05a3562c6e1d79fa8d054de2882c9d262d94ea78ee0ecb7c4b20d9a10"
+      "checkedAt": "2026-12-03T20:45:38.355Z",
+      "contentHash": "41c39eb60b4bca24ef23083e7ae91806d31bd56831f0313f14e064dc289617ae"
     },
     {
       "title": "Weekly Spelling List",
       "url": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-      "checkedAt": "2026-12-03T19:35:24.061Z",
+      "checkedAt": "2026-12-03T20:45:38.355Z",
       "contentHash": "4c7a743d05d58afbf8fb678dc12df3957605b1d4c21f60ec24ff2b18df69f959"
     },
     {
       "title": "Tests",
       "url": "https://sites.google.com/view/abvmgr2/tests",
-      "checkedAt": "2026-12-03T19:35:24.061Z",
+      "checkedAt": "2026-12-03T20:45:38.355Z",
       "contentHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd"
     },
     {
       "title": "Religion",
       "url": "https://sites.google.com/view/abvmgr2/religion",
-      "checkedAt": "2026-12-03T19:35:24.061Z",
+      "checkedAt": "2026-12-03T20:45:38.355Z",
       "contentHash": "8e27fa2e2d9ce47f319e73ea4c7cc32acc5b7c42c204541800a9877636f96084"
     }
   ],
