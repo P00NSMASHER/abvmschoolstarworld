@@ -2,19 +2,10 @@
   "schemaVersion": 1,
   "sourceUrl": "https://sites.google.com/view/abvmgr2/homework",
   "sourceDateProvided": false,
-  "status": "assignments",
-  "checkedAt": "2026-12-04T08:59:23.795Z",
-  "firstObservedAt": "2026-12-03T16:27:39.738Z",
-  "contentChangedAt": "2026-12-03T16:27:39.738Z",
-  "contentHash": "aae52fa3a63b1b712829154c2ce4bb7e1ae3711b29fce6a8a87ed9f9d186fde5",
-  "assignments": [
-    {
-      "subject": "Spelling",
-      "task": "Spelling Choice Board activity"
-    },
-    {
-      "subject": "Math",
-      "task": "Page 66"
-    }
-  ]
+  "status": "no-specific-posting",
+  "checkedAt": "2026-12-04T19:40:55.551Z",
+  "firstObservedAt": "2026-12-04T19:40:55.551Z",
+  "contentChangedAt": "2026-12-04T19:40:55.551Z",
+  "contentHash": "cc2f44a7607f774f7d0bf02f76fdc4500d9c367398a0daa9a6d2c93a140bf2f3",
+  "assignments": []
 }
