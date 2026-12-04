@@ -1,0 +1,70 @@
+{
+  "candidateId": "curriculum-spelling-handwriting-long-u-cecce66689",
+  "familyId": "long-u",
+  "subject": "Spelling / Handwriting",
+  "topic": "long u",
+  "sourceHash": "teacher-pages-fef6182b9e3175d91165",
+  "generatedAt": "2026-12-04T20:31:21.336Z",
+  "sourceContext": {
+    "quality": "page-exact",
+    "matchMethod": "exact-topic-phrase",
+    "subject": "Spelling / Handwriting",
+    "topic": "long u",
+    "sourceTitle": "Tests",
+    "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
+    "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
+    "sourceCheckedAt": "2026-12-04T20:31:21.336Z",
+    "sourceLine": "Friday Jan.8: Spelling (long u)/Handwriting",
+    "evidenceExcerptHash": "sha256:ba603e37840aba2eb140ede321289d6eae5df953bffe5ade88289a8466a29d27"
+  },
+  "featureFlag": "curriculum-family:long-u-candidate",
+  "enabledByDefault": false,
+  "registryMatch": null,
+  "minimumSemanticVariants": 8,
+  "requiredQuestionTypes": [
+    "direct",
+    "transfer",
+    "reasoning"
+  ],
+  "proposedQuestions": [],
+  "authoring": {
+    "status": "AUTHORING_REQUIRED",
+    "generatedQuestionCount": 0,
+    "minimumSemanticVariants": 8,
+    "requiredQuestionTypes": [
+      "direct",
+      "transfer",
+      "reasoning"
+    ],
+    "requiredQuestionFields": [
+      "questionType",
+      "prompt",
+      "choices",
+      "answer",
+      "explanation",
+      "hint",
+      "dok",
+      "difficulty"
+    ]
+  },
+  "rollout": {
+    "featureFlagRequired": false,
+    "automatedQaRequired": true,
+    "safeUsageEvidenceRequired": false,
+    "manualPromotionRequired": false,
+    "automaticPromotion": true
+  },
+  "readiness": {
+    "status": "HOLD",
+    "blockers": [
+      "minimum-semantic-variants:0/8",
+      "question-type-required:direct",
+      "question-type-required:transfer",
+      "question-type-required:reasoning",
+      "automated-qa-required"
+    ],
+    "automaticPromotion": false,
+    "automaticDelete": false,
+    "automaticRewrite": false
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "candidateId": "curriculum-math-math-chapter-4-5643d9754d",
+  "familyId": "math-chapter-4",
+  "subject": "Math",
+  "topic": "Math chapter 4",
+  "sourceHash": "teacher-pages-fef6182b9e3175d91165",
+  "generatedAt": "2026-12-04T20:31:21.336Z",
+  "sourceContext": {
+    "quality": "page-exact",
+    "matchMethod": "exact-topic-phrase",
+    "subject": "Math",
+    "topic": "Math chapter 4",
+    "sourceTitle": "Tests",
+    "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
+    "sourceCaptureHash": "0b0b9a91b727fd673ab530de4b4020267c5f6caad989a6d1ff41cace50ae14dd",
+    "sourceCheckedAt": "2026-12-04T20:31:21.336Z",
+    "sourceLine": "Wednesday Dec. 9: Math chapter 4",
+    "evidenceExcerptHash": "sha256:d5e51fc501095168a14dae06acef0fee55f5cf87d9327e105cc22f35f4da352e"
+  },
+  "featureFlag": "curriculum-family:math-chapter-4-candidate",
+  "enabledByDefault": false,
+  "registryMatch": null,
+  "minimumSemanticVariants": 8,
+  "requiredQuestionTypes": [
+    "direct",
+    "transfer",
+    "reasoning"
+  ],
+  "proposedQuestions": [],
+  "authoring": {
+    "status": "AUTHORING_REQUIRED",
+    "generatedQuestionCount": 0,
+    "minimumSemanticVariants": 8,
+    "requiredQuestionTypes": [
+      "direct",
+      "transfer",
+      "reasoning"
+    ],
+    "requiredQuestionFields": [
+      "questionType",
+      "prompt",
+      "choices",
+      "answer",
+      "explanation",
+      "hint",
+      "dok",
+      "difficulty"
+    ]
+  },
+  "rollout": {
+    "featureFlagRequired": false,
+    "automatedQaRequired": true,
+    "safeUsageEvidenceRequired": false,
+    "manualPromotionRequired": false,
+    "automaticPromotion": true
+  },
+  "readiness": {
+    "status": "HOLD",
+    "blockers": [
+      "minimum-semantic-variants:0/8",
+      "question-type-required:direct",
+      "question-type-required:transfer",
+      "question-type-required:reasoning",
+      "automated-qa-required"
+    ],
+    "automaticPromotion": false,
+    "automaticDelete": false,
+    "automaticRewrite": false
+  }
+}
