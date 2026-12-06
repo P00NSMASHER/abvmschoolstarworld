@@ -54,6 +54,13 @@ test("runtime omits duplicate governance indexes without losing school content o
   assert.deepEqual(onPhone.pack.subjects,full.pack.subjects,"notes and teacher topics remain intact");
   assert.deepEqual(onPhone.sourcePages,full.sourcePages,"teacher source identities remain intact");
   assert.equal(Object.hasOwn(onPhone,"uploadedNotices"),false,"do not duplicate intake manifest on a phone");
+  assert.equal(Object.hasOwn(onPhone.pack,"uploadedNoticeTopics"),false,"intake-only topic index is not needed on a phone");
+  assert.equal(Object.hasOwn(onPhone,"syncPolicy"),false,"scheduler configuration stays in the full certified pack");
+  assert.ok(full.pack.uploadedNoticeTopics&&full.syncPolicy,"certified source keeps both bookkeeping fields");
+  assert.deepEqual(onPhone.pack.uploadedNoticeHash,full.pack.uploadedNoticeHash);
+  assert.deepEqual(onPhone.pack.sourceAdjudication,full.pack.sourceAdjudication);
+  assert.deepEqual(onPhone.pack.reminders,full.pack.reminders);
+  assert.deepEqual(onPhone.pack.parentNotices,full.pack.parentNotices);
   for(const key of ["coverage","qa","sourcePolicy","studyNotesBySubject"]){
     assert.equal(Object.hasOwn(onPhone.pack.contentPipeline,key),false,"runtime leaked audit-only field: "+key);
     assert.ok(Object.hasOwn(full.pack.contentPipeline,key),"full certified pack lost audit field: "+key);
@@ -152,9 +159,10 @@ test("retained original review questions stay date-bound, chapter-exact and free
 });
 
 test("retired review skills keep dated source windows without exposing teacher audit hashes",()=>{
-  const original=source.pack.recentReviewPipeline.skills;
-  const compact=runtime.pack.recentReviewPipeline.skills;
-  assert.ok(original.length>0,"the current source pack needs a retained review skill");
+  // Recent review legitimately expires. Use the frozen reviewed snapshot for nonempty review coverage.
+  const original=historicalSource.pack.recentReviewPipeline.skills;
+  const compact=historicalRuntime.pack.recentReviewPipeline.skills;
+  assert.ok(original.length>0,"historical reviewed fixture needs a retained review skill");
   assert.equal(compact.length,original.length);
   for(let index=0;index<original.length;index++){
     const {sourceLineage,evidenceContract,...expected}=original[index];
@@ -251,4 +259,24 @@ test('a mismatched teacher capture, forged flag or unverified lineage cannot cer
   wrongCheck.sourcePages.find(row=>row.title==='Reading Work').checkedAt='2026-10-01T00:00:00Z';
   assert.equal(buildRuntimePack(wrongCheck).pack.contentPipeline.questions
     .filter(row=>row.readingWorkTopicVerified===true).length,0);
+});
+
+
+test("expired recent review cannot block fresh curriculum on the strict runtime budget",()=>{
+  const envelope=structuredClone(source);
+  const currentQuestions=structuredClone(envelope.pack.contentPipeline.questions);
+  // Native continuity drops expired review skills/questions; model that legitimate empty bank without altering current content.
+  envelope.pack.recentReviewPipeline.skills=[];
+  envelope.pack.recentReviewPipeline.questions=[];
+  const before=structuredClone(envelope);
+  const packed=buildRuntimePack(envelope);
+  const fullBytes=Buffer.byteLength(JSON.stringify(envelope),"utf8");
+  const runtimeBytes=Buffer.byteLength(runtimePackJson(envelope),"utf8");
+  assert.ok(runtimeBytes<fullBytes*.7,{fullBytes,runtimeBytes});
+  assert.equal(packed.pack.contentPipeline.questions.length,currentQuestions.length);
+  assert.deepEqual(packed.pack.recentReviewPipeline.questions,[]);
+  for(const field of ["importantDates","lunchMenu","lunchArchive","homework","subjects","reminders","parentNotices","sourceAdjudication","uploadedNoticeHash"])
+    assert.deepEqual(packed.pack[field],envelope.pack[field],field+" must be preserved");
+  assert.deepEqual(packed.sourcePages,envelope.sourcePages);
+  assert.deepEqual(envelope,before,"full governed source remains intact");
 });
