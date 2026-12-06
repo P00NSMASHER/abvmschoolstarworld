@@ -14,16 +14,16 @@
     "retriesPerSource": 3,
     "source": "https://sites.google.com/view/abvmgr2/home"
   },
-  "sourceLastSeenAt": "2026-12-04T20:31:21.336Z",
-  "sourceCapturedAt": "2026-12-04T19:41:50.036Z",
+  "sourceLastSeenAt": "2026-12-06T22:59:00.000Z",
+  "sourceCapturedAt": "2026-12-06T22:59:00.000Z",
   "freshnessHours": 0,
   "pack": {
     "schemaVersion": 2,
     "sourceHash": "teacher-pages-fef6182b9e3175d91165",
-    "sourceCapturedAt": "2026-12-04T19:41:50.036Z",
-    "generatedAt": "2026-12-04T20:31:21.336Z",
+    "sourceCapturedAt": "2026-12-06T22:59:00.000Z",
+    "generatedAt": "2026-12-06T22:59:00.000Z",
     "weekLabel": "Week of November 30, 2026",
-    "summary": "Current Grade 2 teacher-site material: No specific assignments are currently posted. Upcoming tests include Phonics (hard & soft c & g) on Wednesday, Dec. 9, Math chapter 4 on Wednesday, Dec. 9, Grammar (possessive nouns) on Thursday, Dec. 10, and Reading on Thursday, Dec. 10. 39 uploaded school notices are integrated with the teacher pages.",
+    "summary": "Current Grade 2 teacher-site material: No specific assignments are currently posted. Upcoming tests include Phonics (hard & soft c & g) on Wednesday, Dec. 9, Math chapter 4 on Wednesday, Dec. 9, Grammar (possessive nouns) on Thursday, Dec. 10, and Reading on Thursday, Dec. 10. 40 uploaded school notices are integrated with the teacher pages.",
     "subjects": [
       {
         "subject": "Reading / ELA",
@@ -1259,11 +1259,12 @@
       },
       {
         "date": "Monday, Dec. 7",
-        "label": "Pajama Dress Down Day — Christmas pajamas; hot chocolate (Aevidum Club)",
+        "label": "Pajama Dress Down Day — Christmas pajamas; hot chocolate (Aevidum Club); no slippers or backless shoes",
         "kind": "school event",
-        "sourceDocument": "dec-2026-dress-down-parent-photo",
+        "sourceDocument": "weekly-planner-2026-12-07-reviewed-pdf",
         "sourceDocuments": [
-          "dec-2026-dress-down-parent-photo"
+          "dec-2026-dress-down-parent-photo",
+          "weekly-planner-2026-12-07-reviewed-pdf"
         ],
         "source": "uploaded-notice"
       },
@@ -1539,12 +1540,13 @@
       },
       {
         "date": "Thursday, Dec. 17",
-        "label": "Christmas Play — 1 PM",
+        "label": "Christmas Play — 1 PM; students wear school uniforms",
         "kind": "school event",
-        "sourceDocument": "dec-2026-school-calendar-parent-photo",
+        "sourceDocument": "weekly-planner-2026-12-07-reviewed-pdf",
         "sourceDocuments": [
           "dec-2026-school-calendar-parent-photo",
-          "weekly-planner-2026-11-16-parent-photo"
+          "weekly-planner-2026-11-16-parent-photo",
+          "weekly-planner-2026-12-07-reviewed-pdf"
         ],
         "source": "uploaded-notice"
       },
@@ -1579,11 +1581,12 @@
       },
       {
         "date": "Tuesday, Dec. 22",
-        "label": "Christmas celebration at school",
+        "label": "Christmas celebration at school; candy cane distribution",
         "kind": "school event",
-        "sourceDocument": "dec-2026-school-calendar-parent-photo",
+        "sourceDocument": "weekly-planner-2026-12-07-reviewed-pdf",
         "sourceDocuments": [
-          "dec-2026-school-calendar-parent-photo"
+          "dec-2026-school-calendar-parent-photo",
+          "weekly-planner-2026-12-07-reviewed-pdf"
         ],
         "source": "uploaded-notice"
       },
@@ -1969,6 +1972,7 @@
       "Dec. 7–11 Christmas Dress Down Week: Mon Christmas pajamas; Tue Christmas best for Mass; Wed red and white; Thu ugly sweater and crazy socks; Fri Christmas movie character or themed apparel.",
       "Friday, Dec. 11: Pretzel Day for grades K–4. Snack Shack pizza sale is grades 5–8 only; regular cafeteria menu separately lists baked pizza.",
       "Optional Caroling & Cocoa on Dec. 18: RSVP via the flyer if attending and join the HSA group for weather/route updates. No RSVP deadline printed.",
+      "Giving Tree: specific flyer says Dec. 15; Dec. 7 weekly planner says Dec. 16. Use Dec. 15 unless the school confirms an extension.",
       "Stationary money ($17) is due Wednesday, Sept. 23.",
       "Pretzel delivery is Thursday, Sept. 24 after lunch.",
       "Keep the Reading Log and Behavior Chart in the HW folder.",
@@ -2135,7 +2139,7 @@
       "Lego Club is Friday, Sept. 25 from 3–4 PM."
     ],
     "sourceCheckedAt": "2026-12-04T20:31:21.336Z",
-    "uploadedNoticeHash": "uploaded-notices-5c65a0f8d4ec0122512c",
+    "uploadedNoticeHash": "uploaded-notices-2b9a14ae7cf0ee2084d1",
     "uploadedNoticeTopics": {
       "reminders": [
         "fundraiser",
@@ -2165,7 +2169,8 @@
         "dec-2026-candy-cane-sale",
         "dec-2026-dress-down-week",
         "dec-2026-pretzel-day",
-        "dec-2026-caroling-rsvp"
+        "dec-2026-caroling-rsvp",
+        "dec-2026-giving-tree-deadline-conflict"
       ],
       "parentNotices": [
         "conference",
@@ -5875,8 +5880,8 @@
     }
   ],
   "uploadedNotices": {
-    "count": 39,
-    "latestIntegratedAt": "2026-12-01T05:15:00.000Z",
+    "count": 40,
+    "latestIntegratedAt": "2026-12-06T22:59:00.000Z",
     "documents": [
       {
         "id": "weekly-reminders-2026-08-31",
@@ -6072,6 +6077,11 @@
         "id": "dec-2026-caroling-cocoa-parent-photo",
         "label": "HSA Caroling & Cocoa route flyer",
         "receivedAt": "2026-12-01"
+      },
+      {
+        "id": "weekly-planner-2026-12-07-reviewed-pdf",
+        "label": "Weekly school planner for Dec. 7–11, 2026",
+        "receivedAt": "2026-12-04"
       }
     ]
   }
