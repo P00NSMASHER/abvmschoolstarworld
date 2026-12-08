@@ -3,10 +3,10 @@
   "sourceUrl": "https://sites.google.com/view/abvmgr2/homework",
   "sourceDateProvided": false,
   "status": "assignments",
-  "checkedAt": "2026-12-08T16:40:17.101Z",
-  "firstObservedAt": "2026-12-07T13:07:44.047Z",
-  "contentChangedAt": "2026-12-07T13:07:44.047Z",
-  "contentHash": "3492c872917354b065458f0efc99089c89a4cb9692f244b66b499ea51990f4bb",
+  "checkedAt": "2026-12-08T22:32:16.615Z",
+  "firstObservedAt": "2026-12-08T22:32:16.615Z",
+  "contentChangedAt": "2026-12-08T22:32:16.615Z",
+  "contentHash": "2473229f2c99734d1bd2faaa7fa59e0fccc10e5cd321ff4fdfa5d16413c13e75",
   "assignments": [
     {
       "subject": "Spelling",
@@ -14,7 +14,7 @@
     },
     {
       "subject": "Math",
-      "task": "Page 68"
+      "task": "Math paper"
     }
   ]
 }
