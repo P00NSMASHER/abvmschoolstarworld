@@ -95,6 +95,10 @@ export function buildRuntimePack(envelope){
   // pack. The mobile app consumes the already-integrated dates, notices, notes,
   // skills and questions; it does not read these duplicate intake/audit indexes.
   delete runtime.uploadedNotices;
+  // Import bookkeeping and scheduler configuration remain in the certified full pack.
+  // The runtime uses the merged notice texts/dates and source receipts, never these duplicate indexes.
+  delete runtime.pack.uploadedNoticeTopics;
+  delete runtime.syncPolicy;
   for(const key of ["coverage","qa","sourcePolicy","studyNotesBySubject"])
     delete runtime.pack.contentPipeline[key];
   // Audit lineage and assessment contracts stay intact in the governed full pack.

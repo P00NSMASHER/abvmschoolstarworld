@@ -70,3 +70,35 @@ test('freshly merged September abbreviation variants keep all independently revi
     'weekly-reminders-2026-09-21','weekly-reminders-2026-09-07','weekly-reminders-2026-09-14'
   ]));
 });
+
+
+test("reviewed notice intake and repeat integration never advance teacher freshness",()=>{
+  const teacherReceipt=data=>structuredClone({
+    sourceLastSeenAt:data.sourceLastSeenAt,
+    sourceCapturedAt:data.sourceCapturedAt,
+    sourceLastCheckedAt:data.sourceLastCheckedAt,
+    packSourceCapturedAt:data.pack.sourceCapturedAt,
+    packGeneratedAt:data.pack.generatedAt,
+    packSourceCheckedAt:data.pack.sourceCheckedAt,
+    sourcePages:data.sourcePages,
+  });
+  const input=structuredClone(source);
+  // Model a successful teacher observation before the reviewed notice arrived.
+  input.sourceLastSeenAt=new Date(Date.parse(uploaded.lastIntegratedAt)-86400000).toISOString();
+  const before=teacherReceipt(input);
+  const now=new Date(Date.parse(uploaded.lastIntegratedAt)+3600000);
+  const unchanged=integrateUploadedNotices(structuredClone(input),structuredClone(uploaded),{now});
+  assert.equal(unchanged.changed,false);
+  assert.deepEqual(teacherReceipt(unchanged.data),before);
+  const previous=structuredClone(input);
+  previous.pack.uploadedNoticeHash="prior-reviewed-notice-hash";
+  const updated=integrateUploadedNotices(previous,structuredClone(uploaded),{now});
+  assert.equal(updated.changed,true);
+  assert.equal(updated.data.pack.uploadedNoticeHash,source.pack.uploadedNoticeHash);
+  assert.equal(updated.data.uploadedNotices.latestIntegratedAt,uploaded.lastIntegratedAt);
+  assert.deepEqual(teacherReceipt(updated.data),before);
+  assert.doesNotThrow(()=>validateUploadedNoticeIntegration(updated.data,uploaded));
+  const repeated=integrateUploadedNotices(structuredClone(updated.data),structuredClone(uploaded),{now});
+  assert.equal(repeated.changed,false);
+  assert.deepEqual(repeated.data,updated.data);
+});

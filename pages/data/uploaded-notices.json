@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastIntegratedAt": "2026-12-01T05:15:00.000Z",
+  "lastIntegratedAt": "2026-12-06T22:59:00.000Z",
   "documents": [
     {
       "id": "weekly-reminders-2026-08-31",
@@ -944,6 +944,27 @@
         "piiReviewed": true,
         "reviewedBy": "source-backed-chat-photo-review",
         "reviewedAt": "2026-12-01T05:15:00.000Z"
+      }
+    },
+    {
+      "id": "weekly-planner-2026-12-07-reviewed-pdf",
+      "label": "Weekly school planner for Dec. 7–11, 2026",
+      "receivedAt": "2026-12-04",
+      "facts": [
+        "Monday, Dec. 7: Christmas pajamas permitted; no slippers or backless shoes.",
+        "Thursday, Dec. 17: Christmas play at 1 PM; students wear school uniforms.",
+        "Tuesday, Dec. 22: Christmas party and candy cane distribution.",
+        "Wednesday, Dec. 16: Weekly planner lists Giving Tree gifts due."
+      ],
+      "provenance": {
+        "factsHash": "04fd0f3f0ab912147314108c5fc642cf3d5184b2aa25472e7ec2b7390983d4aa",
+        "sourceContentHash": "d8c74c8a4b02cf73d1b9b3cb336d5b364ce1d8d1c7a51121e8cb7b6204a2c76e"
+      },
+      "review": {
+        "status": "reviewed",
+        "piiReviewed": true,
+        "reviewedBy": "parent-source-handoff-reviewed-facts",
+        "reviewedAt": "2026-12-06T22:59:00.000Z"
       }
     }
   ],
@@ -1956,21 +1977,23 @@
     },
     {
       "date": "Thursday, Dec. 17",
-      "label": "Christmas Play — 1 PM",
+      "label": "Christmas Play — 1 PM; students wear school uniforms",
       "kind": "school event",
-      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocument": "weekly-planner-2026-12-07-reviewed-pdf",
       "sourceDocuments": [
         "dec-2026-school-calendar-parent-photo",
-        "weekly-planner-2026-11-16-parent-photo"
+        "weekly-planner-2026-11-16-parent-photo",
+        "weekly-planner-2026-12-07-reviewed-pdf"
       ]
     },
     {
       "date": "Tuesday, Dec. 22",
-      "label": "Christmas celebration at school",
+      "label": "Christmas celebration at school; candy cane distribution",
       "kind": "school event",
-      "sourceDocument": "dec-2026-school-calendar-parent-photo",
+      "sourceDocument": "weekly-planner-2026-12-07-reviewed-pdf",
       "sourceDocuments": [
-        "dec-2026-school-calendar-parent-photo"
+        "dec-2026-school-calendar-parent-photo",
+        "weekly-planner-2026-12-07-reviewed-pdf"
       ]
     },
     {
@@ -2047,11 +2070,12 @@
     },
     {
       "date": "Monday, Dec. 7",
-      "label": "Pajama Dress Down Day — Christmas pajamas; hot chocolate (Aevidum Club)",
+      "label": "Pajama Dress Down Day — Christmas pajamas; hot chocolate (Aevidum Club); no slippers or backless shoes",
       "kind": "school event",
-      "sourceDocument": "dec-2026-dress-down-parent-photo",
+      "sourceDocument": "weekly-planner-2026-12-07-reviewed-pdf",
       "sourceDocuments": [
-        "dec-2026-dress-down-parent-photo"
+        "dec-2026-dress-down-parent-photo",
+        "weekly-planner-2026-12-07-reviewed-pdf"
       ]
     },
     {
@@ -2288,6 +2312,11 @@
       "topic": "dec-2026-caroling-rsvp",
       "text": "Optional Caroling & Cocoa on Dec. 18: RSVP via the flyer if attending and join the HSA group for weather/route updates. No RSVP deadline printed.",
       "sourceDocument": "dec-2026-caroling-cocoa-parent-photo"
+    },
+    {
+      "topic": "dec-2026-giving-tree-deadline-conflict",
+      "text": "Giving Tree: specific flyer says Dec. 15; Dec. 7 weekly planner says Dec. 16. Use Dec. 15 unless the school confirms an extension.",
+      "sourceDocument": "weekly-planner-2026-12-07-reviewed-pdf"
     }
   ],
   "parentNotices": [

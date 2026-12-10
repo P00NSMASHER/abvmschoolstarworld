@@ -17,17 +17,20 @@ const {uniqueEvents,uniqueRows}=scope.window.ABVMSchoolUpdates;
 
 function calendar(day,pattern){return data.pack.importantDates.filter(item=>dateKey(item.date)===day&&(!pattern||pattern.test(item.label)));}
 
-test('all three reviewed sources, 39 notices and anonymous schoolwork survive integration',()=>{
- assert.equal(notice.documents.length,39);
- assert.equal(new Set(notice.documents.map(item=>item.id)).size,39);
+const historicalNoticeIds=["weekly-reminders-2026-08-31","weekly-reminders-2026-09-07","weekly-reminders-2026-09-14","school-flyer-ca26241222dca1cf4795","dress-down-2026-09-25","weekly-reminders-2026-09-21","school-email-b44b85fd20772d689a49","weekly-reminders-2026-09-28","school-flyer-e8dbe7d93fcf35bc311a","october-calendar-2026","october-lunch-menu-2026","chick-fil-a-order-form-2026-10","flag-football-2026-10","birthday-party-2026-10-18","weekly-reminders-2026-10-05","st-nicholas-cyo-basketball-2026","gift-card-winners-2026-10-01-02","reading-royals-family-night-2026-11-21","cyo-basketball-grades-3-8-2026","servants-for-all-hygiene-2026-10","hsa-nut-roll-office-2026","hsa-nut-roll-order-a-2026","hsa-nut-roll-order-b-2026","eucharistic-consecration-2026","weekly-reminders-2026-10-12","melissa-weekly-planner-2026-10-12-user-reviewed","lunch-revision-2026-10-15","weekly-reminders-2026-10-19","weekly-reminders-2026-10-26","nov-2026-school-calendar-parent-photo","nov-2026-lunch-menu-parent-photo","hsa-newsletter-2026-11-parent-pdf","hsa-melody-message-cheer-dec-2026","weekly-planner-2026-11-16-parent-photo","dec-2026-school-calendar-parent-photo","dec-2026-dress-down-parent-photo","dec-2026-giving-tree-parent-photo","dec-2026-lunch-menu-parent-photo","dec-2026-caroling-cocoa-parent-photo"];
+
+test('all historical reviewed sources and anonymous schoolwork survive later notice intake',()=>{
+ const noticeIds=new Set(notice.documents.map(item=>item.id));
+ assert.equal(noticeIds.size,notice.documents.length,'duplicate notice identity');
+ for(const historicalId of historicalNoticeIds)assert.ok(noticeIds.has(historicalId),'missing historical notice: '+historicalId);
  for(const id of ids){
   const source=notice.documents.find(item=>item.id===id);
   assert.ok(source,id);assert.equal(source.review.piiReviewed,true);
   assert.match(source.provenance.sourceContentHash,/^[a-f0-9]{64}$/);
   assert.equal(source.provenance.factsHash,createHash('sha256').update(JSON.stringify(source.facts)).digest('hex'));
  }
- assert.equal(validateUploadedNoticePolicy(notice).documents,39);
- assert.equal(validateUploadedNoticeIntegration(data,notice).documents,39);
+ assert.equal(validateUploadedNoticePolicy(notice).documents,noticeIds.size);
+ assert.equal(validateUploadedNoticeIntegration(data,notice).documents,noticeIds.size);
  assert.equal(data.pack.uploadedNoticeHash,noticeHash(notice));
  const legacyLessonIds=["fact-families","subjects","writing","daily26","daily24","maintenance","feelings","daily23","daily21","library","religion2","daily22","spelling-oct-09-2026","nov26-common-proper-nouns","nov26-daily38-math","nov26-daily43-math","nov26-daily42-placevalue","nov26-families-work-words","nov26-daily39-math","nov26-daily40-math","nov26-organize-ideas","nov26-daily44-math","nov26-reading-detail","nov26-math-maintenance","nov26-spelling-patterns","nov26-families-work-reading","nov3-photo-math-ch2-written","nov3-photo-math-maintenance","nov3-photo-spelling-patterns","nov3-photo-math-ch2-four-choice","nov3-photo-nouns-written","nov3-photo-nouns-assessment","nov3-photo-day47-ela","nov3-photo-day47-math","nov3-photo-halloween-reading","nov3-photo-doubles-domino","nov10-returned-spelling-patterns","nov10-returned-math-maintenance","nov10-returned-math-chapter-two","nov12-pdf-unit2-o-phonemes","nov12-pdf-unit2-endings-words","nov12-pdf-unit2-u-phonemes","nov12-pdf-unit2-cvce","nov12-pdf-bear-vocabulary","nov12-pdf-warmup-language","nov12-pdf-warmup-math","nov12-pdf-subjects-predicates","nov12-pdf-placevalue-equivalence"];
  const intakeLessonIds=["nov24-cumulative-long-vowel-patterns","nov24-cumulative-compound-words","nov24-cumulative-spelling-vowel-teams","nov24-cumulative-related-facts","nov24-cumulative-math-directions","nov24-cumulative-part-whole-stories","nov24-cumulative-regrouping-tens"];
@@ -110,4 +113,26 @@ test('a fresh teacher Home recheck cannot restore superseded unspecified Nut Rol
  ));
  assert.deepEqual(corrected.data,expected,'only the superseded teacher label may be removed');
  assert.equal(corrected.data.pack.importantDates.filter(item=>dateKey(item.date)==='nov-17'&&/nut roll delivery.*3–4:30 PM/i.test(item.label)).length,1);
+});
+
+
+test('December 7 planner enriches existing dates and preserves earlier reviewed lineage',()=>{
+ const id='weekly-planner-2026-12-07-reviewed-pdf';
+ const doc=notice.documents.find(d=>d.id===id);
+ assert.ok(doc,'reviewed weekly planner missing');
+ assert.equal(doc.provenance.sourceContentHash,'d8c74c8a4b02cf73d1b9b3cb336d5b364ce1d8d1c7a51121e8cb7b6204a2c76e');
+ assert.equal(doc.provenance.factsHash,createHash('sha256').update(JSON.stringify(doc.facts)).digest('hex'));
+ assert.equal(doc.review.piiReviewed,true);
+ for(const [day,oldId,pattern] of [
+  ['dec-7','dec-2026-dress-down-parent-photo',/no slippers or backless shoes/],
+  ['dec-17','weekly-planner-2026-11-16-parent-photo',/Christmas Play — 1 PM; students wear school uniforms/],
+  ['dec-22','dec-2026-school-calendar-parent-photo',/candy cane distribution/],
+ ]){
+   const rows=calendar(day,pattern);
+   assert.equal(rows.length,1,day+' must have one enriched calendar event');
+   assert.ok(rows[0].sourceDocument===id||rows[0].sourceDocuments?.includes(id));
+   assert.ok(rows[0].sourceDocuments?.includes(oldId),'original source lineage must survive enrichment');
+ }
+ assert.ok(calendar('dec-15',/Giving Tree/).length>=1,'preserve earlier flyer deadline');
+ assert.ok(data.pack.reminders.some(text=>/Giving Tree: specific flyer says Dec\. 15;.*Dec\. 16/.test(text)),'explicit conflict receipt missing');
 });

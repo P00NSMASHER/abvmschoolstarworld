@@ -208,12 +208,31 @@ test("Today never treats Door Decorating Contest as a test",async({page})=>{
 });
 
 
-test("Today does not show Attend Mass before the verified Mass date",async({page})=>{
-  await page.clock.setFixedTime(new Date("2026-10-05T12:00:00-04:00"));
-  await page.goto("/#today");
-  await expect(page.locator(".today-panel")).toBeVisible({timeout:10_000});
-  await expect(page.locator(".today-panel .check-item")).toHaveCount(0);
-  await expect(page.locator(".today-panel .timeline")).not.toContainText(/\bMass\b/);
+test("Today does not show Attend Mass before the verified Mass date",async({page,browser},testInfo)=>{
+  // The suite's shared beforeEach has already booted page on the real date.
+  // A same-hash navigation does not guarantee a new document or reset its
+  // initialized calendar. Use a clean, project-sized context and install the
+  // historical clock before the first app navigation, just like the positive
+  // Mass-date regression below.
+  const context=await browser.newContext({
+    serviceWorkers:"block",
+    viewport:page.viewportSize(),
+    isMobile:testInfo.project.use.isMobile??false,
+    hasTouch:testInfo.project.use.hasTouch??false,
+    baseURL:testInfo.project.use.baseURL??"http://127.0.0.1:4173",
+  });
+  try{
+    const historicalPage=await context.newPage();
+    const date=new Date("2026-10-05T12:00:00-04:00");
+    await historicalPage.clock.setFixedTime(date);
+    await historicalPage.goto("/#today");
+    expect(await historicalPage.evaluate(()=>new Date().toISOString())).toBe(date.toISOString());
+    await expect(historicalPage.locator(".today-panel")).toBeVisible({timeout:10_000});
+    await expect(historicalPage.locator(".today-panel .check-item")).toHaveCount(0);
+    await expect(historicalPage.locator(".today-panel .timeline")).not.toContainText(/\bMass\b/);
+  }finally{
+    await context.close();
+  }
 });
 
 test("Today shows Attend Mass on the verified Mass date",async({page,browser})=>{

@@ -106,17 +106,12 @@ export function integrateUploadedNotices(data,uploaded,{now=new Date()}={}){
     parentNotices:[...new Set(uploaded.parentNotices.map(item=>item.topic))]
   };
   pack.uploadedNoticeHash=nextHash;
-  if(changed){
-    const stamp=now.toISOString();
-    pack.sourceCapturedAt=stamp;
-    pack.generatedAt=stamp;
-    data.sourceCapturedAt=stamp;
-  }
+  // Reviewed notices have their own receipt below. Never advance teacher-source
+  // capture, generation or observation timestamps without a teacher-source check.
   const countSentence=`${uploaded.documents.length} uploaded school notices are integrated with the teacher pages.`;
   if(/\d+ uploaded school notices are integrated with the teacher pages\./.test(String(pack.summary||""))){
     pack.summary=String(pack.summary).replace(/\d+ uploaded school notices are integrated with the teacher pages\./,countSentence);
   }
-  if(Date.parse(uploaded.lastIntegratedAt)>Date.parse(data.sourceLastSeenAt||0))data.sourceLastSeenAt=uploaded.lastIntegratedAt;
   data.uploadedNotices={
     count:uploaded.documents.length,
     latestIntegratedAt:uploaded.lastIntegratedAt,
