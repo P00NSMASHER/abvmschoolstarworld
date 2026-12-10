@@ -1,0 +1,66 @@
+{
+  "candidateId": "curriculum-reading-ela-possessive-nouns-test-thursday-dec-10-d9a54542ac",
+  "familyId": "possessive-nouns-test-thursday-dec-10",
+  "subject": "Reading / ELA",
+  "topic": "possessive nouns (test Thursday, Dec. 10)",
+  "sourceHash": "teacher-pages-d7baf060baf74cd94dbe",
+  "generatedAt": "2026-12-10T01:33:47.422Z",
+  "sourceContext": {
+    "quality": "unresolved",
+    "matchMethod": "none",
+    "subject": "Reading / ELA",
+    "topic": "possessive nouns (test Thursday, Dec. 10)",
+    "evidenceExcerptHash": "sha256:8c01516b5d5f527a1fc92d5c3eca1bf08fdf51f68e1794872d00d3e6941f3ec1"
+  },
+  "featureFlag": "curriculum-family:possessive-nouns-test-thursday-dec-10-candidate",
+  "enabledByDefault": false,
+  "registryMatch": null,
+  "minimumSemanticVariants": 8,
+  "requiredQuestionTypes": [
+    "direct",
+    "transfer",
+    "reasoning"
+  ],
+  "proposedQuestions": [],
+  "authoring": {
+    "status": "AUTHORING_REQUIRED",
+    "generatedQuestionCount": 0,
+    "minimumSemanticVariants": 8,
+    "requiredQuestionTypes": [
+      "direct",
+      "transfer",
+      "reasoning"
+    ],
+    "requiredQuestionFields": [
+      "questionType",
+      "prompt",
+      "choices",
+      "answer",
+      "explanation",
+      "hint",
+      "dok",
+      "difficulty"
+    ]
+  },
+  "rollout": {
+    "featureFlagRequired": false,
+    "automatedQaRequired": true,
+    "safeUsageEvidenceRequired": false,
+    "manualPromotionRequired": false,
+    "automaticPromotion": true
+  },
+  "readiness": {
+    "status": "HOLD",
+    "blockers": [
+      "page-exact-source-context-required",
+      "minimum-semantic-variants:0/8",
+      "question-type-required:direct",
+      "question-type-required:transfer",
+      "question-type-required:reasoning",
+      "automated-qa-required"
+    ],
+    "automaticPromotion": false,
+    "automaticDelete": false,
+    "automaticRewrite": false
+  }
+}
