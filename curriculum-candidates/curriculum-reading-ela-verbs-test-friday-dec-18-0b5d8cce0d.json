@@ -1,0 +1,66 @@
+{
+  "candidateId": "curriculum-reading-ela-verbs-test-friday-dec-18-0b5d8cce0d",
+  "familyId": "verbs-test-friday-dec-18",
+  "subject": "Reading / ELA",
+  "topic": "verbs (test Friday, Dec. 18)",
+  "sourceHash": "teacher-pages-0865c99e14a0e78dc5e9",
+  "generatedAt": "2026-12-11T04:21:40.825Z",
+  "sourceContext": {
+    "quality": "unresolved",
+    "matchMethod": "none",
+    "subject": "Reading / ELA",
+    "topic": "verbs (test Friday, Dec. 18)",
+    "evidenceExcerptHash": "sha256:48540c0f4c4a59d67e00ae25d66e222ab041b0c261c186c281b092821e9c537c"
+  },
+  "featureFlag": "curriculum-family:verbs-test-friday-dec-18-candidate",
+  "enabledByDefault": false,
+  "registryMatch": null,
+  "minimumSemanticVariants": 8,
+  "requiredQuestionTypes": [
+    "direct",
+    "transfer",
+    "reasoning"
+  ],
+  "proposedQuestions": [],
+  "authoring": {
+    "status": "AUTHORING_REQUIRED",
+    "generatedQuestionCount": 0,
+    "minimumSemanticVariants": 8,
+    "requiredQuestionTypes": [
+      "direct",
+      "transfer",
+      "reasoning"
+    ],
+    "requiredQuestionFields": [
+      "questionType",
+      "prompt",
+      "choices",
+      "answer",
+      "explanation",
+      "hint",
+      "dok",
+      "difficulty"
+    ]
+  },
+  "rollout": {
+    "featureFlagRequired": false,
+    "automatedQaRequired": true,
+    "safeUsageEvidenceRequired": false,
+    "manualPromotionRequired": false,
+    "automaticPromotion": true
+  },
+  "readiness": {
+    "status": "HOLD",
+    "blockers": [
+      "page-exact-source-context-required",
+      "minimum-semantic-variants:0/8",
+      "question-type-required:direct",
+      "question-type-required:transfer",
+      "question-type-required:reasoning",
+      "automated-qa-required"
+    ],
+    "automaticPromotion": false,
+    "automaticDelete": false,
+    "automaticRewrite": false
+  }
+}
