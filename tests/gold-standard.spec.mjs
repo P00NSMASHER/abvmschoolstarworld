@@ -667,3 +667,30 @@ test("week summary cleanly lists five lunches and governed weekly tests",async({
   expect(synthetic).toContain("Meal 9");
   expect(synthetic).toContain("Math facts quiz");
 });
+
+test("short-phone Test Prep keeps assessment details and actions intact through resize",async({page})=>{
+  await page.clock.setFixedTime(new Date("2026-10-07T12:00:00-04:00"));
+  await page.setViewportSize({width:390,height:852});
+  await page.goto("/?rollback=short-phone#study");
+  await expect(page.locator(".games-screen")).toHaveAttribute("data-study-state","ready");
+  await page.locator("[data-open-prep]").click();
+  const card=page.locator("[data-study-tests]");
+  await expect(card).toBeVisible();
+  const original=await card.innerText();
+  const actions=["[data-test-single]",".prep-material-actions > [data-test-guide]",".prep-material-actions > [data-test-worksheet]"];
+  const regular=await Promise.all(actions.map(selector=>page.locator(selector).boundingBox()));
+  await page.setViewportSize({width:375,height:812});
+  await page.addStyleTag({content:".phone-app{height:calc(100dvh - 93px);margin-top:59px}body{padding-bottom:34px}"});
+  await expect(card).toHaveText(original,{useInnerText:true});
+  const nav=await page.locator(".bottom-nav").boundingBox();
+  expect(nav).not.toBeNull();
+  for(const [index,selector] of actions.entries()){
+    const control=page.locator(selector);
+    await expect(control).toBeVisible();
+    const box=await control.boundingBox();
+    expect(box.height).toBeGreaterThanOrEqual(44);
+    expect(box.height).toBeGreaterThanOrEqual(regular[index].height-1);
+    expect(box.y+box.height,selector+" retains space above the navigation").toBeLessThanOrEqual(nav.y+1);
+  }
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
+});

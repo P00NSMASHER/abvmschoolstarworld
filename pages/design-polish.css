@@ -2206,3 +2206,11 @@
     margin-top:-33px;
   }
 }
+
+/* Short phones: reclaim decorative block spacing without changing content,
+   control dimensions, font sizes, or the existing first-viewport test. */
+@media(max-width:405px) and (max-height:820px){
+  .games-screen:not(.is-playing) .prep-sheet{padding-top:6px}
+  .games-screen:not(.is-playing) .prep-topic-card{padding-block:7px}
+  .games-screen:not(.is-playing) .prep-material-actions{margin-top:4px}
+}
