@@ -1,9 +1,9 @@
 const CACHE_PREFIX = "abvm-grade2-parent-companion-";
-const CACHE = "abvm-grade2-parent-companion-v211-reproducible-reliability-fixes";
+const CACHE = "abvm-grade2-parent-companion-v212-short-phone-prep";
 const STATIC_SHELL = [
   "./index.html",
   "./styles.css?v=116",
-  "./design-polish.css?v=19",
+  "./design-polish.css?v=20",
   "./study-games-materials.css?v=23",
   "./study-review.js?v=4",
   "./app.js?v=175",
