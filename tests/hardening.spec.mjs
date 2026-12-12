@@ -89,12 +89,47 @@ test("Week reminders follow the selected day instead of the first reminder",asyn
 
 test("Family reuses the task policy and does not promote background routines",async({page})=>{
   await openTab(page,"Progress");
-  const actions=await page.locator(".family-actions-card").innerText();
-  expect(actions).not.toContain("Cover books");
-  expect(actions).not.toContain("Keep Reading Log and Behavior Chart in the HW folder");
-  expect(actions).not.toContain("Return everything in the HW folder");
-  expect(actions).not.toMatch(/^.*\bRead\b.*$/m);
-  expect(actions).toMatch(/OptionC|fundraiser|Picture Day|Mass|Chick-fil-A/i);
+  // A real week may legitimately have no family actions. Check whatever is
+  // present, then prove both sides of the policy with a deterministic fixture.
+  for(const card of await page.locator(".family-actions-card").all()){
+    const actions=await card.innerText();
+    expect(actions).not.toContain("Cover books");
+    expect(actions).not.toContain("Keep Reading Log and Behavior Chart in the HW folder");
+    expect(actions).not.toContain("Return everything in the HW folder");
+    expect(actions).not.toMatch(/^.*\bRead\b.*$/m);
+  }
+  const negative=[
+    {subject:"Parent",task:"Cover books"},
+    {subject:"Parent",task:"Keep Reading Log and Behavior Chart in the HW folder"},
+    {subject:"Parent",task:"Return everything in the HW folder"},
+    {subject:"Reading",task:"Read"},
+    {subject:"Parent",task:"Attend Mass"},
+    {subject:"Math",task:"Page 99"}
+  ];
+  const positive="Fixture: return permission slip";
+  const reminder="Monday, Dec. 14: Fixture order form due";
+  const expired="Sunday, Dec. 13: Expired fixture reminder";
+  let includeActions=true;
+  await page.route(/\/data\/study-pack(?:-runtime)?\.json(?:\?.*)?$/,async route=>{
+    const response=await route.fetch();
+    const body=await response.json();
+    const rows=includeActions?[...negative,{subject:"Parent",task:positive}]:negative;
+    body.pack.homework=rows.map(row=>({...row,day:"Current Homework posting"}));
+    body.pack.reminders=includeActions?[expired,reminder]:[expired];
+    await route.fulfill({response,json:body});
+  });
+  await page.clock.setFixedTime(new Date("2026-12-14T12:00:00-05:00"));
+  // beforeEach already booted the real app. Reload so the fixture and clock
+  // are in force before the next app boot, rather than changing just the hash.
+  await page.reload();
+  const card=page.locator(".family-actions-card");
+  await expect(card.locator("li")).toHaveText([positive,reminder]);
+  for(const row of negative)await expect(card).not.toContainText(row.task);
+  await expect(card).not.toContainText(expired);
+  includeActions=false;
+  await page.reload();
+  await expect(page.locator(".family-screen")).toBeVisible();
+  await expect(card).toHaveCount(0);
 });
 
 test("Calendar Specials are rendered from the verified Specials source",async({page})=>{
