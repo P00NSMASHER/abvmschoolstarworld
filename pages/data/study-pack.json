@@ -1833,58 +1833,57 @@
     ],
     "lunchMenu": [
       {
-        "date": "2026-12-07",
-        "day": "Monday, Dec. 7",
+        "date": "2026-12-14",
+        "day": "Monday, Dec. 14",
         "items": [
-          "Breaded chicken wrap",
-          "Brown rice",
-          "Steamed corn",
+          "Breaded chicken",
+          "Buttered pasta",
+          "Baked beans",
           "Fruit"
         ],
         "sourceId": "abvm-2026-12-parent-school-menu"
       },
       {
-        "date": "2026-12-08",
-        "day": "Tuesday, Dec. 8",
+        "date": "2026-12-15",
+        "day": "Tuesday, Dec. 15",
         "items": [
-          "Taco Tuesday & chips",
-          "Cheese",
-          "Lettuce",
-          "Salsa",
-          "Green beans",
+          "Meatball & gravy",
+          "Mashed potatoes",
+          "Garlic stick",
+          "Corn",
           "Fruit"
         ],
         "sourceId": "abvm-2026-12-parent-school-menu"
       },
       {
-        "date": "2026-12-09",
-        "day": "Wednesday, Dec. 9",
+        "date": "2026-12-16",
+        "day": "Wednesday, Dec. 16",
         "items": [
-          "Fish shapes",
-          "French fries",
-          "Steamed broccoli",
-          "Fruit"
-        ],
-        "sourceId": "abvm-2026-12-parent-school-menu"
-      },
-      {
-        "date": "2026-12-10",
-        "day": "Thursday, Dec. 10",
-        "items": [
-          "Beef-a-roni",
-          "WG roll",
-          "Cheese",
+          "French toast sticks",
+          "Hash brown",
+          "Sausage",
           "Steamed carrots",
           "Fruit"
         ],
         "sourceId": "abvm-2026-12-parent-school-menu"
       },
       {
-        "date": "2026-12-11",
-        "day": "Friday, Dec. 11",
+        "date": "2026-12-17",
+        "day": "Thursday, Dec. 17",
         "items": [
-          "Baked pizza",
-          "Garden salad",
+          "Macaroni & cheese",
+          "Breaded chicken",
+          "Stewed tomatoes",
+          "Fruit"
+        ],
+        "sourceId": "abvm-2026-12-parent-school-menu"
+      },
+      {
+        "date": "2026-12-18",
+        "day": "Friday, Dec. 18",
+        "items": [
+          "Hamburger on WG roll",
+          "French fries",
           "Steamed peas",
           "Fruit"
         ],
@@ -2218,16 +2217,16 @@
     "lunchMenuSource": {
       "status": "current-week",
       "retrievalState": "verified",
-      "checkedAt": "2026-12-10T11:08:05.400Z",
-      "lastAttemptAt": "2026-12-10T11:08:05.400Z",
+      "checkedAt": "2026-12-14T05:21:05.653Z",
+      "lastAttemptAt": "2026-12-14T05:21:05.653Z",
       "provider": "Saint Clair Area School District",
       "school": "Assumption BVM School",
       "feedUrl": "https://api-v2.appdeploy.ai/app/abvm-source-bridge-gkj08k/api/lunch-menu",
       "verificationMode": "reviewed-school-handout",
       "parentResourcesUrl": "https://www.assumptionbvmschool.net/parent-resources",
-      "weekStart": "2026-12-07",
-      "weekEnd": "2026-12-11",
-      "coverageThrough": "2026-12-11",
+      "weekStart": "2026-12-14",
+      "weekEnd": "2026-12-18",
+      "coverageThrough": "2026-12-18",
       "missingDates": [],
       "sourcePages": [
         {
@@ -2236,7 +2235,7 @@
           "contentHash": "72297446a2717dffece04201ddc58ecbb2458e3a9bbbac585398ebfaa603a499",
           "proofMode": "reviewed-notice",
           "reviewedAt": "2026-12-01T05:15:00.000Z",
-          "checkedAt": "2026-12-10T11:08:05.400Z",
+          "checkedAt": "2026-12-14T05:21:05.653Z",
           "state": "reviewed-notice"
         }
       ],
@@ -3199,7 +3198,7 @@
         "sourceId": "abvm-2026-12-parent-school-menu"
       }
     ],
-    "lunchMenuHash": "c5622c06a80bbfab2b99bcaca05f39db06d9cbc21868535e9fbf42ac775bdfb5",
+    "lunchMenuHash": "cdcc2f5ae39f22f6c98c69575caa078046a7428aacbfc775f6ccc9d87d27da0e",
     "contentPipeline": {
       "schemaVersion": 2,
       "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
