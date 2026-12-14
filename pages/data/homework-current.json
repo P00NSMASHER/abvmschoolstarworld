@@ -2,10 +2,15 @@
   "schemaVersion": 1,
   "sourceUrl": "https://sites.google.com/view/abvmgr2/homework",
   "sourceDateProvided": false,
-  "status": "no-specific-posting",
-  "checkedAt": "2026-12-14T17:56:05.200Z",
-  "firstObservedAt": "2026-12-11T21:58:35.154Z",
-  "contentChangedAt": "2026-12-11T21:58:35.154Z",
-  "contentHash": "cc2f44a7607f774f7d0bf02f76fdc4500d9c367398a0daa9a6d2c93a140bf2f3",
-  "assignments": []
+  "status": "assignments",
+  "checkedAt": "2026-12-14T22:28:53.883Z",
+  "firstObservedAt": "2026-12-14T22:28:53.883Z",
+  "contentChangedAt": "2026-12-14T22:28:53.883Z",
+  "contentHash": "e700a368c203e18400393285b677038ea55cd9f4daf668565491f7264f97f6fe",
+  "assignments": [
+    {
+      "subject": "Spelling",
+      "task": "Spelling Choice Board activity"
+    }
+  ]
 }
