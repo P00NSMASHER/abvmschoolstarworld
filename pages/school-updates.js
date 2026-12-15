@@ -80,5 +80,17 @@ function officialCalendarLink(){
     '<a href="https://www.assumptionbvmschool.net/about/calendar" target="_blank" rel="noopener noreferrer">'+
     'Official ABVM calendar <span aria-hidden="true">↗</span></a></div>';
 }
-window.ABVMSchoolUpdates=Object.freeze({uniqueEvents,uniqueRows,noticesCard,officialCalendarLink});
+// Older clients reject the non-array form and use the full verified pack.
+// On a decoding error the normal full-pack and last-good fallbacks still run.
+async function expandCalendar(data){
+  const dates=data?.pack?.importantDates;
+  if(!dates||Array.isArray(dates)||typeof dates.gzip!=="string")return data;
+  const bytes=Uint8Array.from(atob(dates.gzip),c=>c.charCodeAt(0));
+  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+  const events=await new Response(stream).json();
+  if(!Array.isArray(events)||!events.length||events.length!==dates.count)throw Error("Invalid calendar");
+  data.pack.importantDates=events;
+  return data;
+}
+window.ABVMSchoolUpdates=Object.freeze({expandCalendar,uniqueEvents,uniqueRows,noticesCard,officialCalendarLink});
 })();

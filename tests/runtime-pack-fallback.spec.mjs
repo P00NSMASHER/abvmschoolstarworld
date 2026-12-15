@@ -134,3 +134,29 @@ test("render failure rolls back before the validated fallback is admitted",async
   await expect(page.locator('[aria-labelledby="family-current-notices"]')).not.toContainText("Candidate that must roll back");
   await context.close();
 });
+
+test("compressed calendar restores every row before rendering and damaged data uses the full pack",async({browser})=>{
+  const {gzipSync}=await import('node:zlib');
+  const context=await browser.newContext({serviceWorkers:'block'});
+  try {
+    const page=await context.newPage();
+    const source=await staticPack(page.request);
+    const runtime=structuredClone(source);
+    const dates=runtime.pack.importantDates;
+    runtime.pack.importantDates={count:dates.length,gzip:gzipSync(JSON.stringify(dates)).toString('base64')};
+    let fallbacks=0;
+    await page.route('**/data/study-pack-runtime.json*',route=>route.fulfill({json:runtime}));
+    await page.route('**/data/study-pack.json*',route=>{
+      fallbacks++;
+      return route.fulfill({json:source});
+    });
+    await page.goto(APP+'/#calendar');
+    await expect(page.locator('.calendar-screen')).toBeVisible();
+    expect(fallbacks).toBe(0);
+    expect(await page.evaluate(async data=>(await window.ABVMSchoolUpdates.expandCalendar(data)).pack.importantDates,runtime)).toEqual(dates);
+    runtime.pack.importantDates.gzip='invalid';
+    await page.reload();
+    await expect(page.locator('.calendar-screen')).toBeVisible();
+    expect(fallbacks).toBe(1);
+  }finally{await context.close();}
+});

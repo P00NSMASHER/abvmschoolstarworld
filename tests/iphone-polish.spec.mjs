@@ -215,36 +215,29 @@ test('on-demand lesson bullets reserve space and never collide with copy',async(
   const notes=await openNotes(page);
   // Every topic, class note and saved lesson uses conventional bullets with marker space.
   const cards=notes.locator('[data-note-subject]:not([hidden]) .study-note-topic');
-  expect(await cards.locator('li').count()).toBeGreaterThan(0);
-  for(let i=0;i<await cards.count();i++){
-    const card=cards.nth(i);
-    const items=card.locator('li');
-    for(let j=0;j<await items.count();j++){
-      const item=items.nth(j);
-      const text=(await item.innerText()).trim();
-      expect(/^[✓•]/.test(text),`lesson ${i+1} item ${j+1} duplicates its marker in text`).toBeFalsy();
-      const geometry=await item.evaluate(el=>{
-        const style=getComputedStyle(el);
-        const before=getComputedStyle(el,'::before');
-        const list=el.closest('ul');
-        const row=el.getBoundingClientRect();
-        const parent=list.getBoundingClientRect();
-        return {
-          display:style.display,
-          marker:style.listStyleType,
-          markerPosition:style.listStylePosition,
-          markerSpace:row.left-parent.left,
-          beforeContent:before.content,
-          overflows:el.scrollWidth>el.clientWidth+1
-        };
-      });
-      expect(geometry.display).toBe('list-item');
-      expect(geometry.marker).toBe('disc');
-      expect(geometry.markerPosition).toBe('outside');
-      expect(geometry.markerSpace).toBeGreaterThanOrEqual(18);
-      expect(geometry.beforeContent).not.toContain('✓');
-      expect(geometry.overflows).toBeFalsy();
-    }
+  // Read all visible lesson geometry in one browser turn. Re-querying each
+  // locator for every list item times out as the school archive grows.
+  const items=await cards.locator('li').evaluateAll(nodes=>nodes.map(el=>{
+    const style=getComputedStyle(el);
+    return {
+      text:el.innerText.trim(),
+      display:style.display,
+      marker:style.listStyleType,
+      markerPosition:style.listStylePosition,
+      markerSpace:el.getBoundingClientRect().left-el.closest('ul').getBoundingClientRect().left,
+      beforeContent:getComputedStyle(el,'::before').content,
+      overflows:el.scrollWidth>el.clientWidth+1
+    };
+  }));
+  expect(items.length).toBeGreaterThan(0);
+  for(const [index,item] of items.entries()){
+    expect(/^[✓•]/.test(item.text),`lesson item ${index+1} duplicates its marker in text`).toBeFalsy();
+    expect(item.display).toBe('list-item');
+    expect(item.marker).toBe('disc');
+    expect(item.markerPosition).toBe('outside');
+    expect(item.markerSpace).toBeGreaterThanOrEqual(18);
+    expect(item.beforeContent).not.toContain('✓');
+    expect(item.overflows).toBeFalsy();
   }
 });
 

@@ -1,3 +1,4 @@
+import {gzipSync} from 'node:zlib';
 import {exactSkillTopics} from '../pages/study-notes-scope.mjs';
 import {correctOriginalQuestion} from './question-corrections.mjs';
 import fs from "node:fs";
@@ -128,7 +129,18 @@ export function buildRuntimePack(envelope){
   return runtime;
 }
 export function runtimePackJson(envelope){
-  return JSON.stringify(buildRuntimePack(envelope))+"\n";
+  const runtime=buildRuntimePack(envelope);
+  const plain=JSON.stringify(runtime)+"\n";
+  // When review questions expire the retained calendar can dominate the
+  // payload. Encode only that array on the wire, keeping every event and
+  // its complete source trail. The ordinary representation stays unchanged.
+  if(Buffer.byteLength(plain)<Buffer.byteLength(JSON.stringify(envelope))*.7)return plain;
+  const events=runtime.pack.importantDates;
+  if(!Array.isArray(events)||!events.length)return plain;
+  const bytes=Buffer.from(JSON.stringify(events));
+  runtime.pack.importantDates={gzip:gzipSync(bytes).toString('base64'),count:events.length};
+  const compact=JSON.stringify(runtime)+"\n";
+  return Buffer.byteLength(compact)<Buffer.byteLength(plain)?compact:plain;
 }
 
 const isDirect=process.argv[1]&&fileURLToPath(import.meta.url)===path.resolve(process.argv[1]);

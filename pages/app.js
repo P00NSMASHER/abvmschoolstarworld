@@ -674,7 +674,9 @@ async function readPackUrl(url){
   try{
     const response=await fetch(url,{cache:"no-store",signal:controller.signal});
     if(!response.ok)throw new Error("HTTP "+response.status+" for "+url);
-    const data=validatePackEnvelope(await response.json(),url);
+    const raw=await response.json();
+    if(raw?.pack?.importantDates?.gzip)await window.ABVMSchoolUpdates.expandCalendar(raw);
+    const data=validatePackEnvelope(raw,url);
     return{response,data};
   }finally{clearTimeout(timeout)}
 }

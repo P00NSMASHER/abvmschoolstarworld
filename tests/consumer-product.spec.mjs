@@ -1,3 +1,4 @@
+import {progressSkills} from './helpers/multi-skill-pack.mjs';
 import {test,expect} from '@playwright/test';
 
 test.use({serviceWorkers:'block'});
@@ -101,8 +102,7 @@ test('Progress has an honest empty state and keeps evidence on the device',async
 });
 
 test('Progress shows recent independent, recalled and reinforcement evidence without changing history',async({page},info)=>{
-  const envelope=await (await page.request.get('/data/study-pack.json')).json();
-  const skills=envelope.pack.contentPipeline.skills.slice(0,3);
+  const skills=await progressSkills(page,3);
   expect(skills).toHaveLength(3);
   const now=Date.parse('2026-10-07T12:00:00-04:00');
   await page.clock.setFixedTime(new Date(now));

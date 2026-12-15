@@ -266,6 +266,8 @@ test("Study Games hard-blocks list-recognition and restores researched quality g
       contextVocabularyCount,
       expectedVocabularyIds:vocabularyIds(source.pack?.contentPipeline?.questions||[]),
       actualVocabularyIds:vocabularyIds(catalog.questions.filter(q=>q.tier==="material")),
+      currentSkillCount:authorizedSkills.size,
+      selectionCount:selected.length,
       selectionMaxPerSkill:maxSkillCount(selected),
       selectionConsecutive:selected.some((q,i)=>i>0&&selected[i-1].skill===q.skill)
     };
@@ -288,8 +290,13 @@ test("Study Games hard-blocks list-recognition and restores researched quality g
     expect(report.actualVocabularyIds).toEqual(report.expectedVocabularyIds);
   }
   else expect(report.contextVocabularyCount).toBeGreaterThanOrEqual(0);
-  expect(report.selectionMaxPerSkill).toBeLessThanOrEqual(3);
-  expect(report.selectionConsecutive).toBe(false);
+  // One or two posted skills cannot fill eight current-first slots under
+  // a fixed three-per-skill ceiling. Keep the full round and the tightest
+  // achievable cap for such weeks without inserting unassigned lessons.
+  expect(report.selectionCount).toBe(8);
+  const skills=report.currentSkillCount;
+  expect(report.selectionMaxPerSkill).toBeLessThanOrEqual(skills===1?8:skills===2?4:3);
+  if(skills!==1)expect(report.selectionConsecutive).toBe(false);
 });
 
 test("Study Games uses targeted misconception feedback and adaptive evidence",async({page})=>{
@@ -549,7 +556,13 @@ test("published study content contains real lesson material instead of Google Si
   const nav=new Set(["Home","Reading Work","Weekly Spelling List","Homework","Tests","More Home"]);
 
   const stories=reading.topics.filter(x=>x.startsWith("Story: "));
-  expect(stories.length).toBeGreaterThan(0);
+  const blank = data.pack.gaps.includes('The current Reading Work page leaves Stories blank.');
+  if(blank){
+    expect(stories).toEqual([]);
+    expect(reading.topics.concat(reading.studyNotes).some(row=>/^(Sight words|Phonics|Word structure|Vocabulary|Reading comprehension): \S/i.test(row))).toBe(true);
+    expect(data.sourcePages.find(row=>row.title==='Reading Work')?.checkedAt).toBe(data.sourceLastCheckedAt);
+  }else expect(stories.length).toBeGreaterThan(0);
+  expect(stories.every(title=>/^Story: \S/.test(title))).toBe(true);
   expect(new Set(stories).size).toBe(stories.length);
   expect(reading.studyNotes.join(" ")).not.toMatch(/dioalogue/i);
   for(const subject of [reading,spelling,religion]){
@@ -629,7 +642,9 @@ test("Subject Study Games stay on current material for full rounds",async({page}
   if(report.words.length){
     const wordCounts={};
     for(const q of report.words)wordCounts[q.skill]=(wordCounts[q.skill]||0)+1;
-    expect(Math.max(...Object.values(wordCounts))).toBeLessThanOrEqual(3);
+    const cap=wordSkills.size===1?8:wordSkills.size===2?4:3;
+    expect(Math.max(...Object.values(wordCounts))).toBeLessThanOrEqual(cap);
+    if(wordSkills.size===1)expect(report.words.every(q=>q.tier!=='material'||wordSkills.has(q.skill))).toBe(true);
   }
 });
 

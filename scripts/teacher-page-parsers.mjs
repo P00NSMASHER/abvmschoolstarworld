@@ -192,6 +192,49 @@ export function parseStoryTitles(value) {
   return [...new Set(pieces.length ? pieces : [cleaned].filter(Boolean))];
 }
 
+const READING_FIELDS = {
+  stories: 'Stories', sightWords: 'Sight Words', phonics: 'Phonics',
+  vocabulary: 'Vocab Words', wordStructure: 'Word Structure', comprehension: 'Reading Comprehension',
+};
+
+// A posted empty label is different from a missing label or a broken extraction.
+// Never let the following field become a story or reuse last week's words.
+export function parseReadingWork(lines, status = {}) {
+  const rows = teacherContentLines(lines, 'Reading Work');
+  const fieldStart = new RegExp('^(?:' + Object.values(READING_FIELDS).join('|') + ')\\s*:', 'i');
+  const values = {};
+  for (const [key, label] of Object.entries(READING_FIELDS)) {
+    const pattern = new RegExp('^' + label + '\\s*:\\s*', 'i');
+    const matches = rows.filter(line => pattern.test(line));
+    if (matches.length !== 1) {
+      status[key] = matches.length ? 'conflicting-labels' : 'missing-label';
+      throw new Error('Reading Work requires one “' + label + '” field.');
+    }
+    const line = matches[0];
+    let value = line.replace(pattern, '');
+    const next = rows[rows.indexOf(line) + 1];
+    if (!value && next && !fieldStart.test(next)) {
+      // Only an explicitly quoted continuation is unambiguous.
+      if (key === 'stories' && /^["“].+["”]$/.test(next)) value = next;
+      else {
+        status[key] = 'ambiguous-continuation';
+        throw new Error('Unexpected text following the empty Reading Work ' + label + ' label.');
+      }
+    }
+    status[key] = value ? 'posted' : 'blank';
+    values[key] = value;
+  }
+  const stories = parseStoryTitles(values.stories);
+  if (values.stories && (!stories.length || stories.some(title => !/[\p{L}\p{N}]/u.test(title)))) {
+    status.stories = 'unreadable';
+    throw new Error('Reading Work did not contain a usable story title.');
+  }
+  if (!Object.values(values).some(value => /[\p{L}\p{N}]/u.test(value))) {
+    throw new Error('Reading Work contains no usable instruction.');
+  }
+  return { ...values, stories, comprehension: cleanTeacherText(values.comprehension) };
+}
+
 export function parseHomework(lines) {
   const source = [...new Set((Array.isArray(lines) ? lines : [])
     .map(line => String(line || '').replace(/\s+/g, ' ').trim())
