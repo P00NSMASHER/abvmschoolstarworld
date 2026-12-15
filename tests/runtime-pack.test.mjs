@@ -206,7 +206,7 @@ test("curriculum turnover cannot defeat the 30 percent runtime budget with retir
 });
 
 test('only page-exact lineage can supply compact Reading text-set scope identifiers',()=>{
-  const fixture=structuredClone(source);
+  const fixture=structuredClone(historicalSource);
   const [approved,unverified]=fixture.pack.contentPipeline.questions.filter(row=>row.subject==='Reading / ELA').slice(0,2);
   assert.ok(approved&&unverified);
   approved.sourceLineage.matchedEvidence.push('Unit 1 Text Set 3: reviewed source match');
@@ -219,7 +219,7 @@ test('only page-exact lineage can supply compact Reading text-set scope identifi
 });
 
 
-test('mobile runtime preserves only current page-exact Reading Work topic attestations',()=>{
+function assertReadingProof(source,runtime){
   const page=source.sourcePages.find(row=>row.title==='Reading Work'&&
     row.url==='https://sites.google.com/view/abvmgr2/reading-work');
   assert.ok(page,'governed pack must identify the current teacher Reading Work source');
@@ -232,16 +232,26 @@ test('mobile runtime preserves only current page-exact Reading Work topic attest
     row.sourceLineage?.sourceCheckedAt===page.checkedAt&&
     page.checkedAt===source.pack.sourceCheckedAt&&
     row.sourceLineage?.matchedEvidence?.length);
-  assert.ok(evidence.length>=3,'several current teacher-topic families must be independently verified');
+
   const attested=runtime.pack.contentPipeline.questions.filter(row=>row.readingWorkTopicVerified===true);
   assert.deepEqual(attested.map(row=>row.id).sort(),evidence.map(row=>row.id).sort());
   assert.ok(attested.every(row=>row.subject==='Reading / ELA'));
   assert.ok(!attested.some(row=>row.skill==='singular-plural-nouns'),
     'Nov 12 grammar belongs to the Tests page and must not be borrowed');
   assert.doesNotMatch(JSON.stringify(attested),/sourceLineage|matchedEvidence|sourceCaptureHash|evidenceExcerptHash/);
+  return evidence.length;
+}
+
+test('mobile runtime preserves only current page-exact Reading Work topic attestations',()=>{
+  assert.ok(assertReadingProof(historicalSource,historicalRuntime)>=3,'nonempty positive control');
+  assertReadingProof(source,runtime);
+  const withdrawn=structuredClone(source);
+  withdrawn.pack.contentPipeline.questions=withdrawn.pack.contentPipeline.questions.filter(q=>q.subject!=='Reading / ELA');
+  assert.equal(assertReadingProof(withdrawn,buildRuntimePack(withdrawn)),0);
 });
 
 test('a mismatched teacher capture, forged flag or unverified lineage cannot certify a runtime topic',()=>{
+  const source=historicalSource;
   const reading=source.pack.contentPipeline.questions.find(row=>
     row.subject==='Reading / ELA'&&row.sourceLineage?.sourceTitle==='Reading Work');
   assert.ok(reading);
@@ -279,4 +289,28 @@ test("expired recent review cannot block fresh curriculum on the strict runtime 
     assert.deepEqual(packed.pack[field],envelope.pack[field],field+" must be preserved");
   assert.deepEqual(packed.sourcePages,envelope.sourcePages);
   assert.deepEqual(envelope,before,"full governed source remains intact");
+});
+
+test('a sparse curriculum with expired review retains a lossless calendar within the runtime budget',async()=>{
+  const fixture=structuredClone(source);
+  const bank=fixture.pack.contentPipeline;
+  bank.skills=bank.skills.slice(0,1);
+  bank.questions=bank.questions.filter(q=>q.skill===bank.skills[0].id).slice(0,8);
+  bank.coverage=bank.coverage.filter(c=>c.skillId===bank.skills[0].id);
+  fixture.pack.recentReviewPipeline.skills=[];
+  fixture.pack.recentReviewPipeline.questions=[];
+  fixture.pack.importantDates=Array.from({length:5},()=>source.pack.importantDates).flat();
+  const wire=runtimePackJson(fixture);
+  assert.ok(Buffer.byteLength(wire)<.7*Buffer.byteLength(JSON.stringify(fixture)));
+  const parsed=JSON.parse(wire);
+  assert.equal(parsed.pack.importantDates.count,fixture.pack.importantDates.length);
+  const window={};
+  const script=fs.readFileSync('pages/school-updates.js','utf8');
+  const {runInNewContext}=await import('node:vm');
+  runInNewContext(script,{window,Blob,Response,DecompressionStream,atob});
+  const {expandCalendar}=window.ABVMSchoolUpdates;
+  const broken=JSON.parse(wire);
+  broken.pack.importantDates.count++;
+  await assert.rejects(expandCalendar(broken),/Invalid calendar/);
+  assert.deepEqual(await expandCalendar(parsed),buildRuntimePack(fixture));
 });

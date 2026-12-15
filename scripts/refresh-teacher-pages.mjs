@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { teacherVocabularyTerms } from '../pages/grade2-original-vocabulary.mjs';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import {
@@ -11,7 +12,7 @@ import {
   pageLines,
   parseGoogleSitesSpellingList,
   parseHomework,
-  parseStoryTitles,
+  parseReadingWork,
   teacherContentLines,
 } from './teacher-page-parsers.mjs';
 import { validateUploadedNoticePolicy } from './uploaded-notice-policy.mjs';
@@ -63,22 +64,49 @@ const {
   curriculumFamilies: curriculumFamilyRegistrySnapshot(),
 });
 
+// The workflow always retains this file. Until coverage succeeds it is a
+// failure receipt, deliberately invalid as a curriculum plan. Only emit known
+// field names and status codes, never HTML, redirects or exception messages.
+const reportArg = process.argv.find(arg => arg.startsWith('--autopilot-report='));
+const outputPath = reportArg?.slice('--autopilot-report='.length);
+if (reportArg && !outputPath) throw new Error('Autopilot report path cannot be empty.');
+if (outputPath) {
+  if ([fileURLToPath(DATA_PATH), fileURLToPath(UPLOADED_NOTICES_PATH), curriculumPreviewOutput].includes(resolve(outputPath))) {
+    throw new Error('The coverage report must be separate from source and preview data.');
+  }
+  mkdirSync(dirname(outputPath), { recursive: true });
+}
+const scan = {
+  status: 'INCOMPLETE', startedAt: new Date().toISOString(),
+  pages: Object.fromEntries(PAGE_PATHS.map(([path]) => [path, 'pending'])),
+  reading: {},
+};
+function checkpoint(stage) {
+  if (outputPath) writeFileSync(outputPath, JSON.stringify({ ...scan, stage }, null, 2) + '\n');
+}
+
 async function fetchPage(path, title) {
   const url = `${SITE_ROOT}/${path}`;
   let lastError = null;
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
+      scan.pages[path] = 'network-error';
       const response = await fetch(url, {
         headers: { accept: 'text/html', 'user-agent': 'ABVM-Parent-Companion/1.0' },
         redirect: 'follow',
         signal: AbortSignal.timeout(25_000),
       });
+      scan.pages[path] = 'http-' + response.status;
       if (!response.ok) throw new Error(`${title} returned HTTP ${response.status}.`);
+      scan.pages[path] = 'unexpected-url';
       assertExpectedTeacherPageUrl(response.url, url);
+      scan.pages[path] = 'body-error';
       const html = await response.text();
       if (new URL(response.url).hostname === 'accounts.google.com' || /<title>\s*Sign in(?:\s|<)/i.test(html)) {
+        scan.pages[path] = 'sign-in';
         throw new Error(`${title} unexpectedly requires Google sign-in.`);
       }
+      scan.pages[path] = html.trim() ? 'parse-error' : 'empty-response';
       const lines = pageLines(html);
       const spellingList = title === 'Weekly Spelling List' ? parseGoogleSitesSpellingList(html) : null;
       // Include the teacher's actual Google Sites <small><span> words in source
@@ -91,8 +119,10 @@ async function fetchPage(path, title) {
         ? hasTeacherHomeHeading(lines)
         : lines.some(line => line.toLowerCase() === title.toLowerCase());
       if (!hasExpectedHeading) {
+        if (html.trim()) scan.pages[path] = 'missing-heading';
         throw new Error(`${title} did not contain its expected page heading.`);
       }
+      scan.pages[path] = 'heading-verified';
       return { title, url, lines, spellingList };
     } catch (error) {
       lastError = error;
@@ -100,12 +130,6 @@ async function fetchPage(path, title) {
     }
   }
   throw new Error(`${title} failed after 3 attempts: ${lastError?.message || lastError}`);
-}
-
-function requireLine(lines, prefix, pageName) {
-  const line = lines.find(item => item.toLowerCase().startsWith(prefix.toLowerCase()));
-  if (!line) throw new Error(`${pageName} is missing “${prefix}”.`);
-  return line.slice(prefix.length).trim();
 }
 
 function formatMonth(raw) {
@@ -287,8 +311,17 @@ function readUploadedNotices() {
   return uploaded;
 }
 
+checkpoint('notices');
 const uploadedNotices = readUploadedNotices();
-const fetched = await Promise.all(PAGE_PATHS.map(([path, title]) => fetchPage(path, title)));
+checkpoint('fetch');
+const results = await Promise.allSettled(PAGE_PATHS.map(([path, title]) => fetchPage(path, title)));
+const failure = results.find(result => result.status === 'rejected');
+if (failure) {
+  checkpoint('fetch');
+  throw failure.reason;
+}
+const fetched = results.map(result => result.value);
+checkpoint('home');
 const pages = Object.fromEntries(fetched.map(page => [page.title, page]));
 
 const homeLines = pages.Home.lines;
@@ -301,16 +334,17 @@ if (homeEvents.some(item => !dateKey(item.date))) {
   throw new Error('Teacher Home page contained an unreadable event date.');
 }
 
+checkpoint('homework');
 const homework = actionableTeacherHomeworkRows(parseHomework(pages.Homework.lines));
-const readingLines = pages['Reading Work'].lines;
-const storyLine = requireLine(readingLines, 'Stories:', 'Reading Work');
-const stories = parseStoryTitles(storyLine);
-if (!stories.length) throw new Error('Reading Work did not contain a usable story title.');
-const sightWords = requireLine(readingLines, 'Sight Words:', 'Reading Work');
-const phonics = requireLine(readingLines, 'Phonics:', 'Reading Work');
-const vocabulary = requireLine(readingLines, 'Vocab Words:', 'Reading Work');
-const wordStructure = requireLine(readingLines, 'Word Structure:', 'Reading Work');
-const comprehension = cleanTeacherText(requireLine(readingLines, 'Reading Comprehension:', 'Reading Work'));
+function readCurrentReading() {
+  try {
+    return parseReadingWork(pages['Reading Work'].lines, scan.reading);
+  } finally {
+    checkpoint('reading-work');
+  }
+}
+const { stories, sightWords, phonics, vocabulary, wordStructure, comprehension } = readCurrentReading();
+checkpoint('tests');
 const parsedTestItems = parseDatedLines(pages.Tests.lines).map(item => ({ ...item, kind: 'test', source: 'teacher-tests' }));
 if (parsedTestItems.length < 2) throw new Error('Tests page did not contain enough dated tests to publish safely.');
 // Preserve the scanned original source hashes, but never promote a mismatched
@@ -323,6 +357,7 @@ const withheldTestItems = parsedTestItems.filter(item =>
 if (withheldTestItems.length) console.warn('Withheld teacher Tests entries with conflicting weekday/date:',
   withheldTestItems.map(item => item.date + ' — ' + item.label).join('; '));
 
+checkpoint('religion');
 const religionLines = teacherContentLines(pages.Religion.lines, 'Religion');
 const weeklySpelling = pages['Weekly Spelling List'];
 const spellingLines = [
@@ -336,6 +371,7 @@ if (!religionLines.some(line => /^Unit\s/i.test(line)) || !religionLines.some(li
   throw new Error('Religion page did not contain the expected unit and chapter material.');
 }
 
+checkpoint('build-curriculum');
 const normalizedSource = fetched.map(page => `${page.title}\n${page.lines.join('\n')}`).join('\n\n');
 const digest = createHash('sha256').update(normalizedSource).digest('hex');
 const sourceHash = `teacher-pages-${digest.slice(0, 20)}`;
@@ -396,11 +432,11 @@ upsertSubject(subjects, /Reading \/ ELA/i, {
   subject: 'Reading / ELA',
   topics: [
     ...stories.map(story => `Story: ${story}`),
-    `Sight words: ${sightWords}`,
-    `Phonics: ${phonics.replace(/2 letter/i, '2-letter')}`,
+    ...(sightWords ? [`Sight words: ${sightWords}`] : []),
+    ...(phonics ? [`Phonics: ${phonics.replace(/2 letter/i, '2-letter')}`] : []),
     ...(phonicsTest ? [`Phonics: ${phonicsTest.label.match(/\(([^)]+)\)/)?.[1] || phonicsTest.label} (test ${phonicsTest.date})`] : []),
-    `Vocabulary: ${vocabulary}`,
-    `Word structure: ${wordStructure.replace(/\bcvc\b/gi, 'CVC')}`,
+    ...(vocabulary ? [`Vocabulary: ${vocabulary}`] : []),
+    ...(wordStructure ? [`Word structure: ${wordStructure.replace(/\bcvc\b/gi, 'CVC')}`] : []),
     ...(grammarTest ? [`Grammar: ${grammarTest.label.match(/\(([^)]+)\)/)?.[1] || grammarTest.label} (test ${grammarTest.date})`] : []),
   ],
   studyNotes: comprehension
@@ -413,7 +449,7 @@ upsertSubject(subjects, /Spelling/i, {
   subject: 'Spelling / Handwriting',
   topics: spellingTests.length
     ? spellingTests.map(item => `${item.date} test focus: ${item.label.replace(/^Spelling\s*/i, '').replace(/\s*\/\s*Handwriting$/i, '').replace(/^\(([^)]+)\)$/, '$1')}`)
-    : [`Phonics: ${phonics}`],
+    : phonics ? [`Phonics: ${phonics}`] : [],
   studyNotes: spellingLines.length
     ? spellingLines
     : ['The Weekly Spelling List page currently has no word list posted.'],
@@ -490,10 +526,7 @@ const autopilotPlan = buildCurriculumCoveragePlan({
   sourceHash,
   generatedAt: checkedAt,
 });
-const autopilotReportArg = process.argv.find(arg => arg.startsWith('--autopilot-report='));
-if (autopilotReportArg) {
-  const outputPath = autopilotReportArg.slice('--autopilot-report='.length);
-  if (!outputPath) throw new Error('Autopilot report path cannot be empty.');
+if (outputPath) {
   writeCurriculumCoveragePlan(autopilotPlan, outputPath);
   console.log(`Curriculum Coverage Autopilot: ${autopilotPlan.unsupportedCount} unsupported skill(s); report=${outputPath}`);
 }
@@ -534,6 +567,8 @@ pack.gaps = [...new Set([...pack.gaps,
   'The public teacher Homework page does not show a date, so assignments are labeled as the current posting and refreshed daily.',
   ...(withheldTestItems.length ? ['Teacher Tests weekday/date conflict withheld from calendar and Test Prep: ' + withheldTestItems.map(item => item.date + ' — ' + item.label).join('; ')] : []),
   ...(spellingLines.length ? [] : ['The Weekly Spelling List page currently has no word list posted.']),
+  ...(stories.length ? [] : ['The current Reading Work page leaves Stories blank.']),
+  ...(vocabulary ? [] : ['The current Reading Work page leaves Vocab Words blank.']),
   ...(comprehension ? [] : ['The current Reading Work page leaves Reading Comprehension blank, so no comprehension target is invented.']),
 ])];
 

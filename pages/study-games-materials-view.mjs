@@ -191,7 +191,10 @@ export function createMaterialsView({onChange,onRetry,onTest,onGuideRefresh,win=
       const result = model?.completeTests(); change(result?.ok?'[data-undo-test]':'[data-complete-test]');
     });
     host.querySelector('[data-undo-test]')?.addEventListener('click',()=>{
-      model?.undoTests(); change('[data-test]:not([disabled]),[data-test-single]:not([disabled]),[data-test-guide]:not([disabled]),[data-complete-test]:not([disabled])');
+      model?.undoTests();
+      // Restoring a test must have the same focus target whether practice
+      // questions are available or only its study guide is ready.
+      change(prepOpen ? '[data-guide-upcoming][data-test-guide]' : '[data-test-guide]:not([disabled]),[data-complete-test]:not([disabled])');
     });
     host.querySelectorAll('[data-restore-test]').forEach(button=>button.addEventListener('click',()=>{
       model?.restoreTest(button.dataset.restoreTest); change('[data-test],[data-test-single],[data-complete-test]');

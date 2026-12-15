@@ -1,12 +1,8 @@
+import {progressSkills} from './helpers/multi-skill-pack.mjs';
 import {test,expect} from '@playwright/test';
 
-async function currentSkills(page){
-  const envelope=await (await page.request.get('/data/study-pack.json')).json();
-  return (envelope.pack?.contentPipeline?.skills||[]).slice(0,4).map(row=>({id:row.id,label:row.label||row.id}));
-}
-
 test('removing the Games report preserves current seven-day learning evidence and stored history',async({page})=>{
-  const skills=await currentSkills(page);
+  const skills=await progressSkills(page,4);
   expect(skills.length).toBeGreaterThanOrEqual(4);
   // Keep "today" firmly within the same America/New_York calendar date.
   // A CI run at 00:04 ET otherwise crosses midnight when subtracting 5 minutes.
@@ -46,7 +42,7 @@ test('removing the Games report preserves current seven-day learning evidence an
 });
 
 test('more recent unsuccessful practice still supersedes older independent evidence without a report',async({page})=>{
-  const [skill]=await currentSkills(page);
+  const [skill]=await progressSkills(page,1);
   // Keep "today" firmly within the same America/New_York calendar date.
   // A CI run at 00:04 ET otherwise crosses midnight when subtracting 5 minutes.
   const now=Date.parse('2026-10-08T12:00:00-04:00');

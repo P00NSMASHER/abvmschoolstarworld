@@ -1,3 +1,4 @@
+import { READING_AND_GRAPH_FAMILIES } from './curriculum-families/reading-and-graphs.mjs';
 import { LONG_SHORT_U_FAMILY } from './curriculum-families/long-short-u.mjs';
 import { MATH_SUBTRACTION_FAMILY } from './curriculum-families/math-subtraction.mjs';
 import { MATH_CHAPTER_2_PLACE_VALUE_FAMILY } from './curriculum-families/math-chapter-2-place-value.mjs';
@@ -151,6 +152,7 @@ const FAMILY_REGISTRY = Object.freeze([
   SHORT_VOWELS_FAMILY,
   LONG_SHORT_U_FAMILY,
   ...APPROVED_PR270_FAMILIES,
+  ...READING_AND_GRAPH_FAMILIES,
 ]);
 
 const clone = value => structuredClone(value);

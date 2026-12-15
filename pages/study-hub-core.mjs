@@ -42,6 +42,12 @@ function targetsOnlyAnnouncedVowels(question, focus, familyVowel) {
 /** Match practice to an announced test without inventing scope or altering sources. */
 export function questionsForTest(test, questions) {
   const label = test.label.toLowerCase();
+  if (/\bgrammar\b/.test(label) && /\bverbs?\b/.test(label)) {
+    return questions.filter(q => q.subject === 'Reading / ELA' && q.skill === 'grammar-verbs');
+  }
+  if (/\bmath\b/.test(label) && /\bgraphs?\b/.test(label)) {
+    return questions.filter(q => q.subject === 'Math' && q.skill === 'math-graphs');
+  }
   // Exact singular/plural-noun exams use only their source-gated bank.
   // Fail closed when that bank is absent instead of borrowing other grammar.
   if (/singular\s*(?:&|and)\s*plural\s+nouns?/.test(label)) {
