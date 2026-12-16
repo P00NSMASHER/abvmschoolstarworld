@@ -3,18 +3,14 @@
   "sourceUrl": "https://sites.google.com/view/abvmgr2/homework",
   "sourceDateProvided": false,
   "status": "assignments",
-  "checkedAt": "2026-12-16T16:00:02.754Z",
-  "firstObservedAt": "2026-12-16T01:08:58.586Z",
-  "contentChangedAt": "2026-12-16T01:08:58.586Z",
-  "contentHash": "314a7900318141abbca3e1658ef209410f91b20ce599e9bc85c2319b8cfe1be3",
+  "checkedAt": "2026-12-16T20:14:28.446Z",
+  "firstObservedAt": "2026-12-16T20:14:28.446Z",
+  "contentChangedAt": "2026-12-16T20:14:28.446Z",
+  "contentHash": "e700a368c203e18400393285b677038ea55cd9f4daf668565491f7264f97f6fe",
   "assignments": [
     {
       "subject": "Spelling",
       "task": "Spelling Choice Board activity"
-    },
-    {
-      "subject": "Math",
-      "task": "Page 44"
     }
   ]
 }
