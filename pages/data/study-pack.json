@@ -1841,60 +1841,51 @@
     ],
     "lunchMenu": [
       {
-        "date": "2026-12-14",
-        "day": "Monday, Dec. 14",
+        "date": "2026-12-21",
+        "day": "Monday, Dec. 21",
         "items": [
           "Breaded chicken",
-          "Buttered pasta",
+          "Brown rice",
+          "Steamed broccoli",
+          "Fruit"
+        ],
+        "sourceId": "abvm-2026-12-parent-school-menu"
+      },
+      {
+        "date": "2026-12-22",
+        "day": "Tuesday, Dec. 22",
+        "items": [
+          "CH. quesadilla wedge",
+          "Garden salad",
+          "Salsa",
+          "Steamed corn",
+          "Fruit"
+        ],
+        "sourceId": "abvm-2026-12-parent-school-menu"
+      },
+      {
+        "date": "2026-12-23",
+        "day": "Wednesday, Dec. 23",
+        "items": [
+          "Baked pizza slice",
+          "Tortilla chips",
           "Baked beans",
           "Fruit"
         ],
         "sourceId": "abvm-2026-12-parent-school-menu"
       },
       {
-        "date": "2026-12-15",
-        "day": "Tuesday, Dec. 15",
-        "items": [
-          "Meatball & gravy",
-          "Mashed potatoes",
-          "Garlic stick",
-          "Corn",
-          "Fruit"
-        ],
+        "date": "2026-12-24",
+        "day": "Thursday, Dec. 24",
+        "items": [],
+        "status": "no-school",
         "sourceId": "abvm-2026-12-parent-school-menu"
       },
       {
-        "date": "2026-12-16",
-        "day": "Wednesday, Dec. 16",
-        "items": [
-          "French toast sticks",
-          "Hash brown",
-          "Sausage",
-          "Steamed carrots",
-          "Fruit"
-        ],
-        "sourceId": "abvm-2026-12-parent-school-menu"
-      },
-      {
-        "date": "2026-12-17",
-        "day": "Thursday, Dec. 17",
-        "items": [
-          "Macaroni & cheese",
-          "Breaded chicken",
-          "Stewed tomatoes",
-          "Fruit"
-        ],
-        "sourceId": "abvm-2026-12-parent-school-menu"
-      },
-      {
-        "date": "2026-12-18",
-        "day": "Friday, Dec. 18",
-        "items": [
-          "Hamburger on WG roll",
-          "French fries",
-          "Steamed peas",
-          "Fruit"
-        ],
+        "date": "2026-12-25",
+        "day": "Friday, Dec. 25",
+        "items": [],
+        "status": "no-school",
         "sourceId": "abvm-2026-12-parent-school-menu"
       }
     ],
@@ -2185,16 +2176,16 @@
     "lunchMenuSource": {
       "status": "current-week",
       "retrievalState": "verified",
-      "checkedAt": "2026-12-16T16:00:16.051Z",
-      "lastAttemptAt": "2026-12-16T16:00:16.051Z",
+      "checkedAt": "2026-12-21T05:25:15.809Z",
+      "lastAttemptAt": "2026-12-21T05:25:15.809Z",
       "provider": "Saint Clair Area School District",
       "school": "Assumption BVM School",
       "feedUrl": "https://api-v2.appdeploy.ai/app/abvm-source-bridge-gkj08k/api/lunch-menu",
       "verificationMode": "reviewed-school-handout",
       "parentResourcesUrl": "https://www.assumptionbvmschool.net/parent-resources",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18",
-      "coverageThrough": "2026-12-18",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25",
+      "coverageThrough": "2026-12-25",
       "missingDates": [],
       "sourcePages": [
         {
@@ -2203,7 +2194,7 @@
           "contentHash": "72297446a2717dffece04201ddc58ecbb2458e3a9bbbac585398ebfaa603a499",
           "proofMode": "reviewed-notice",
           "reviewedAt": "2026-12-01T05:15:00.000Z",
-          "checkedAt": "2026-12-16T16:00:16.051Z",
+          "checkedAt": "2026-12-21T05:25:15.809Z",
           "state": "reviewed-notice"
         }
       ],
@@ -3166,7 +3157,7 @@
         "sourceId": "abvm-2026-12-parent-school-menu"
       }
     ],
-    "lunchMenuHash": "e6f21effba097996fcd68361e2196fc36591ac19854d4e5ff56891df456111f3",
+    "lunchMenuHash": "dff97dcecda5b707e16b77ed947b4ec03551ede10f1f3a48b31f74fec948f18c",
     "contentPipeline": {
       "schemaVersion": 2,
       "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
