@@ -17,6 +17,10 @@ function revisionFingerprint(value){
 // A wording revision gets its own identity; archive history stays stable.
 export function correctOriginalQuestion(q){
  if(!knownSubtractionCheck(q))return q;
+ // Newly generated questions already derive their identity from the corrected wording.
+ // Only migrate legacy identities; a fresh governed row must survive runtime projection unchanged.
+ const generatedId='auto-math-subtraction-5-4-9-'+revisionFingerprint(SUBTRACTION_CHECK_PROMPT).slice(0,6);
+ if(q.prompt===SUBTRACTION_CHECK_PROMPT&&q.id===generatedId)return q;
  const fixed={...q,id:q.id.endsWith('-wording-v2')?q.id:q.id+'-wording-v2',prompt:SUBTRACTION_CHECK_PROMPT};
  if(q.contentFingerprint)fixed.contentFingerprint=revisionFingerprint(`${q.skill}|${q.questionType||'direct'}|${fixed.prompt}`);
  if(q.variantFingerprint)fixed.variantFingerprint=revisionFingerprint(`${fixed.prompt}|${q.answer}|${q.choices.join('|')}`);

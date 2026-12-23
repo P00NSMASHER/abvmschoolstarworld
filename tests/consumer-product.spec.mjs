@@ -64,7 +64,9 @@ for(const width of sizes){
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Test Prep document').toBe(true);
     const prepPath=info.outputPath(`consumer-test-prep-${width}.png`);
     await page.screenshot({path:prepPath,animations:'disabled'});await info.attach('Test Prep '+width,{path:prepPath,contentType:'image/png'});
-    await page.locator('[data-close-prep]').click();
+    const backToSubjects=page.getByRole('button',{name:'Back to subjects',exact:true});
+    await expect(backToSubjects).toHaveCount(1);
+    await backToSubjects.click();
     await expect(page.locator('.study-game-grid')).toBeVisible();
     await nav.locator('[data-tab="calendar"]').click();
     await expect(page.locator('.calendar-card')).toBeVisible();

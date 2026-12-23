@@ -2,6 +2,7 @@ import test from 'node:test';
 import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
 import {buildRuntimePack} from '../scripts/build-runtime-pack.mjs';
+import {buildGrade2ContentPipeline} from '../scripts/grade2-content-pipeline.mjs';
 import {buildStudyUniverse} from '../scripts/build-study-universe.mjs';
 import {buildRecentReviewPipeline} from '../scripts/curriculum-continuity.mjs';
 import {createStudyMaterials} from '../pages/study-materials.mjs';
@@ -97,4 +98,28 @@ test('retained-review repair changes the item identity without renewing its sour
  assert.equal(retained.variantFingerprint,correctOriginalQuestion(q).variantFingerprint);
  const repeated=buildRecentReviewPipeline({...options,previousCurrent:{...previous,questions:[correctOriginalQuestion(q)]}});
  assert.equal(repeated.bankFingerprint,result.bankFingerprint);
+});
+
+test('regenerated subtraction questions keep the governed identity in native runtime and browser',()=>{
+ // Use the existing reviewed historical Math fixture, not a guessed current teacher assignment.
+ const fixture=withOriginalMathFixture(JSON.parse(readFileSync(new URL('../pages/data/study-pack.json',import.meta.url),'utf8')));
+ const generated=buildGrade2ContentPipeline(fixture.pack,{
+  generatedAt:'2026-10-16T01:45:51.948Z',sourceHash:fixture.pack.sourceHash,
+ });
+ const question=generated.questions.find(row=>row.skill==='math-subtraction'&&row.prompt===SUBTRACTION_CHECK_PROMPT);
+ assert.ok(question,'authentic subtraction topic must generate the original practice item');
+ assert.equal(question.id,'auto-math-subtraction-5-4-9-8ab4e6');
+ fixture.pack.contentPipeline=generated;
+ const before=JSON.stringify(fixture);
+ assert.equal(correctOriginalQuestion(question),question,'already-correct governed row must not acquire a new ID or fingerprint');
+ const runtime=buildRuntimePack(fixture).pack.contentPipeline;
+ const projected=runtime.questions.find(row=>row.id===question.id);
+ assert.ok(projected,'runtime cannot create an unseen teacher question');
+ assert.equal(projected.variantFingerprint,question.variantFingerprint);
+ assert.equal(runtime.questions.length,generated.questions.length);
+ assert.equal(JSON.stringify(fixture),before);
+ const window={};
+ vm.runInNewContext(readFileSync(new URL('../pages/study-games.js',import.meta.url),'utf8'),{window,Intl,Date,console,localStorage:{getItem:()=>null}});
+ assert.equal(window.ABVMStudyGames.correctOriginalQuestion(question),question);
+ assert.equal(window.ABVMStudyGames.correctOriginalQuestion(projected),projected);
 });
