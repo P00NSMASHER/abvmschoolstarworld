@@ -14,15 +14,15 @@
     "retriesPerSource": 3,
     "source": "https://sites.google.com/view/abvmgr2/home"
   },
-  "sourceLastSeenAt": "2026-12-24T00:55:59.192Z",
+  "sourceLastSeenAt": "2026-12-31T20:23:54.442Z",
   "sourceCapturedAt": "2026-12-23T17:57:12.086Z",
   "freshnessHours": 0,
   "pack": {
     "schemaVersion": 2,
     "sourceHash": "teacher-pages-d4cd818886202978177a",
     "sourceCapturedAt": "2026-12-23T17:57:12.086Z",
-    "generatedAt": "2026-12-24T00:55:59.192Z",
-    "weekLabel": "Week of December 21, 2026",
+    "generatedAt": "2026-12-31T20:23:54.442Z",
+    "weekLabel": "Week of December 28, 2026",
     "summary": "Current Grade 2 teacher-site material: No specific assignments are currently posted. Upcoming tests include Math (2 digit subtraction — no regrouping) on Thursday, Jan. 7 and Spelling (long u) / Handwriting on Friday, Jan. 8. 40 uploaded school notices are integrated with the teacher pages.",
     "subjects": [
       {
@@ -782,24 +782,6 @@
         "source": "uploaded-notice"
       },
       {
-        "date": "Tuesday, Nov. 10",
-        "label": "DDD for Wounded Warriors",
-        "source": "teacher-home",
-        "kind": "school event"
-      },
-      {
-        "date": "Tuesday, Nov. 10",
-        "label": "Last day to buy wounded warrior wrist bands ($5)",
-        "source": "teacher-home",
-        "kind": "school event"
-      },
-      {
-        "date": "Tuesday, Nov. 10",
-        "label": "Reading",
-        "kind": "test",
-        "source": "teacher-tests"
-      },
-      {
         "date": "Wednesday, Nov. 11",
         "label": "Prayer service",
         "kind": "school event",
@@ -819,18 +801,6 @@
         "kind": "school event",
         "sourceDocument": "nov-2026-school-calendar-parent-photo",
         "source": "uploaded-notice"
-      },
-      {
-        "date": "Wednesday, Nov. 11",
-        "label": "Prayer Service at 9:00 at St. John the Baptist",
-        "source": "teacher-home",
-        "kind": "school event"
-      },
-      {
-        "date": "Thursday, Nov. 12",
-        "label": "Grammar (singular & plural nouns)",
-        "kind": "test",
-        "source": "teacher-tests"
       },
       {
         "date": "Friday–Saturday, Nov. 13–14",
@@ -859,12 +829,6 @@
         "kind": "school event",
         "sourceDocument": "hsa-newsletter-2026-11-parent-pdf",
         "source": "uploaded-notice"
-      },
-      {
-        "date": "Friday, Nov. 13",
-        "label": "Spelling (3 letter blends) / Handwriting",
-        "kind": "test",
-        "source": "teacher-tests"
       },
       {
         "date": "Saturday, Nov. 14",
@@ -1828,49 +1792,29 @@
     ],
     "lunchMenu": [
       {
-        "date": "2026-12-21",
-        "day": "Monday, Dec. 21",
-        "items": [
-          "Breaded chicken",
-          "Brown rice",
-          "Steamed broccoli",
-          "Fruit"
-        ],
-        "sourceId": "abvm-2026-12-parent-school-menu"
-      },
-      {
-        "date": "2026-12-22",
-        "day": "Tuesday, Dec. 22",
-        "items": [
-          "CH. quesadilla wedge",
-          "Garden salad",
-          "Salsa",
-          "Steamed corn",
-          "Fruit"
-        ],
-        "sourceId": "abvm-2026-12-parent-school-menu"
-      },
-      {
-        "date": "2026-12-23",
-        "day": "Wednesday, Dec. 23",
-        "items": [
-          "Baked pizza slice",
-          "Tortilla chips",
-          "Baked beans",
-          "Fruit"
-        ],
-        "sourceId": "abvm-2026-12-parent-school-menu"
-      },
-      {
-        "date": "2026-12-24",
-        "day": "Thursday, Dec. 24",
+        "date": "2026-12-28",
+        "day": "Monday, Dec. 28",
         "items": [],
         "status": "no-school",
         "sourceId": "abvm-2026-12-parent-school-menu"
       },
       {
-        "date": "2026-12-25",
-        "day": "Friday, Dec. 25",
+        "date": "2026-12-29",
+        "day": "Tuesday, Dec. 29",
+        "items": [],
+        "status": "no-school",
+        "sourceId": "abvm-2026-12-parent-school-menu"
+      },
+      {
+        "date": "2026-12-30",
+        "day": "Wednesday, Dec. 30",
+        "items": [],
+        "status": "no-school",
+        "sourceId": "abvm-2026-12-parent-school-menu"
+      },
+      {
+        "date": "2026-12-31",
+        "day": "Thursday, Dec. 31",
         "items": [],
         "status": "no-school",
         "sourceId": "abvm-2026-12-parent-school-menu"
@@ -2078,7 +2022,7 @@
       "Picture backgrounds: 1 Universe, 2 Pink Mist, 3 Fall Leaves, 4 Traditional, 5 School Spirit, 6 Patriotic, 7 Dinosaur, 8 Pastel, 9 Bookcase, 10 Blue Brush, 11 Laser. Backgrounds 1, 2, and 11 are marked NEW.",
       "Lego Club is Friday, Sept. 25 from 3–4 PM."
     ],
-    "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+    "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
     "uploadedNoticeHash": "uploaded-notices-2b9a14ae7cf0ee2084d1",
     "uploadedNoticeTopics": {
       "reminders": [
@@ -2148,19 +2092,21 @@
       ]
     },
     "lunchMenuSource": {
-      "status": "current-week",
+      "status": "partial-current-week",
       "retrievalState": "verified",
-      "checkedAt": "2026-12-24T00:55:59.192Z",
-      "lastAttemptAt": "2026-12-24T00:55:59.192Z",
+      "checkedAt": "2026-12-31T20:23:54.442Z",
+      "lastAttemptAt": "2026-12-31T20:23:54.442Z",
       "provider": "Saint Clair Area School District",
       "school": "Assumption BVM School",
       "feedUrl": "https://api-v2.appdeploy.ai/app/abvm-source-bridge-gkj08k/api/lunch-menu",
       "verificationMode": "reviewed-school-handout",
       "parentResourcesUrl": "https://www.assumptionbvmschool.net/parent-resources",
-      "weekStart": "2026-12-21",
-      "weekEnd": "2026-12-25",
-      "coverageThrough": "2026-12-25",
-      "missingDates": [],
+      "weekStart": "2026-12-28",
+      "weekEnd": "2027-01-01",
+      "coverageThrough": "2026-12-31",
+      "missingDates": [
+        "2027-01-01"
+      ],
       "sourcePages": [
         {
           "id": "abvm-2026-12-parent-school-menu",
@@ -2168,12 +2114,14 @@
           "contentHash": "72297446a2717dffece04201ddc58ecbb2458e3a9bbbac585398ebfaa603a499",
           "proofMode": "reviewed-notice",
           "reviewedAt": "2026-12-01T05:15:00.000Z",
-          "checkedAt": "2026-12-24T00:55:59.192Z",
+          "checkedAt": "2026-12-31T20:23:54.442Z",
           "state": "reviewed-notice"
         }
       ],
       "pendingDocuments": [],
-      "gaps": []
+      "gaps": [
+        "No reviewed school lunch menu is available for 2027-01-01."
+      ]
     },
     "lunchArchive": [
       {
@@ -3131,11 +3079,11 @@
         "sourceId": "abvm-2026-12-parent-school-menu"
       }
     ],
-    "lunchMenuHash": "bdbfa4f63501daefe635bb6f669cb99534b7856b152e52414c1d9daa37a3d89a",
+    "lunchMenuHash": "f635be114adffb570e1fa5333890f458baaaf0712ed5b8ca7216f8bf9ebe2390",
     "contentPipeline": {
       "schemaVersion": 2,
       "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-      "generatedAt": "2026-12-24T00:55:59.192Z",
+      "generatedAt": "2026-12-31T20:23:54.442Z",
       "sourceHash": "teacher-pages-d4cd818886202978177a",
       "bankFingerprint": "3b8babb0",
       "lifecycleStage": "QA_PASSED",
@@ -3173,7 +3121,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -3203,7 +3151,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -3232,7 +3180,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -3261,7 +3209,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -3290,7 +3238,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -3444,7 +3392,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -3524,7 +3472,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -3604,7 +3552,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -3684,7 +3632,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -3764,7 +3712,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -3844,7 +3792,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -3924,7 +3872,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4004,7 +3952,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4084,7 +4032,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4164,7 +4112,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4244,7 +4192,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4324,7 +4272,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4404,7 +4352,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4484,7 +4432,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4564,7 +4512,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4644,7 +4592,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4724,7 +4672,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4804,7 +4752,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4884,7 +4832,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4964,7 +4912,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -5044,7 +4992,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5124,7 +5072,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5204,7 +5152,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5284,7 +5232,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5364,7 +5312,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5444,7 +5392,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5524,7 +5472,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5604,7 +5552,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -5684,7 +5632,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -5764,7 +5712,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -5844,7 +5792,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -5924,7 +5872,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -6004,7 +5952,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -6084,7 +6032,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -6164,7 +6112,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6244,7 +6192,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6324,7 +6272,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6404,7 +6352,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6484,7 +6432,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6564,7 +6512,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6644,7 +6592,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2026-12-24T00:55:59.192Z",
+            "sourceCheckedAt": "2026-12-31T20:23:54.442Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6698,3157 +6646,23 @@
     "recentReviewPipeline": {
       "schemaVersion": 1,
       "retentionDays": 14,
-      "generatedAt": "2026-12-24T00:55:59.192Z",
-      "bankFingerprint": "f372deea1ba510c7a1ba555109dd4eabe9f756ae4d473c2cf7cdfdbcdca2757e",
-      "skills": [
-        {
-          "id": "grammar-verbs",
-          "subject": "Reading / ELA",
-          "label": "Verbs",
-          "evidence": [
-            "verbs"
-          ],
-          "studyNotes": [
-            "A verb can tell what someone or something does. In “The rabbit hops,” hops tells the action.",
-            "Some verbs tell about being. In “The sky is blue,” is connects the sky to its color.",
-            "These are original ABVM examples and practice questions."
-          ],
-          "standards": [
-            "CCSS.L.2.1"
-          ],
-          "domain": "Language",
-          "sourceBacked": true,
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:f439d416777c4449415e8d58e72db769b9673285a1816b93a8fbd2a09d32829b",
-            "matchedEvidence": [
-              "Friday Dec. 18: Grammar (verbs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "math-graphs",
-          "subject": "Math",
-          "label": "Reading graphs",
-          "evidence": [
-            "graphs"
-          ],
-          "studyNotes": [
-            "Read the title and labels first. On a picture graph, check how many votes each picture stands for.",
-            "A bar that ends at 6 shows six votes. To compare 6 votes with 4 votes, subtract 4 from 6. The difference is 2.",
-            "These are original ABVM examples and practice questions."
-          ],
-          "standards": [
-            "CCSS.2.MD.D.10"
-          ],
-          "domain": "Measurement and data",
-          "sourceBacked": true,
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:df967f9e7a7b6e2cba9a3224ae42fc861ca7b8c682030a7336b54d1157151f7b",
-            "matchedEvidence": [
-              "Wednesday Dec. 16: Math (graphs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "consonant-digraphs",
-          "subject": "Spelling / Handwriting",
-          "label": "Consonant digraphs",
-          "evidence": [
-            "digraphs"
-          ],
-          "studyNotes": [
-            "A consonant digraph is two consonant letters that work together to make one sound, as in sh, ch, th, and wh.",
-            "In a digraph, the two letters make one sound. In a blend, you can still hear both consonant sounds.",
-            "Teacher-style mnemonic: “Two letters, one sound.” Box the digraph, tap the box once, and say its sound.",
-            "Teacher-style supplemental practice: these explanations and examples are original ABVM teaching, not a school-provided spelling list or question set."
-          ],
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "sourceBacked": true,
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "common-consonant-digraphs",
-              "digraph-versus-blend"
-            ],
-            "strongestClaim": "recognizes-common-consonant-digraphs-and-their-one-sound-pattern",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-digraph-patterns"
-            ]
-          },
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "long-o",
-          "subject": "Spelling / Handwriting",
-          "label": "Long o sound (original practice, not teacher word list)",
-          "evidence": [
-            "long o"
-          ],
-          "studyNotes": [
-            "Long o sounds like the letter name in go, home, and boat. These are original examples, not an official spelling list.",
-            "If a teacher test label also says “short” without naming the vowel, do not guess which short-vowel pattern is included."
-          ],
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Phonics and word recognition",
-          "sourceBacked": true,
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Weekly Spelling List",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-            "sourceCaptureHash": "6448424dd39422b2b4129e378cf8d1af0825cc20fc0c9357bcb997dffbe8f141",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:26227e80bdd75ab78f19a8ea4ab63133aa04795077e976958a420ce6f0647786",
-            "matchedEvidence": [
-              "Skill: long o"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "sequence",
-          "subject": "Reading / ELA",
-          "label": "Sequence / beginning, middle, end",
-          "evidence": [
-            "sequence"
-          ],
-          "studyNotes": [
-            "Sequence means putting events in the order they happen; beginning, middle, and end describe story order."
-          ],
-          "standards": [
-            "CCSS.RL.2.5"
-          ],
-          "domain": "Comprehension / constructing meaning",
-          "sourceBacked": true,
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "sequence"
-            ],
-            "strongestClaim": "orders-one-validated-dependency-chain",
-            "doesNotClaim": [
-              "global-reading-comprehension",
-              "longer-unseen-narrative-sequencing"
-            ]
-          },
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:54b9d8f116aa7ccdc91a07747aba04d016eb941be533a16207eca17dacb482fc",
-            "matchedEvidence": [
-              "Reading Comprehension: predictions; character traits; plot/sequence of events; text & picture clues"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "soft-c-g",
-          "subject": "Spelling / Handwriting",
-          "label": "Soft c and soft g",
-          "evidence": [
-            "soft c and soft g"
-          ],
-          "studyNotes": [
-            "Soft c usually sounds like /s/ before e, i, or y, as in cent, city, and cycle.",
-            "Soft g often sounds like /j/ before e, i, or y, as in gem, giant, and gym.",
-            "Teacher-style supplemental practice: these explanations and examples are original ABVM teaching, not a school-provided spelling list or question set."
-          ],
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "sourceBacked": true,
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "soft-c",
-              "soft-g"
-            ],
-            "strongestClaim": "recognizes-common-soft-c-and-soft-g-sound-patterns",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-c-and-g-exceptions"
-            ]
-          },
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        }
-      ],
-      "questions": [
-        {
-          "id": "auto-grammar-verbs-barks-6a96b9",
-          "templateId": "grade2-grammar-verbs-v1",
-          "subject": "Reading / ELA",
-          "skill": "grammar-verbs",
-          "assessedSkillIds": [
-            "grammar-verbs"
-          ],
-          "prompt": "Which word is the verb in “The puppy barks loudly”?",
-          "choices": [
-            "puppy",
-            "loudly",
-            "barks"
-          ],
-          "answer": "barks",
-          "explanation": "Barks tells what the puppy does.",
-          "hint": "Look for the action.",
-          "sourceFact": "Verified Grade 2 skill: Verbs",
-          "sourceEvidence": [
-            "verbs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.L.2.1"
-          ],
-          "domain": "Language",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "puppy": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            },
-            "loudly": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "puppy": 0,
-              "loudly": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "grammar-verbs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "ae4fe4a9",
-          "variantFingerprint": "68a4fa09",
-          "presentationFingerprint": "0d08ba57",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:f439d416777c4449415e8d58e72db769b9673285a1816b93a8fbd2a09d32829b",
-            "matchedEvidence": [
-              "Friday Dec. 18: Grammar (verbs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-grammar-verbs-fly-85feee",
-          "templateId": "grade2-grammar-verbs-v1",
-          "subject": "Reading / ELA",
-          "skill": "grammar-verbs",
-          "assessedSkillIds": [
-            "grammar-verbs"
-          ],
-          "prompt": "In “Birds fly south,” which word shows an action?",
-          "choices": [
-            "Birds",
-            "south",
-            "fly"
-          ],
-          "answer": "fly",
-          "explanation": "Fly tells what the birds do.",
-          "hint": "Think about what the birds are doing.",
-          "sourceFact": "Verified Grade 2 skill: Verbs",
-          "sourceEvidence": [
-            "verbs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.L.2.1"
-          ],
-          "domain": "Language",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "Birds": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            },
-            "south": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Birds": 0,
-              "south": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "grammar-verbs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "88688873",
-          "variantFingerprint": "6113213b",
-          "presentationFingerprint": "1bed68e3",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:f439d416777c4449415e8d58e72db769b9673285a1816b93a8fbd2a09d32829b",
-            "matchedEvidence": [
-              "Friday Dec. 18: Grammar (verbs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-grammar-verbs-is-1e9bba",
-          "templateId": "grade2-grammar-verbs-v1",
-          "subject": "Reading / ELA",
-          "skill": "grammar-verbs",
-          "assessedSkillIds": [
-            "grammar-verbs"
-          ],
-          "prompt": "Which word is the verb in “The water is cold”?",
-          "choices": [
-            "is",
-            "water",
-            "cold"
-          ],
-          "answer": "is",
-          "explanation": "Is links the water to the word cold.",
-          "hint": "Find the word that connects the subject to its description.",
-          "sourceFact": "Verified Grade 2 skill: Verbs",
-          "sourceEvidence": [
-            "verbs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.L.2.1"
-          ],
-          "domain": "Language",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "water": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            },
-            "cold": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "water": 0,
-              "cold": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "grammar-verbs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "4e11162a",
-          "variantFingerprint": "605bbbdc",
-          "presentationFingerprint": "6dab31f4",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:f439d416777c4449415e8d58e72db769b9673285a1816b93a8fbd2a09d32829b",
-            "matchedEvidence": [
-              "Friday Dec. 18: Grammar (verbs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-grammar-verbs-jump-04ef03",
-          "templateId": "grade2-grammar-verbs-v1",
-          "subject": "Reading / ELA",
-          "skill": "grammar-verbs",
-          "assessedSkillIds": [
-            "grammar-verbs"
-          ],
-          "prompt": "Which verb completes “The two frogs ___ into the pond”?",
-          "choices": [
-            "green",
-            "jump",
-            "pond"
-          ],
-          "answer": "jump",
-          "explanation": "Jump describes the action of the two frogs.",
-          "hint": "Choose something frogs can do.",
-          "sourceFact": "Verified Grade 2 skill: Verbs",
-          "sourceEvidence": [
-            "verbs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.L.2.1"
-          ],
-          "domain": "Language",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "green": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            },
-            "pond": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "green": 0,
-              "pond": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "grammar-verbs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "db2ecab7",
-          "variantFingerprint": "a8eecffa",
-          "presentationFingerprint": "b4d5d7f7",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:f439d416777c4449415e8d58e72db769b9673285a1816b93a8fbd2a09d32829b",
-            "matchedEvidence": [
-              "Friday Dec. 18: Grammar (verbs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-grammar-verbs-walked-56327d",
-          "templateId": "grade2-grammar-verbs-v1",
-          "subject": "Reading / ELA",
-          "skill": "grammar-verbs",
-          "assessedSkillIds": [
-            "grammar-verbs"
-          ],
-          "prompt": "Choose the verb that tells about yesterday. “Yesterday we ___ to school.”",
-          "choices": [
-            "walk",
-            "will walk",
-            "walked"
-          ],
-          "answer": "walked",
-          "explanation": "Walked tells about an action that already happened.",
-          "hint": "Use the time clue at the start.",
-          "sourceFact": "Verified Grade 2 skill: Verbs",
-          "sourceEvidence": [
-            "verbs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.L.2.1"
-          ],
-          "domain": "Language",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "walk": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            },
-            "will walk": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "walk": 0,
-              "will walk": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "grammar-verbs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "8e289b80",
-          "variantFingerprint": "326e8499",
-          "presentationFingerprint": "0052a17b",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:f439d416777c4449415e8d58e72db769b9673285a1816b93a8fbd2a09d32829b",
-            "matchedEvidence": [
-              "Friday Dec. 18: Grammar (verbs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-grammar-verbs-paints-e9b619",
-          "templateId": "grade2-grammar-verbs-v1",
-          "subject": "Reading / ELA",
-          "skill": "grammar-verbs",
-          "assessedSkillIds": [
-            "grammar-verbs"
-          ],
-          "prompt": "Which word makes “The girl ___ a picture” a complete sentence?",
-          "choices": [
-            "paints",
-            "bright",
-            "paper"
-          ],
-          "answer": "paints",
-          "explanation": "Paints tells what the girl does to make the picture.",
-          "hint": "A sentence needs a verb.",
-          "sourceFact": "Verified Grade 2 skill: Verbs",
-          "sourceEvidence": [
-            "verbs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.L.2.1"
-          ],
-          "domain": "Language",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "bright": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            },
-            "paper": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "bright": 0,
-              "paper": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "grammar-verbs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "ed28d200",
-          "variantFingerprint": "015ef9ff",
-          "presentationFingerprint": "51b73a56",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:f439d416777c4449415e8d58e72db769b9673285a1816b93a8fbd2a09d32829b",
-            "matchedEvidence": [
-              "Friday Dec. 18: Grammar (verbs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-grammar-verbs-it-tells-what-the-turtle-does-3d0a0d",
-          "templateId": "grade2-grammar-verbs-v1",
-          "subject": "Reading / ELA",
-          "skill": "grammar-verbs",
-          "assessedSkillIds": [
-            "grammar-verbs"
-          ],
-          "prompt": "Why is swims a verb in “A turtle swims slowly”?",
-          "choices": [
-            "It names an animal.",
-            "It tells what the turtle does.",
-            "It describes the color."
-          ],
-          "answer": "It tells what the turtle does.",
-          "explanation": "Swims shows the action. Slowly tells how it happens.",
-          "hint": "Ask which word shows the movement.",
-          "sourceFact": "Verified Grade 2 skill: Verbs",
-          "sourceEvidence": [
-            "verbs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.L.2.1"
-          ],
-          "domain": "Language",
-          "dok": 3,
-          "cognitiveDemand": "strategic-reasoning",
-          "difficulty": 3,
-          "questionType": "reasoning",
-          "choiceDiagnostics": {
-            "It names an animal.": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            },
-            "It describes the color.": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "It names an animal.": 0,
-              "It describes the color.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "grammar-verbs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "688b5599",
-          "variantFingerprint": "4bde086c",
-          "presentationFingerprint": "65eaf0ed",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:f439d416777c4449415e8d58e72db769b9673285a1816b93a8fbd2a09d32829b",
-            "matchedEvidence": [
-              "Friday Dec. 18: Grammar (verbs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-grammar-verbs-we-play-outside-9724ba",
-          "templateId": "grade2-grammar-verbs-v1",
-          "subject": "Reading / ELA",
-          "skill": "grammar-verbs",
-          "assessedSkillIds": [
-            "grammar-verbs"
-          ],
-          "prompt": "In which sentence does the word play work as a verb?",
-          "choices": [
-            "The play was funny.",
-            "I saw a play.",
-            "We play outside."
-          ],
-          "answer": "We play outside.",
-          "explanation": "In “We play outside,” play tells what we do. A play can also be a show.",
-          "hint": "Look for the sentence where someone does the action.",
-          "sourceFact": "Verified Grade 2 skill: Verbs",
-          "sourceEvidence": [
-            "verbs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.L.2.1"
-          ],
-          "domain": "Language",
-          "dok": 3,
-          "cognitiveDemand": "strategic-reasoning",
-          "difficulty": 3,
-          "questionType": "reasoning",
-          "choiceDiagnostics": {
-            "The play was funny.": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            },
-            "I saw a play.": {
-              "misconception": "grammar-verbs-distractor",
-              "feedback": "Review: Verbs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "The play was funny.": 0,
-              "I saw a play.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "grammar-verbs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "783da930",
-          "variantFingerprint": "7e7e98ed",
-          "presentationFingerprint": "e834aafb",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:f439d416777c4449415e8d58e72db769b9673285a1816b93a8fbd2a09d32829b",
-            "matchedEvidence": [
-              "Friday Dec. 18: Grammar (verbs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-math-graphs-cats-a3c9b7",
-          "templateId": "grade2-math-graphs-v1",
-          "subject": "Math",
-          "skill": "math-graphs",
-          "assessedSkillIds": [
-            "math-graphs"
-          ],
-          "prompt": "A pet graph shows 6 cats, 3 dogs and 2 fish. Which group has the most pets?",
-          "choices": [
-            "Dogs",
-            "Cats",
-            "Fish"
-          ],
-          "answer": "Cats",
-          "explanation": "Six is greater than three and two.",
-          "hint": "Find the largest count.",
-          "sourceFact": "Verified Grade 2 skill: Reading graphs",
-          "sourceEvidence": [
-            "graphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.2.MD.D.10"
-          ],
-          "domain": "Measurement and data",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "Dogs": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            },
-            "Fish": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Dogs": 0,
-              "Fish": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "math-graphs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "bdad4407",
-          "variantFingerprint": "5da12af9",
-          "presentationFingerprint": "34c42cd3",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:df967f9e7a7b6e2cba9a3224ae42fc861ca7b8c682030a7336b54d1157151f7b",
-            "matchedEvidence": [
-              "Wednesday Dec. 16: Math (graphs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-math-graphs-4-097fe9",
-          "templateId": "grade2-math-graphs-v1",
-          "subject": "Math",
-          "skill": "math-graphs",
-          "assessedSkillIds": [
-            "math-graphs"
-          ],
-          "prompt": "The blue bar ends at 4 on a graph of favorite colors. How many children chose blue?",
-          "choices": [
-            "3",
-            "4",
-            "5"
-          ],
-          "answer": "4",
-          "explanation": "The end of the blue bar lines up with four votes.",
-          "hint": "Read the number at the end of the bar.",
-          "sourceFact": "Verified Grade 2 skill: Reading graphs",
-          "sourceEvidence": [
-            "graphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.2.MD.D.10"
-          ],
-          "domain": "Measurement and data",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "3": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            },
-            "5": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "3": 0,
-              "5": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "math-graphs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "35006ccb",
-          "variantFingerprint": "b1ef21ea",
-          "presentationFingerprint": "bd9a5635",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:df967f9e7a7b6e2cba9a3224ae42fc861ca7b8c682030a7336b54d1157151f7b",
-            "matchedEvidence": [
-              "Wednesday Dec. 16: Math (graphs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-math-graphs-vans-693b42",
-          "templateId": "grade2-math-graphs-v1",
-          "subject": "Math",
-          "skill": "math-graphs",
-          "assessedSkillIds": [
-            "math-graphs"
-          ],
-          "prompt": "A graph shows 7 cars, 5 vans and 8 trucks. Which vehicle has the shortest bar?",
-          "choices": [
-            "Cars",
-            "Trucks",
-            "Vans"
-          ],
-          "answer": "Vans",
-          "explanation": "Five is the smallest number, so the van bar is shortest.",
-          "hint": "Look for the smallest group.",
-          "sourceFact": "Verified Grade 2 skill: Reading graphs",
-          "sourceEvidence": [
-            "graphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.2.MD.D.10"
-          ],
-          "domain": "Measurement and data",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "Cars": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            },
-            "Trucks": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Cars": 0,
-              "Trucks": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "math-graphs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "bc502a05",
-          "variantFingerprint": "15e827c5",
-          "presentationFingerprint": "cf460fc4",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:df967f9e7a7b6e2cba9a3224ae42fc861ca7b8c682030a7336b54d1157151f7b",
-            "matchedEvidence": [
-              "Wednesday Dec. 16: Math (graphs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-math-graphs-8-d87ac9",
-          "templateId": "grade2-math-graphs-v1",
-          "subject": "Math",
-          "skill": "math-graphs",
-          "assessedSkillIds": [
-            "math-graphs"
-          ],
-          "prompt": "A picture graph uses one star for each book. Fox has 3 stars and Bear has 5. How many books did they read in all?",
-          "choices": [
-            "8",
-            "2",
-            "7"
-          ],
-          "answer": "8",
-          "explanation": "Adding the two rows gives 3 + 5 = 8 books.",
-          "hint": "Combine both rows.",
-          "sourceFact": "Verified Grade 2 skill: Reading graphs",
-          "sourceEvidence": [
-            "graphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.2.MD.D.10"
-          ],
-          "domain": "Measurement and data",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "2": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            },
-            "7": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "2": 0,
-              "7": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "math-graphs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "9a061382",
-          "variantFingerprint": "8a53feb0",
-          "presentationFingerprint": "05650a68",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:df967f9e7a7b6e2cba9a3224ae42fc861ca7b8c682030a7336b54d1157151f7b",
-            "matchedEvidence": [
-              "Wednesday Dec. 16: Math (graphs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-math-graphs-5-621e4a",
-          "templateId": "grade2-math-graphs-v1",
-          "subject": "Math",
-          "skill": "math-graphs",
-          "assessedSkillIds": [
-            "math-graphs"
-          ],
-          "prompt": "On a graph, 9 children chose swings and 4 chose slides. How many more chose swings?",
-          "choices": [
-            "4",
-            "5",
-            "13"
-          ],
-          "answer": "5",
-          "explanation": "The difference is 9 minus 4, or 5 children.",
-          "hint": "Count up from the smaller bar to the taller bar.",
-          "sourceFact": "Verified Grade 2 skill: Reading graphs",
-          "sourceEvidence": [
-            "graphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.2.MD.D.10"
-          ],
-          "domain": "Measurement and data",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "4": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            },
-            "13": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "4": 0,
-              "13": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "math-graphs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "0e9f10fa",
-          "variantFingerprint": "f120aee9",
-          "presentationFingerprint": "c016104c",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:df967f9e7a7b6e2cba9a3224ae42fc861ca7b8c682030a7336b54d1157151f7b",
-            "matchedEvidence": [
-              "Wednesday Dec. 16: Math (graphs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-math-graphs-5-c44cce",
-          "templateId": "grade2-math-graphs-v1",
-          "subject": "Math",
-          "skill": "math-graphs",
-          "assessedSkillIds": [
-            "math-graphs"
-          ],
-          "prompt": "A graph has 2 votes for pears. Three more children vote for pears. Where should the bar end now?",
-          "choices": [
-            "3",
-            "6",
-            "5"
-          ],
-          "answer": "5",
-          "explanation": "The two old votes and three new votes make five.",
-          "hint": "Start at the old count and move up for each new vote.",
-          "sourceFact": "Verified Grade 2 skill: Reading graphs",
-          "sourceEvidence": [
-            "graphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.2.MD.D.10"
-          ],
-          "domain": "Measurement and data",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "3": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            },
-            "6": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "3": 0,
-              "6": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "math-graphs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "16f4739c",
-          "variantFingerprint": "75c7e900",
-          "presentationFingerprint": "f07f5d27",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:df967f9e7a7b6e2cba9a3224ae42fc861ca7b8c682030a7336b54d1157151f7b",
-            "matchedEvidence": [
-              "Wednesday Dec. 16: Math (graphs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-math-graphs-add-3-soccer-votes-ba488a",
-          "templateId": "grade2-math-graphs-v1",
-          "subject": "Math",
-          "skill": "math-graphs",
-          "assessedSkillIds": [
-            "math-graphs"
-          ],
-          "prompt": "A graph shows 4 votes for soccer and 7 for tag. How could soccer tie tag?",
-          "choices": [
-            "Add 3 soccer votes.",
-            "Add 2 tag votes.",
-            "Add 4 soccer votes."
-          ],
-          "answer": "Add 3 soccer votes.",
-          "explanation": "Four plus three equals seven, so the bars would match.",
-          "hint": "A tie means the two bars end at the same number.",
-          "sourceFact": "Verified Grade 2 skill: Reading graphs",
-          "sourceEvidence": [
-            "graphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.2.MD.D.10"
-          ],
-          "domain": "Measurement and data",
-          "dok": 3,
-          "cognitiveDemand": "strategic-reasoning",
-          "difficulty": 3,
-          "questionType": "reasoning",
-          "choiceDiagnostics": {
-            "Add 2 tag votes.": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            },
-            "Add 4 soccer votes.": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Add 2 tag votes.": 0,
-              "Add 4 soccer votes.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "math-graphs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "dfb37bbf",
-          "variantFingerprint": "3821703c",
-          "presentationFingerprint": "7b4ddec6",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:df967f9e7a7b6e2cba9a3224ae42fc861ca7b8c682030a7336b54d1157151f7b",
-            "matchedEvidence": [
-              "Wednesday Dec. 16: Math (graphs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-math-graphs-the-label-should-say-6-trees-c8b14f",
-          "templateId": "grade2-math-graphs-v1",
-          "subject": "Math",
-          "skill": "math-graphs",
-          "assessedSkillIds": [
-            "math-graphs"
-          ],
-          "prompt": "On a picture graph each leaf means one tree. A row of 6 leaves is labeled 5 trees. What needs fixing?",
-          "choices": [
-            "The label should say 1 tree.",
-            "The label should say 6 trees.",
-            "A leaf should mean 5 trees."
-          ],
-          "answer": "The label should say 6 trees.",
-          "explanation": "Six leaves stand for six trees when each leaf counts once.",
-          "hint": "Use the key and count the pictures again.",
-          "sourceFact": "Verified Grade 2 skill: Reading graphs",
-          "sourceEvidence": [
-            "graphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.2.MD.D.10"
-          ],
-          "domain": "Measurement and data",
-          "dok": 3,
-          "cognitiveDemand": "strategic-reasoning",
-          "difficulty": 3,
-          "questionType": "reasoning",
-          "choiceDiagnostics": {
-            "The label should say 1 tree.": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            },
-            "A leaf should mean 5 trees.": {
-              "misconception": "math-graphs-distractor",
-              "feedback": "Review: Reading graphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "The label should say 1 tree.": 0,
-              "A leaf should mean 5 trees.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "math-graphs"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "313323fa",
-          "variantFingerprint": "7977b2d3",
-          "presentationFingerprint": "55dc24aa",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Tests",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
-            "sourceCaptureHash": "44f5695c5a6e1800be74f98aaf7026c73c3bc497c7df9577fede2f438cb0c8be",
-            "sourceCheckedAt": "2026-12-16T16:00:16.051Z",
-            "evidenceExcerptHash": "sha256:df967f9e7a7b6e2cba9a3224ae42fc861ca7b8c682030a7336b54d1157151f7b",
-            "matchedEvidence": [
-              "Wednesday Dec. 16: Math (graphs)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-16T16:00:16.051Z",
-          "reviewExpiresAt": "2026-12-30T16:00:16.051Z",
-          "reviewSourceHash": "teacher-pages-e4b9cc37e48265c3962e"
-        },
-        {
-          "id": "auto-consonant-digraphs-ship-7079fd",
-          "templateId": "grade2-consonant-digraphs-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "consonant-digraphs",
-          "assessedSkillIds": [
-            "consonant-digraphs"
-          ],
-          "prompt": "Which word begins with a consonant digraph whose two letters make one sound?",
-          "choices": [
-            "ship",
-            "slip",
-            "sun"
-          ],
-          "answer": "ship",
-          "explanation": "Ship begins with sh. The letters s and h work together to make one /sh/ sound.",
-          "hint": "Listen for two beginning letters that work together as one sound.",
-          "sourceFact": "Verified Grade 2 skill: Consonant digraphs",
-          "sourceEvidence": [
-            "digraphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "slip": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            },
-            "sun": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "slip": 0,
-              "sun": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "common-consonant-digraphs",
-              "digraph-versus-blend"
-            ],
-            "strongestClaim": "recognizes-common-consonant-digraphs-and-their-one-sound-pattern",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-digraph-patterns"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "e57c7ab7",
-          "variantFingerprint": "57a3acee",
-          "presentationFingerprint": "abcee775",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-consonant-digraphs-chair-and-cheese-69782f",
-          "templateId": "grade2-consonant-digraphs-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "consonant-digraphs",
-          "assessedSkillIds": [
-            "consonant-digraphs"
-          ],
-          "prompt": "Which pair of words begins with the same consonant digraph?",
-          "choices": [
-            "ship and soap",
-            "chair and cheese",
-            "thin and tree"
-          ],
-          "answer": "chair and cheese",
-          "explanation": "Chair and cheese both begin with ch, a two-letter consonant digraph that makes one sound.",
-          "hint": "Compare the first two letters and their sound in each pair.",
-          "sourceFact": "Verified Grade 2 skill: Consonant digraphs",
-          "sourceEvidence": [
-            "digraphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "ship and soap": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            },
-            "thin and tree": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "ship and soap": 0,
-              "thin and tree": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "common-consonant-digraphs",
-              "digraph-versus-blend"
-            ],
-            "strongestClaim": "recognizes-common-consonant-digraphs-and-their-one-sound-pattern",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-digraph-patterns"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "2dd703d9",
-          "variantFingerprint": "9b505702",
-          "presentationFingerprint": "a61c179c",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-consonant-digraphs-in-sh-the-letters-make-one-sound-in-sl-both-sounds-can-be-heard-03d2b7",
-          "templateId": "grade2-consonant-digraphs-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "consonant-digraphs",
-          "assessedSkillIds": [
-            "consonant-digraphs"
-          ],
-          "prompt": "Why is sh in “ship” a digraph, but sl in “slip” is a blend?",
-          "choices": [
-            "Every word beginning with s uses a digraph.",
-            "A digraph must always contain the letter h.",
-            "In sh the letters make one sound; in sl both sounds can be heard."
-          ],
-          "answer": "In sh the letters make one sound; in sl both sounds can be heard.",
-          "explanation": "The sh letters work together as one /sh/ sound, while the /s/ and /l/ sounds remain separate in sl.",
-          "hint": "Say ship and slip slowly, then count the beginning sounds you hear.",
-          "sourceFact": "Verified Grade 2 skill: Consonant digraphs",
-          "sourceEvidence": [
-            "digraphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "dok": 3,
-          "cognitiveDemand": "strategic-reasoning",
-          "difficulty": 3,
-          "questionType": "reasoning",
-          "choiceDiagnostics": {
-            "Every word beginning with s uses a digraph.": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            },
-            "A digraph must always contain the letter h.": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Every word beginning with s uses a digraph.": 0,
-              "A digraph must always contain the letter h.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "common-consonant-digraphs",
-              "digraph-versus-blend"
-            ],
-            "strongestClaim": "recognizes-common-consonant-digraphs-and-their-one-sound-pattern",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-digraph-patterns"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "db0b387b",
-          "variantFingerprint": "8ebc98bd",
-          "presentationFingerprint": "5355b7fb",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-consonant-digraphs-whale-a3baa3",
-          "templateId": "grade2-consonant-digraphs-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "consonant-digraphs",
-          "assessedSkillIds": [
-            "consonant-digraphs"
-          ],
-          "prompt": "Which word begins with the consonant digraph wh?",
-          "choices": [
-            "whale",
-            "wing",
-            "wait"
-          ],
-          "answer": "whale",
-          "explanation": "Whale begins with wh. The two letters work together as the beginning digraph.",
-          "hint": "Look at the first two letters in each word.",
-          "sourceFact": "Verified Grade 2 skill: Consonant digraphs",
-          "sourceEvidence": [
-            "digraphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "wing": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            },
-            "wait": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "wing": 0,
-              "wait": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "common-consonant-digraphs",
-              "digraph-versus-blend"
-            ],
-            "strongestClaim": "recognizes-common-consonant-digraphs-and-their-one-sound-pattern",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-digraph-patterns"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "e0ece446",
-          "variantFingerprint": "a109087f",
-          "presentationFingerprint": "f646183a",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-consonant-digraphs-fish-53d2fc",
-          "templateId": "grade2-consonant-digraphs-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "consonant-digraphs",
-          "assessedSkillIds": [
-            "consonant-digraphs"
-          ],
-          "prompt": "Which word ends with a consonant digraph?",
-          "choices": [
-            "fast",
-            "fish",
-            "fan"
-          ],
-          "answer": "fish",
-          "explanation": "Fish ends with sh. The letters s and h work together to make one ending sound.",
-          "hint": "Look at the last two letters and listen for one sound.",
-          "sourceFact": "Verified Grade 2 skill: Consonant digraphs",
-          "sourceEvidence": [
-            "digraphs"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "fast": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            },
-            "fan": {
-              "misconception": "consonant-digraphs-distractor",
-              "feedback": "Review: Consonant digraphs. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "fast": 0,
-              "fan": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "common-consonant-digraphs",
-              "digraph-versus-blend"
-            ],
-            "strongestClaim": "recognizes-common-consonant-digraphs-and-their-one-sound-pattern",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-digraph-patterns"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "63568ca9",
-          "variantFingerprint": "0fccd97f",
-          "presentationFingerprint": "c02c274e",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-long-o-rope-bc34c9",
-          "templateId": "grade2-long-o-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "long-o",
-          "assessedSkillIds": [
-            "long-o"
-          ],
-          "prompt": "Which word has the long o sound, like the o sound in home?",
-          "choices": [
-            "Rope",
-            "Hop",
-            "Hot"
-          ],
-          "answer": "Rope",
-          "explanation": "Rope has the long o sound; hop and hot use short o.",
-          "hint": "Say the words slowly and compare the vowel with home.",
-          "sourceFact": "Verified Grade 2 skill: Long o sound (original practice, not teacher word list)",
-          "sourceEvidence": [
-            "long o"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Phonics and word recognition",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "Hop": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            },
-            "Hot": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Hop": 0,
-              "Hot": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "long-o"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "ceb19ced",
-          "variantFingerprint": "2336b628",
-          "presentationFingerprint": "40d261f1",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Weekly Spelling List",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-            "sourceCaptureHash": "6448424dd39422b2b4129e378cf8d1af0825cc20fc0c9357bcb997dffbe8f141",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:26227e80bdd75ab78f19a8ea4ab63133aa04795077e976958a420ce6f0647786",
-            "matchedEvidence": [
-              "Skill: long o"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-long-o-goat-f3e8a7",
-          "templateId": "grade2-long-o-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "long-o",
-          "assessedSkillIds": [
-            "long-o"
-          ],
-          "prompt": "Which word has the same long o sound as the word snow?",
-          "choices": [
-            "Goat",
-            "Sock",
-            "Stop"
-          ],
-          "answer": "Goat",
-          "explanation": "Goat and snow both have the long o sound.",
-          "hint": "Listen for the o that sounds like its letter name.",
-          "sourceFact": "Verified Grade 2 skill: Long o sound (original practice, not teacher word list)",
-          "sourceEvidence": [
-            "long o"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Phonics and word recognition",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "Sock": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            },
-            "Stop": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Sock": 0,
-              "Stop": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "long-o"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "9ee49ea7",
-          "variantFingerprint": "b4ef7e68",
-          "presentationFingerprint": "f60425f6",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Weekly Spelling List",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-            "sourceCaptureHash": "6448424dd39422b2b4129e378cf8d1af0825cc20fc0c9357bcb997dffbe8f141",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:26227e80bdd75ab78f19a8ea4ab63133aa04795077e976958a420ce6f0647786",
-            "matchedEvidence": [
-              "Skill: long o"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-long-o-box-fce14d",
-          "templateId": "grade2-long-o-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "long-o",
-          "assessedSkillIds": [
-            "long-o"
-          ],
-          "prompt": "Which word has a short o sound instead of a long o sound?",
-          "choices": [
-            "Cone",
-            "Box",
-            "Rose"
-          ],
-          "answer": "Box",
-          "explanation": "Box has short o, while cone and rose have long o.",
-          "hint": "Compare each middle vowel with the sound in hot.",
-          "sourceFact": "Verified Grade 2 skill: Long o sound (original practice, not teacher word list)",
-          "sourceEvidence": [
-            "long o"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Phonics and word recognition",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "Cone": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            },
-            "Rose": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Cone": 0,
-              "Rose": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "long-o"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "e0b35b99",
-          "variantFingerprint": "ba9181b0",
-          "presentationFingerprint": "5d6d6b6a",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Weekly Spelling List",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-            "sourceCaptureHash": "6448424dd39422b2b4129e378cf8d1af0825cc20fc0c9357bcb997dffbe8f141",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:26227e80bdd75ab78f19a8ea4ab63133aa04795077e976958a420ce6f0647786",
-            "matchedEvidence": [
-              "Skill: long o"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-long-o-boat-1648c0",
-          "templateId": "grade2-long-o-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "long-o",
-          "assessedSkillIds": [
-            "long-o"
-          ],
-          "prompt": "Read the sentence: The boat floats in the pond. Which word has a long o sound?",
-          "choices": [
-            "Pond",
-            "In",
-            "Boat"
-          ],
-          "answer": "Boat",
-          "explanation": "Boat has long o spelled oa; pond has short o.",
-          "hint": "Read each word aloud and listen for the long vowel.",
-          "sourceFact": "Verified Grade 2 skill: Long o sound (original practice, not teacher word list)",
-          "sourceEvidence": [
-            "long o"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Phonics and word recognition",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "Pond": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            },
-            "In": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Pond": 0,
-              "In": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "long-o"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "00d3047e",
-          "variantFingerprint": "f429989f",
-          "presentationFingerprint": "c43e9e81",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Weekly Spelling List",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-            "sourceCaptureHash": "6448424dd39422b2b4129e378cf8d1af0825cc20fc0c9357bcb997dffbe8f141",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:26227e80bdd75ab78f19a8ea4ab63133aa04795077e976958a420ce6f0647786",
-            "matchedEvidence": [
-              "Skill: long o"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-long-o-the-o-changes-from-short-to-long-2feb6c",
-          "templateId": "grade2-long-o-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "long-o",
-          "assessedSkillIds": [
-            "long-o"
-          ],
-          "prompt": "Add a silent e to the word not to make note. What happens to the vowel sound?",
-          "choices": [
-            "The o changes from short to long.",
-            "The o stays short.",
-            "The word no longer has an o."
-          ],
-          "answer": "The o changes from short to long.",
-          "explanation": "Not has short o; note has long o with a final silent e.",
-          "hint": "Compare the sounds in not and note.",
-          "sourceFact": "Verified Grade 2 skill: Long o sound (original practice, not teacher word list)",
-          "sourceEvidence": [
-            "long o"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Phonics and word recognition",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "The o stays short.": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            },
-            "The word no longer has an o.": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "The o stays short.": 0,
-              "The word no longer has an o.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "long-o"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "b0bf0ef6",
-          "variantFingerprint": "78e09572",
-          "presentationFingerprint": "f4fb44ba",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Weekly Spelling List",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-            "sourceCaptureHash": "6448424dd39422b2b4129e378cf8d1af0825cc20fc0c9357bcb997dffbe8f141",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:26227e80bdd75ab78f19a8ea4ab63133aa04795077e976958a420ce6f0647786",
-            "matchedEvidence": [
-              "Skill: long o"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-long-o-go-and-rope-e2523d",
-          "templateId": "grade2-long-o-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "long-o",
-          "assessedSkillIds": [
-            "long-o"
-          ],
-          "prompt": "Which pair of words both have a long o sound?",
-          "choices": [
-            "Fox and rock",
-            "Go and rope",
-            "Hot and home"
-          ],
-          "answer": "Go and rope",
-          "explanation": "Go and rope both have long o; the other pairs include short o.",
-          "hint": "Check both words in each pair.",
-          "sourceFact": "Verified Grade 2 skill: Long o sound (original practice, not teacher word list)",
-          "sourceEvidence": [
-            "long o"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Phonics and word recognition",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "Fox and rock": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            },
-            "Hot and home": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Fox and rock": 0,
-              "Hot and home": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "long-o"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "51e576c2",
-          "variantFingerprint": "aca031ed",
-          "presentationFingerprint": "a4de986e",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Weekly Spelling List",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-            "sourceCaptureHash": "6448424dd39422b2b4129e378cf8d1af0825cc20fc0c9357bcb997dffbe8f141",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:26227e80bdd75ab78f19a8ea4ab63133aa04795077e976958a420ce6f0647786",
-            "matchedEvidence": [
-              "Skill: long o"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-long-o-they-both-use-the-long-o-vowel-sound-0ab3d0",
-          "templateId": "grade2-long-o-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "long-o",
-          "assessedSkillIds": [
-            "long-o"
-          ],
-          "prompt": "Why do the words boat and coat belong in the same long o group?",
-          "choices": [
-            "They both have a short o sound.",
-            "They both begin with the same letter.",
-            "They both use the long o vowel sound."
-          ],
-          "answer": "They both use the long o vowel sound.",
-          "explanation": "Boat and coat share the long o sound, spelled oa.",
-          "hint": "Focus on the vowel sound, not just the first letter.",
-          "sourceFact": "Verified Grade 2 skill: Long o sound (original practice, not teacher word list)",
-          "sourceEvidence": [
-            "long o"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Phonics and word recognition",
-          "dok": 3,
-          "cognitiveDemand": "strategic-reasoning",
-          "difficulty": 3,
-          "questionType": "reasoning",
-          "choiceDiagnostics": {
-            "They both have a short o sound.": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            },
-            "They both begin with the same letter.": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "They both have a short o sound.": 0,
-              "They both begin with the same letter.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "long-o"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "034e6706",
-          "variantFingerprint": "7ab96f1b",
-          "presentationFingerprint": "e16910aa",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Weekly Spelling List",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-            "sourceCaptureHash": "6448424dd39422b2b4129e378cf8d1af0825cc20fc0c9357bcb997dffbe8f141",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:26227e80bdd75ab78f19a8ea4ab63133aa04795077e976958a420ce6f0647786",
-            "matchedEvidence": [
-              "Skill: long o"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-long-o-hop-5c1c1f",
-          "templateId": "grade2-long-o-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "long-o",
-          "assessedSkillIds": [
-            "long-o"
-          ],
-          "prompt": "A student groups home, hope, and hop as three long o words. Which word should be replaced?",
-          "choices": [
-            "Hop",
-            "Home",
-            "Hope"
-          ],
-          "answer": "Hop",
-          "explanation": "Hop has short o; home and hope have long o.",
-          "hint": "Read each word and find the one with a different o sound.",
-          "sourceFact": "Verified Grade 2 skill: Long o sound (original practice, not teacher word list)",
-          "sourceEvidence": [
-            "long o"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Phonics and word recognition",
-          "dok": 3,
-          "cognitiveDemand": "strategic-reasoning",
-          "difficulty": 3,
-          "questionType": "reasoning",
-          "choiceDiagnostics": {
-            "Home": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            },
-            "Hope": {
-              "misconception": "long-o-distractor",
-              "feedback": "Review: Long o sound (original practice, not teacher word list). Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Home": 0,
-              "Hope": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "long-o"
-            ],
-            "strongestClaim": "practice-performance-on-this-skill",
-            "doesNotClaim": [
-              "standardized-test-score",
-              "global-subject-mastery"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "d27cc33a",
-          "variantFingerprint": "db153971",
-          "presentationFingerprint": "d773ac87",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Weekly Spelling List",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-            "sourceCaptureHash": "6448424dd39422b2b4129e378cf8d1af0825cc20fc0c9357bcb997dffbe8f141",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:26227e80bdd75ab78f19a8ea4ab63133aa04795077e976958a420ce6f0647786",
-            "matchedEvidence": [
-              "Skill: long o"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-sequence-she-puts-the-tray-in-the-freezer-92b7b8",
-          "templateId": "grade2-sequence-v1",
-          "subject": "Reading / ELA",
-          "skill": "sequence",
-          "assessedSkillIds": [
-            "sequence"
-          ],
-          "prompt": "First Ava pours water into an ice tray. Next she puts the tray in the freezer. Later the water becomes ice. What happens immediately before the water becomes ice?",
-          "choices": [
-            "She pours water into the tray.",
-            "She takes the ice outside.",
-            "She puts the tray in the freezer."
-          ],
-          "answer": "She puts the tray in the freezer.",
-          "explanation": "The tray goes into the freezer directly before the water becomes ice.",
-          "hint": "Follow the events in order and choose the step just before the last event.",
-          "sourceFact": "Verified Grade 2 skill: Sequence / beginning, middle, end",
-          "sourceEvidence": [
-            "sequence"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RL.2.5"
-          ],
-          "domain": "Comprehension / constructing meaning",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "She pours water into the tray.": {
-              "misconception": "sequence-distractor",
-              "feedback": "Review: Sequence / beginning, middle, end. Then use the clue in the question."
-            },
-            "She takes the ice outside.": {
-              "misconception": "sequence-distractor",
-              "feedback": "Review: Sequence / beginning, middle, end. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "She pours water into the tray.": 0,
-              "She takes the ice outside.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "sequence"
-            ],
-            "strongestClaim": "orders-one-validated-dependency-chain",
-            "doesNotClaim": [
-              "global-reading-comprehension",
-              "longer-unseen-narrative-sequencing"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "45723e7b",
-          "variantFingerprint": "3bb55fab",
-          "presentationFingerprint": "eb1796f3",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:54b9d8f116aa7ccdc91a07747aba04d016eb941be533a16207eca17dacb482fc",
-            "matchedEvidence": [
-              "Reading Comprehension: predictions; character traits; plot/sequence of events; text & picture clues"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-sequence-put-water-in-an-ice-tray-place-it-in-a-freezer-the-water-freezes-972078",
-          "templateId": "grade2-sequence-v1",
-          "subject": "Reading / ELA",
-          "skill": "sequence",
-          "assessedSkillIds": [
-            "sequence"
-          ],
-          "prompt": "Which sequence has one clear cause-and-effect order?",
-          "choices": [
-            "The water freezes → put water in a tray → place it in a freezer",
-            "Put water in an ice tray → place it in a freezer → the water freezes",
-            "Place an empty tray in a freezer → the water freezes → pour in water"
-          ],
-          "answer": "Put water in an ice tray → place it in a freezer → the water freezes",
-          "explanation": "The water must be in the tray before it can freeze there.",
-          "hint": "Choose the order in which each step makes the next step possible.",
-          "sourceFact": "Verified Grade 2 skill: Sequence / beginning, middle, end",
-          "sourceEvidence": [
-            "sequence"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RL.2.5"
-          ],
-          "domain": "Comprehension / constructing meaning",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "The water freezes → put water in a tray → place it in a freezer": {
-              "misconception": "sequence-distractor",
-              "feedback": "Review: Sequence / beginning, middle, end. Then use the clue in the question."
-            },
-            "Place an empty tray in a freezer → the water freezes → pour in water": {
-              "misconception": "sequence-distractor",
-              "feedback": "Review: Sequence / beginning, middle, end. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "The water freezes → put water in a tray → place it in a freezer": 0,
-              "Place an empty tray in a freezer → the water freezes → pour in water": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "sequence"
-            ],
-            "strongestClaim": "orders-one-validated-dependency-chain",
-            "doesNotClaim": [
-              "global-reading-comprehension",
-              "longer-unseen-narrative-sequencing"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "43376e82",
-          "variantFingerprint": "36a5bd2b",
-          "presentationFingerprint": "77188596",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:54b9d8f116aa7ccdc91a07747aba04d016eb941be533a16207eca17dacb482fc",
-            "matchedEvidence": [
-              "Reading Comprehension: predictions; character traits; plot/sequence of events; text & picture clues"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-sequence-the-steps-have-a-necessary-order-because-socks-go-on-before-shoes-79b15e",
-          "templateId": "grade2-sequence-v1",
-          "subject": "Reading / ELA",
-          "skill": "sequence",
-          "assessedSkillIds": [
-            "sequence"
-          ],
-          "prompt": "Why is “put on socks → put on shoes → tie the laces” a stronger sequence than “put on shoes → put on socks → tie the laces”?",
-          "choices": [
-            "The first sequence has more words.",
-            "Any order works exactly the same.",
-            "The steps have a necessary order because socks go on before shoes."
-          ],
-          "answer": "The steps have a necessary order because socks go on before shoes.",
-          "explanation": "A strong sequence uses events whose order is supported by a real dependency.",
-          "hint": "Ask whether changing the order would make a step impossible or incorrect.",
-          "sourceFact": "Verified Grade 2 skill: Sequence / beginning, middle, end",
-          "sourceEvidence": [
-            "sequence"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RL.2.5"
-          ],
-          "domain": "Comprehension / constructing meaning",
-          "dok": 3,
-          "cognitiveDemand": "strategic-reasoning",
-          "difficulty": 3,
-          "questionType": "reasoning",
-          "choiceDiagnostics": {
-            "The first sequence has more words.": {
-              "misconception": "sequence-distractor",
-              "feedback": "Review: Sequence / beginning, middle, end. Then use the clue in the question."
-            },
-            "Any order works exactly the same.": {
-              "misconception": "sequence-distractor",
-              "feedback": "Review: Sequence / beginning, middle, end. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "The first sequence has more words.": 0,
-              "Any order works exactly the same.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "sequence"
-            ],
-            "strongestClaim": "orders-one-validated-dependency-chain",
-            "doesNotClaim": [
-              "global-reading-comprehension",
-              "longer-unseen-narrative-sequencing"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "68c38a50",
-          "variantFingerprint": "8cd4aafa",
-          "presentationFingerprint": "29bb2aad",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:54b9d8f116aa7ccdc91a07747aba04d016eb941be533a16207eca17dacb482fc",
-            "matchedEvidence": [
-              "Reading Comprehension: predictions; character traits; plot/sequence of events; text & picture clues"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-soft-c-g-city-60175f",
-          "templateId": "grade2-soft-c-g-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "soft-c-g",
-          "assessedSkillIds": [
-            "soft-c-g"
-          ],
-          "prompt": "Which word begins with soft c, where c sounds like /s/?",
-          "choices": [
-            "cat",
-            "city",
-            "cup"
-          ],
-          "answer": "city",
-          "explanation": "In city, c comes before i and has the soft /s/ sound.",
-          "hint": "Say each beginning sound and look for c before e, i, or y.",
-          "sourceFact": "Verified Grade 2 skill: Soft c and soft g",
-          "sourceEvidence": [
-            "soft c and soft g"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "dok": 1,
-          "cognitiveDemand": "recall-and-fluency",
-          "difficulty": 2,
-          "questionType": "direct",
-          "choiceDiagnostics": {
-            "cat": {
-              "misconception": "soft-c-g-distractor",
-              "feedback": "Review: Soft c and soft g. Then use the clue in the question."
-            },
-            "cup": {
-              "misconception": "soft-c-g-distractor",
-              "feedback": "Review: Soft c and soft g. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "cat": 0,
-              "cup": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "soft-c",
-              "soft-g"
-            ],
-            "strongestClaim": "recognizes-common-soft-c-and-soft-g-sound-patterns",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-c-and-g-exceptions"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "43639da3",
-          "variantFingerprint": "0049fd28",
-          "presentationFingerprint": "a7985a12",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-soft-c-g-gem-cc7294",
-          "templateId": "grade2-soft-c-g-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "soft-c-g",
-          "assessedSkillIds": [
-            "soft-c-g"
-          ],
-          "prompt": "Which word begins with soft g, where g sounds like /j/?",
-          "choices": [
-            "gate",
-            "gum",
-            "gem"
-          ],
-          "answer": "gem",
-          "explanation": "In gem, g comes before e and has the soft /j/ sound.",
-          "hint": "Say each beginning sound and look for g before e, i, or y.",
-          "sourceFact": "Verified Grade 2 skill: Soft c and soft g",
-          "sourceEvidence": [
-            "soft c and soft g"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "dok": 2,
-          "cognitiveDemand": "skill-and-concept-application",
-          "difficulty": 2,
-          "questionType": "transfer",
-          "choiceDiagnostics": {
-            "gate": {
-              "misconception": "soft-c-g-distractor",
-              "feedback": "Review: Soft c and soft g. Then use the clue in the question."
-            },
-            "gum": {
-              "misconception": "soft-c-g-distractor",
-              "feedback": "Review: Soft c and soft g. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "gate": 0,
-              "gum": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "soft-c",
-              "soft-g"
-            ],
-            "strongestClaim": "recognizes-common-soft-c-and-soft-g-sound-patterns",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-c-and-g-exceptions"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "3ffb1d1e",
-          "variantFingerprint": "b5883f47",
-          "presentationFingerprint": "1d0d4166",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        },
-        {
-          "id": "auto-soft-c-g-the-c-comes-before-e-where-c-often-sounds-like-s-42a73a",
-          "templateId": "grade2-soft-c-g-v1",
-          "subject": "Spelling / Handwriting",
-          "skill": "soft-c-g",
-          "assessedSkillIds": [
-            "soft-c-g"
-          ],
-          "prompt": "Why does the c in “cent” have its soft /s/ sound?",
-          "choices": [
-            "The c comes before e, where c often sounds like /s/.",
-            "Every c always sounds like /s/.",
-            "The final t changes c into /s/."
-          ],
-          "answer": "The c comes before e, where c often sounds like /s/.",
-          "explanation": "Soft c commonly appears before e, i, or y; cent begins with ce.",
-          "hint": "Look at the letter immediately after c.",
-          "sourceFact": "Verified Grade 2 skill: Soft c and soft g",
-          "sourceEvidence": [
-            "soft c and soft g"
-          ],
-          "sourceMode": "DETERMINISTIC_TEMPLATE",
-          "supportType": "deterministic_transform",
-          "provenance": "verified-abvm-skill-template",
-          "standards": [
-            "CCSS.RF.2.3"
-          ],
-          "domain": "Foundational reading",
-          "dok": 3,
-          "cognitiveDemand": "strategic-reasoning",
-          "difficulty": 3,
-          "questionType": "reasoning",
-          "choiceDiagnostics": {
-            "Every c always sounds like /s/.": {
-              "misconception": "soft-c-g-distractor",
-              "feedback": "Review: Soft c and soft g. Then use the clue in the question."
-            },
-            "The final t changes c into /s/.": {
-              "misconception": "soft-c-g-distractor",
-              "feedback": "Review: Soft c and soft g. Then use the clue in the question."
-            }
-          },
-          "rubric": {
-            "maxPoints": 2,
-            "criteria": [
-              "Selects the correct answer using the target Grade 2 skill.",
-              "Uses the clue, rule, or evidence required by the item."
-            ],
-            "partialCredit": {
-              "Every c always sounds like /s/.": 0,
-              "The final t changes c into /s/.": 0
-            }
-          },
-          "evidenceContract": {
-            "evidenceType": "DIRECT_TARGET",
-            "supports": [
-              "soft-c",
-              "soft-g"
-            ],
-            "strongestClaim": "recognizes-common-soft-c-and-soft-g-sound-patterns",
-            "doesNotClaim": [
-              "teacher-spelling-list-mastery",
-              "all-c-and-g-exceptions"
-            ]
-          },
-          "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-          "contentFingerprint": "98232ba3",
-          "variantFingerprint": "bb215626",
-          "presentationFingerprint": "d15326a5",
-          "sourceLineage": {
-            "quality": "page-exact",
-            "sourceTitle": "Reading Work",
-            "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
-            "sourceCaptureHash": "a1812d5f0f113dddd9e5fa351e65070161137f5deea197638495771aa4d51838",
-            "sourceCheckedAt": "2026-12-10T11:08:05.400Z",
-            "evidenceExcerptHash": "sha256:49c33f205af4460c57405d67b0516797f9929cda5f7045b524a2af7ccdcc728e",
-            "matchedEvidence": [
-              "Phonics: soft c and soft g; digraphs (ch, tch, sh, ph, th, ng, wh)"
-            ]
-          },
-          "reviewVerifiedAt": "2026-12-10T11:08:05.400Z",
-          "reviewExpiresAt": "2026-12-24T11:08:05.400Z",
-          "reviewSourceHash": "teacher-pages-d7baf060baf74cd94dbe"
-        }
-      ]
+      "generatedAt": "2026-12-31T20:23:54.442Z",
+      "bankFingerprint": "298a86be532c2f049292ac9e8c2276540db1c7db7f6e272960d812e3a20862f0",
+      "skills": [],
+      "questions": []
     },
     "schoolChangeFeed": {
       "schemaVersion": 1,
-      "generatedAt": "2026-12-24T00:55:59.192Z",
+      "generatedAt": "2026-12-31T20:23:54.442Z",
       "sourceHash": "teacher-pages-d4cd818886202978177a",
-      "changed": false,
+      "changed": true,
       "items": [
+        {
+          "id": "change-4b139a7e6fbb",
+          "kind": "lunch",
+          "subject": "Lunch",
+          "text": "Lunch menu updated."
+        },
         {
           "id": "change-56afd30b5fa9",
           "kind": "unchanged",
@@ -9892,42 +6706,42 @@
       "dateProvided": false
     }
   },
-  "sourceLastCheckedAt": "2026-12-24T00:55:59.192Z",
+  "sourceLastCheckedAt": "2026-12-31T20:23:54.442Z",
   "sourcePages": [
     {
       "title": "Home",
       "url": "https://sites.google.com/view/abvmgr2/home",
-      "checkedAt": "2026-12-24T00:55:59.192Z",
+      "checkedAt": "2026-12-31T20:23:54.442Z",
       "contentHash": "6414aa948fe35d7c6daa9f1bc568af8722102c1f008f21a67845df979e6edcc0"
     },
     {
       "title": "Homework",
       "url": "https://sites.google.com/view/abvmgr2/homework",
-      "checkedAt": "2026-12-24T00:55:59.192Z",
+      "checkedAt": "2026-12-31T20:23:54.442Z",
       "contentHash": "6bee8cc2f161fb80513e0596c6ae0de458405a2b1703741b20f38445a5220b77"
     },
     {
       "title": "Reading Work",
       "url": "https://sites.google.com/view/abvmgr2/reading-work",
-      "checkedAt": "2026-12-24T00:55:59.192Z",
+      "checkedAt": "2026-12-31T20:23:54.442Z",
       "contentHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71"
     },
     {
       "title": "Weekly Spelling List",
       "url": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-      "checkedAt": "2026-12-24T00:55:59.192Z",
+      "checkedAt": "2026-12-31T20:23:54.442Z",
       "contentHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b"
     },
     {
       "title": "Tests",
       "url": "https://sites.google.com/view/abvmgr2/tests",
-      "checkedAt": "2026-12-24T00:55:59.192Z",
+      "checkedAt": "2026-12-31T20:23:54.442Z",
       "contentHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718"
     },
     {
       "title": "Religion",
       "url": "https://sites.google.com/view/abvmgr2/religion",
-      "checkedAt": "2026-12-24T00:55:59.192Z",
+      "checkedAt": "2026-12-31T20:23:54.442Z",
       "contentHash": "8eb12596c354a8872d8e3326bd1d6d88693d6627340354eb5488d1654536a64d"
     }
   ],
