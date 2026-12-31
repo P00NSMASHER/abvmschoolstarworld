@@ -16,6 +16,14 @@ test("teacher refresh covers the school day and self-triggers only for refresh-r
   assert.doesNotMatch(workflow,/\.github\/workflows\/health-dashboard\.yml/);
 });
 
+test("merged school-break QA repairs trigger the shared teacher and lunch refresh",()=>{
+  const push=workflow.match(/\n  push:\n([\s\S]*?)\n  schedule:/)?.[1]||"";
+  assert.match(push,/branches: \[main\]/);
+  for(const spec of ["app.spec.mjs","live-data-resilience.spec.mjs"]){
+    assert.ok(push.includes(`\n      - 'tests/${spec}'`),`${spec} must trigger a new source check on main`);
+  }
+});
+
 test("published sync policy matches the workflow schedule",()=>{
   assert.match(refresh,/scheduledAt: \['6:17 AM', '9:47 AM', '1:17 PM', '3:47 PM'\]/);
   assert.match(refresh,/primaryAt: '6:17 AM'/);
