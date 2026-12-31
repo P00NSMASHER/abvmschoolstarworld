@@ -19,7 +19,16 @@ test("online refresh applies changed school data without losing checklist state"
   const context=await browser.newContext({serviceWorkers:"block"});
   const page=await context.newPage();
   const source=await (await page.request.get("http://127.0.0.1:4173/data/study-pack.json")).json();
-  const lunchDate=source.pack?.lunchMenu?.find(row=>row.status!=="no-school" && row.items?.length>0)?.date;
+  // A real winter-break week can contain only no-school rows. Exercise the
+  // online update path against an explicit, synthetic school-day menu instead
+  // of requiring current production data to contain a meal today.
+  const lunchDate="2026-12-14";
+  source.pack.lunchMenu=[{
+    date:lunchDate,
+    day:"Monday, Dec. 14",
+    items:["Original fixture lunch"],
+    sourceId:"synthetic-live-refresh-fixture",
+  }];
   expect(lunchDate).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   await page.clock.setFixedTime(new Date(`${lunchDate}T17:00:00Z`));
   // Preserve a legitimate source-backed school checklist action; Read is a hidden daily habit.

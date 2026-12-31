@@ -16,6 +16,15 @@ async function openTab(page,label){
     await expect(page.locator(".study-game-grid")).toBeVisible({timeout:10_000});
   }
 }
+async function openFixturePage(browser,fixture,instant){
+  const context=await browser.newContext({serviceWorkers:"block"});
+  const page=await context.newPage();
+  await page.clock.setFixedTime(new Date(instant));
+  await page.route("**/data/study-pack*.json*",route=>route.fulfill({json:fixture}));
+  await page.goto("/#today");
+  await expect(page.locator(".screen")).toBeVisible({timeout:10_000});
+  return{context,page};
+}
 test.beforeEach(async({page})=>{
   await page.goto("/#today");
   await expect(page.locator(".screen")).toBeVisible({timeout:10_000});
@@ -256,13 +265,22 @@ test("Today shows Attend Mass on the verified Mass date",async({page,browser})=>
 
 
 
-test("Week exposes paging, weekdays, selected-day detail, and reminders",async({page})=>{
+test("Week exposes paging, weekdays, selected-day detail, and reminders",async({browser,request})=>{
+  // This is a presentation contract, so provide a dated reminder instead of
+  // depending on whichever real school notices happen to be current today.
+  const response=await request.get("http://127.0.0.1:4173/data/study-pack.json");
+  expect(response.ok()).toBe(true);
+  const fixture=structuredClone(await response.json());
+  fixture.pack.reminders=["Monday, Dec. 14: Fixture reminder for Week layout."];
+  fixture.pack.sourceHash=String(fixture.pack.sourceHash||"fixture")+"-week-reminder-layout";
+  const{context,page}=await openFixturePage(browser,fixture,"2026-12-14T12:00:00-05:00");
   await openTab(page,"Week");
   await expect(page.locator(".week-nav")).toBeVisible();
   await expect(page.locator(".day-picker [data-day]")).toHaveCount(5);
   await expect(page.locator(".day-detail")).toBeVisible();
   await expect(page.locator(".event-stack")).toBeVisible();
-  await expect(page.locator(".reminder-strip")).toBeVisible();
+  await expect(page.locator(".reminder-strip")).toContainText("Fixture reminder for Week layout");
+  await context.close();
 });
 
 test("Calendar splits on wide tablets and stacks on portrait tablets and phones",async({page})=>{
@@ -358,13 +376,71 @@ test("Study Games loads lazily and starts a playable round",async({page})=>{
 
 
 
-test("Family exposes current actions and notices without the removed privacy box",async({page})=>{
+test("Family exposes current actions and notices without the removed privacy box",async({browser,request})=>{
+  // Keep the positive actions-card assertion on a deterministic fixture. A
+  // real school week may correctly have no current family reminders.
+  const response=await request.get("http://127.0.0.1:4173/data/study-pack.json");
+  expect(response.ok()).toBe(true);
+  const fixture=structuredClone(await response.json());
+  fixture.pack.reminders=["Monday, Dec. 14: Fixture family action."];
+  fixture.pack.sourceHash=String(fixture.pack.sourceHash||"fixture")+"-family-current-actions";
+  const{context,page}=await openFixturePage(browser,fixture,"2026-12-14T12:00:00-05:00");
   await openTab(page,"Progress");
   await expect(page.locator(".family-hero")).toBeVisible();
   await expect(page.locator(".learning-library")).toBeVisible();
-  await expect(page.locator(".family-actions-card")).toBeVisible();
+  await expect(page.locator(".family-actions-card")).toContainText("Fixture family action");
   await expect(page.locator('[aria-labelledby="family-current-notices"]')).toBeVisible();
   await expect(page.locator(".family-more")).toHaveCount(0);
+  await context.close();
+});
+
+test("Christmas break keeps the reviewed closure and hides empty reminder and family-action cards",async({browser,request})=>{
+  const response=await request.get("http://127.0.0.1:4173/data/study-pack.json");
+  expect(response.ok()).toBe(true);
+  const fixture=structuredClone(await response.json());
+  fixture.pack.reminders=[];
+  fixture.pack.homework=[];
+  fixture.pack.importantDates=[{
+    date:"Thursday, Dec. 31",
+    label:"No school — Christmas break",
+    kind:"holiday",
+    source:"fixture",
+  }];
+  fixture.pack.lunchMenu=[{
+    date:"2026-12-31",
+    day:"Thursday, Dec. 31",
+    items:[],
+    status:"no-school",
+    sourceId:"synthetic-christmas-break-fixture",
+  }];
+  fixture.pack.lunchArchive=[...fixture.pack.lunchMenu];
+  fixture.pack.sourceHash=String(fixture.pack.sourceHash||"fixture")+"-christmas-break-empty-actions";
+  const{context,page}=await openFixturePage(browser,fixture,"2026-12-31T12:00:00-05:00");
+
+  await openTab(page,"Progress");
+  await expect(page.locator(".family-actions-card")).toHaveCount(0);
+  await openTab(page,"Week");
+  await expect(page.locator(".day-detail-title > span")).toHaveText("No school");
+  await expect(page.locator(".lunch-card")).toContainText("No school lunch");
+  await expect(page.locator(".reminder-strip")).toHaveCount(0);
+  await context.close();
+});
+
+test("an unverified lunch gap stays visible without being presented as a closure",async({browser,request})=>{
+  const response=await request.get("http://127.0.0.1:4173/data/study-pack.json");
+  expect(response.ok()).toBe(true);
+  const fixture=structuredClone(await response.json());
+  fixture.pack.reminders=[];
+  fixture.pack.homework=[];
+  fixture.pack.importantDates=[];
+  fixture.pack.lunchMenu=[];
+  fixture.pack.lunchArchive=[];
+  fixture.pack.sourceHash=String(fixture.pack.sourceHash||"fixture")+"-unverified-lunch-gap";
+  const{context,page}=await openFixturePage(browser,fixture,"2026-12-22T12:00:00-05:00");
+  await openTab(page,"Week");
+  await expect(page.locator(".lunch-card")).toContainText("Lunch menu not yet verified for December 22.");
+  await expect(page.locator(".lunch-card")).not.toContainText("No school lunch");
+  await context.close();
 });
 
 test("latest reviewed phone uploads reach Family with a safe registration link",async({page})=>{
