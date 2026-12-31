@@ -40,6 +40,8 @@ on:
       - 'tests/study-materials.test.mjs'
       # Correcting the QA corpus that held a source refresh must automatically
       # revalidate fresh teacher data, without waiting for the next school slot.
+      - 'tests/app.spec.mjs'
+      - 'tests/live-data-resilience.spec.mjs'
       - 'tests/study-experience.spec.mjs'
       - 'tests/study-games-async-materials.spec.mjs'
       - 'tests/study-hub.spec.mjs'
