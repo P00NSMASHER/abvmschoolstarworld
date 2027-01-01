@@ -38,6 +38,20 @@ Before dispatch, the existing recovery workflow checks active runs and preserves
 
 Keep the already-enabled hourly ABVM School Data Intake task as the independent scheduling path; no new task, paid service or credentials are needed. It must read current main, the current recovery plan, active runs and real live content before intervening. Do not start a competing publisher or re-open a resolved old failure. Report only a material unresolved incident, a verified recovery, or an unavoidable decision. Its existing schedule and notification settings are unchanged by this work.
 
+When GitHub misses both source and recovery schedules, the Cloudflare Worker
+`abvm-recovery-scheduler` can wake the existing recovery workflow. Its code is
+`ops/abvm-recovery-scheduler.mjs`. Enable its `*/15 * * * *` UTC Cron Trigger
+after binding the Worker secret `ABVM_GITHUB_ACTIONS_TOKEN`. Scope the credential
+to Actions read/write on this repository. The Worker has no public HTTP route.
+It requests recovery only when no recovery run is active and the last started
+more than 70 minutes ago. GitHub still decides which sources are due and applies
+its existing concurrency, retry budgets, source checks and release gates.
+
+To verify the independent scheduler, check the Worker's scheduled invocation
+logs and the GitHub `daily-source-recovery.yml` run it requested. Correlate that
+run with its source jobs, guarded Pages release and live data parity. Remove the
+Worker's Cron Trigger to pause this backup while GitHub's schedules continue.
+
 The source and release logs remain the execution evidence. An accepted dispatch, a test fixture or a successful source job is not proof of live deployment. A superseded Pages attempt is not an ongoing outage if a later validated publisher and watchdog establish current live parity.
 
 ## Acceptance and rollback
