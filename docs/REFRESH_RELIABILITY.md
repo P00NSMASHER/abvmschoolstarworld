@@ -40,11 +40,13 @@ Keep the already-enabled hourly ABVM School Data Intake task as the independent 
 
 When GitHub misses both source and recovery schedules, the Cloudflare Worker
 `abvm-recovery-scheduler` can wake the existing recovery workflow. Its code is
-`ops/abvm-recovery-scheduler.mjs`. Enable its `*/15 * * * *` UTC Cron Trigger
+`ops/abvm-recovery-scheduler.mjs`. Enable the Worker compatibility flag
+`fetch_redirect_error` so authenticated GitHub requests reject redirects.
+Enable its `*/15 * * * *` UTC Cron Trigger
 after binding the Worker secret `ABVM_GITHUB_ACTIONS_TOKEN`. Scope the credential
 to Actions read/write on this repository. The Worker has no public HTTP route.
 It requests recovery only when no recovery run is active and the last started
-more than 70 minutes ago. GitHub still decides which sources are due and applies
+at least 70 minutes ago. GitHub still decides which sources are due and applies
 its existing concurrency, retry budgets, source checks and release gates.
 
 To verify the independent scheduler, check the Worker's scheduled invocation
