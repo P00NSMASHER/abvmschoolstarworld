@@ -14,15 +14,15 @@
     "retriesPerSource": 3,
     "source": "https://sites.google.com/view/abvmgr2/home"
   },
-  "sourceLastSeenAt": "2027-01-02T01:43:20.350Z",
+  "sourceLastSeenAt": "2027-01-02T12:52:04.276Z",
   "sourceCapturedAt": "2026-12-23T17:57:12.086Z",
   "freshnessHours": 0,
   "pack": {
     "schemaVersion": 2,
     "sourceHash": "teacher-pages-d4cd818886202978177a",
     "sourceCapturedAt": "2026-12-23T17:57:12.086Z",
-    "generatedAt": "2027-01-02T01:43:20.350Z",
-    "weekLabel": "Week of December 28, 2026",
+    "generatedAt": "2027-01-02T12:52:04.276Z",
+    "weekLabel": "Week of January 4, 2027",
     "summary": "Current Grade 2 teacher-site material: No specific assignments are currently posted. Upcoming tests include Math (2 digit subtraction — no regrouping) on Thursday, Jan. 7 and Spelling (long u) / Handwriting on Friday, Jan. 8. 40 uploaded school notices are integrated with the teacher pages.",
     "subjects": [
       {
@@ -2004,7 +2004,7 @@
       "Picture backgrounds: 1 Universe, 2 Pink Mist, 3 Fall Leaves, 4 Traditional, 5 School Spirit, 6 Patriotic, 7 Dinosaur, 8 Pastel, 9 Bookcase, 10 Blue Brush, 11 Laser. Backgrounds 1, 2, and 11 are marked NEW.",
       "Lego Club is Friday, Sept. 25 from 3–4 PM."
     ],
-    "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+    "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
     "uploadedNoticeHash": "uploaded-notices-2b9a14ae7cf0ee2084d1",
     "uploadedNoticeTopics": {
       "reminders": [
@@ -2076,8 +2076,8 @@
     "lunchMenuSource": {
       "status": "partial-current-week",
       "retrievalState": "verified",
-      "checkedAt": "2027-01-02T01:43:20.350Z",
-      "lastAttemptAt": "2027-01-02T01:43:20.350Z",
+      "checkedAt": "2027-01-02T12:52:04.276Z",
+      "lastAttemptAt": "2027-01-02T12:52:04.276Z",
       "provider": "Saint Clair Area School District",
       "school": "Assumption BVM School",
       "feedUrl": "https://api-v2.appdeploy.ai/app/abvm-source-bridge-gkj08k/api/lunch-menu",
@@ -2096,7 +2096,7 @@
           "contentHash": "72297446a2717dffece04201ddc58ecbb2458e3a9bbbac585398ebfaa603a499",
           "proofMode": "reviewed-notice",
           "reviewedAt": "2026-12-01T05:15:00.000Z",
-          "checkedAt": "2027-01-02T01:43:20.350Z",
+          "checkedAt": "2027-01-02T12:52:04.276Z",
           "state": "reviewed-notice"
         }
       ],
@@ -3061,11 +3061,11 @@
         "sourceId": "abvm-2026-12-parent-school-menu"
       }
     ],
-    "lunchMenuHash": "781f0039450455f0ef076bb41b6b6ae6846ea618ec13ecae47f0dbf606f69310",
+    "lunchMenuHash": "f282bd0547527bf87b5a9394698857cbf44407894636763760f34cd0c1c433b1",
     "contentPipeline": {
       "schemaVersion": 2,
       "generatorVersion": "grade2-content-pipeline-v2-research-recovery",
-      "generatedAt": "2027-01-02T01:43:20.350Z",
+      "generatedAt": "2027-01-02T12:52:04.276Z",
       "sourceHash": "teacher-pages-d4cd818886202978177a",
       "bankFingerprint": "3b8babb0",
       "lifecycleStage": "QA_PASSED",
@@ -3103,7 +3103,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -3133,7 +3133,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -3162,7 +3162,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -3191,7 +3191,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -3220,7 +3220,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -3374,7 +3374,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -3454,7 +3454,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -3534,7 +3534,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -3614,7 +3614,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -3694,7 +3694,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -3774,7 +3774,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -3854,7 +3854,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -3934,7 +3934,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4014,7 +4014,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4094,7 +4094,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4174,7 +4174,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4254,7 +4254,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4334,7 +4334,7 @@
             "sourceTitle": "Tests",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/tests",
             "sourceCaptureHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:0b17f72e21291d64c86be781154ce6097dc4bce3f5fe9bb154962f7c38819329",
             "matchedEvidence": [
               "Thursday Jan. 7: Math (2 digit subtraction--no regrouping)"
@@ -4414,7 +4414,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4494,7 +4494,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4574,7 +4574,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4654,7 +4654,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4734,7 +4734,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4814,7 +4814,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4894,7 +4894,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7426dcca86a7cfb2a5512581f5b93e523a5b4ceff8fb60fbc8558f221d6e0d2e",
             "matchedEvidence": [
               "Phonics: 3 letter blends (scr-spr-str-thr-spl-shr)"
@@ -4974,7 +4974,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5054,7 +5054,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5134,7 +5134,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5214,7 +5214,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5294,7 +5294,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5374,7 +5374,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5454,7 +5454,7 @@
             "sourceTitle": "Weekly Spelling List",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
             "sourceCaptureHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:c2384d9de3d14639a243ff807cbe0ab147a562cf4c844927ce33332706bf9fe4",
             "matchedEvidence": [
               "Skill: long e"
@@ -5534,7 +5534,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -5614,7 +5614,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -5694,7 +5694,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -5774,7 +5774,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -5854,7 +5854,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -5934,7 +5934,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -6014,7 +6014,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:7975e284db58b0f7fcb517f5252625e7848aa69a1df8b55d2fab08e92e9d1fc7",
             "matchedEvidence": [
               "Word Structure: compound words"
@@ -6094,7 +6094,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6174,7 +6174,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6254,7 +6254,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6334,7 +6334,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6414,7 +6414,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6494,7 +6494,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6574,7 +6574,7 @@
             "sourceTitle": "Reading Work",
             "sourceUrl": "https://sites.google.com/view/abvmgr2/reading-work",
             "sourceCaptureHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71",
-            "sourceCheckedAt": "2027-01-02T01:43:20.350Z",
+            "sourceCheckedAt": "2027-01-02T12:52:04.276Z",
             "evidenceExcerptHash": "sha256:48137880180b692ac235d35889861826b877ba3760b5e48636fb05bf784af317",
             "matchedEvidence": [
               "Reading Comprehension: poetry"
@@ -6628,14 +6628,14 @@
     "recentReviewPipeline": {
       "schemaVersion": 1,
       "retentionDays": 14,
-      "generatedAt": "2027-01-02T01:43:20.350Z",
+      "generatedAt": "2027-01-02T12:52:04.276Z",
       "bankFingerprint": "298a86be532c2f049292ac9e8c2276540db1c7db7f6e272960d812e3a20862f0",
       "skills": [],
       "questions": []
     },
     "schoolChangeFeed": {
       "schemaVersion": 1,
-      "generatedAt": "2027-01-02T01:43:20.350Z",
+      "generatedAt": "2027-01-02T12:52:04.276Z",
       "sourceHash": "teacher-pages-d4cd818886202978177a",
       "changed": false,
       "items": [
@@ -6682,42 +6682,42 @@
       "dateProvided": false
     }
   },
-  "sourceLastCheckedAt": "2027-01-02T01:43:20.350Z",
+  "sourceLastCheckedAt": "2027-01-02T12:52:04.276Z",
   "sourcePages": [
     {
       "title": "Home",
       "url": "https://sites.google.com/view/abvmgr2/home",
-      "checkedAt": "2027-01-02T01:43:20.350Z",
+      "checkedAt": "2027-01-02T12:52:04.276Z",
       "contentHash": "6414aa948fe35d7c6daa9f1bc568af8722102c1f008f21a67845df979e6edcc0"
     },
     {
       "title": "Homework",
       "url": "https://sites.google.com/view/abvmgr2/homework",
-      "checkedAt": "2027-01-02T01:43:20.350Z",
+      "checkedAt": "2027-01-02T12:52:04.276Z",
       "contentHash": "6bee8cc2f161fb80513e0596c6ae0de458405a2b1703741b20f38445a5220b77"
     },
     {
       "title": "Reading Work",
       "url": "https://sites.google.com/view/abvmgr2/reading-work",
-      "checkedAt": "2027-01-02T01:43:20.350Z",
+      "checkedAt": "2027-01-02T12:52:04.276Z",
       "contentHash": "35bcca0f076247d1332f5e88190740571c5a8f1eba10d9d8760dc501a8a86e71"
     },
     {
       "title": "Weekly Spelling List",
       "url": "https://sites.google.com/view/abvmgr2/weekly-spelling-list",
-      "checkedAt": "2027-01-02T01:43:20.350Z",
+      "checkedAt": "2027-01-02T12:52:04.276Z",
       "contentHash": "8a8055afced343e929bfba2bb87d3c7560d58da856851de81d31a0c4f051f07b"
     },
     {
       "title": "Tests",
       "url": "https://sites.google.com/view/abvmgr2/tests",
-      "checkedAt": "2027-01-02T01:43:20.350Z",
+      "checkedAt": "2027-01-02T12:52:04.276Z",
       "contentHash": "a1b9bc4551e3c64e756fd938b2b455c5fccd846c2885ca3f1a6b971bba96f718"
     },
     {
       "title": "Religion",
       "url": "https://sites.google.com/view/abvmgr2/religion",
-      "checkedAt": "2027-01-02T01:43:20.350Z",
+      "checkedAt": "2027-01-02T12:52:04.276Z",
       "contentHash": "8eb12596c354a8872d8e3326bd1d6d88693d6627340354eb5488d1654536a64d"
     }
   ],
